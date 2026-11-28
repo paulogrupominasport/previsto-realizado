@@ -1,13 +1,13 @@
 {
   "data_relatorio": "28/11/2026",
-  "gerado_em": "2026-11-28T14:00:15",
-  "atualizado_em": "2026-11-28T17:05:23",
+  "gerado_em": "2026-11-28T14:53:22",
+  "atualizado_em": "2026-11-28T17:55:22",
   "totais": {
-    "prog": 91,
-    "carr": 35,
-    "falta": 56,
-    "tn_prev": 3623.08,
-    "tn_carr": 1380.31
+    "prog": 93,
+    "carr": 46,
+    "falta": 47,
+    "tn_prev": 3678.33,
+    "tn_carr": 1807.06
   },
   "por_cliente": [
     {
@@ -21,10 +21,10 @@
     {
       "cliente": "CSN MOC",
       "prog": 13,
-      "carr": 6,
-      "falta": 7,
-      "tn_prev": 608.69,
-      "tn_carr": 284.69
+      "carr": 7,
+      "falta": 6,
+      "tn_prev": 609.93,
+      "tn_carr": 333.93
     },
     {
       "cliente": "SUPREMO",
@@ -51,12 +51,12 @@
       "tn_carr": 77.72
     },
     {
-      "cliente": "*ITAMBÉ",
-      "prog": 6,
-      "carr": 3,
+      "cliente": "COPELMI",
+      "prog": 7,
+      "carr": 4,
       "falta": 3,
-      "tn_prev": 225.1,
-      "tn_carr": 113.1
+      "tn_prev": 248.87,
+      "tn_carr": 133.87
     },
     {
       "cliente": "DESCARGA MINÉRIO",
@@ -67,12 +67,12 @@
       "tn_carr": 77.12
     },
     {
-      "cliente": "COPELMI",
+      "cliente": "*ITAMBÉ",
       "prog": 6,
-      "carr": 4,
-      "falta": 2,
-      "tn_prev": 217.87,
-      "tn_carr": 133.87
+      "carr": 6,
+      "falta": 0,
+      "tn_prev": 223.88,
+      "tn_carr": 223.88
     },
     {
       "cliente": "COQUE METALURGICO",
@@ -85,26 +85,18 @@
     {
       "cliente": "TRINDADE MINERAÇÃO",
       "prog": 5,
-      "carr": 2,
-      "falta": 3,
-      "tn_prev": 183.98,
-      "tn_carr": 72.48
+      "carr": 5,
+      "falta": 0,
+      "tn_prev": 176.6,
+      "tn_carr": 176.6
     },
     {
       "cliente": "INTERCEMENT",
       "prog": 4,
-      "carr": 0,
-      "falta": 4,
-      "tn_prev": 148.0,
-      "tn_carr": 0.0
-    },
-    {
-      "cliente": "PETRORECONCAVO",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 100.0,
-      "tn_carr": 0.0
+      "carr": 3,
+      "falta": 1,
+      "tn_prev": 149.56,
+      "tn_carr": 115.56
     },
     {
       "cliente": "CSN ARCOS",
@@ -113,16 +105,32 @@
       "falta": 1,
       "tn_prev": 98.19,
       "tn_carr": 50.19
+    },
+    {
+      "cliente": "PETRORECONCAVO",
+      "prog": 2,
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 97.05,
+      "tn_carr": 47.05
+    },
+    {
+      "cliente": "CSN CANTAGALO",
+      "prog": 1,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 33.0,
+      "tn_carr": 0.0
     }
   ],
   "por_produto": [
     {
       "produto": "PETCOKE",
       "prog": 28,
-      "carr": 9,
-      "falta": 19,
-      "tn_prev": 1167.71,
-      "tn_carr": 402.71
+      "carr": 10,
+      "falta": 18,
+      "tn_prev": 1168.95,
+      "tn_carr": 451.95
     },
     {
       "produto": "COQUE",
@@ -134,11 +142,19 @@
     },
     {
       "produto": "GESSO",
-      "prog": 8,
+      "prog": 9,
+      "carr": 7,
+      "falta": 2,
+      "tn_prev": 355.07,
+      "tn_carr": 274.07
+    },
+    {
+      "produto": "TÉRMICO",
+      "prog": 7,
       "carr": 4,
-      "falta": 4,
-      "tn_prev": 323.29,
-      "tn_carr": 163.29
+      "falta": 3,
+      "tn_prev": 248.87,
+      "tn_carr": 133.87
     },
     {
       "produto": "Trindade",
@@ -147,14 +163,6 @@
       "falta": 4,
       "tn_prev": 224.39,
       "tn_carr": 77.12
-    },
-    {
-      "produto": "TÉRMICO",
-      "prog": 6,
-      "carr": 4,
-      "falta": 2,
-      "tn_prev": 217.87,
-      "tn_carr": 133.87
     },
     {
       "produto": "Csn V. Red",
@@ -167,26 +175,26 @@
     {
       "produto": "Sinter Feed",
       "prog": 5,
-      "carr": 2,
-      "falta": 3,
-      "tn_prev": 183.98,
-      "tn_carr": 72.48
+      "carr": 5,
+      "falta": 0,
+      "tn_prev": 176.6,
+      "tn_carr": 176.6
     },
     {
       "produto": "Ijací",
       "prog": 4,
-      "carr": 0,
-      "falta": 4,
-      "tn_prev": 148.0,
-      "tn_carr": 0.0
+      "carr": 3,
+      "falta": 1,
+      "tn_prev": 149.56,
+      "tn_carr": 115.56
     },
     {
       "produto": "PETRÓLEO",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 100.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 97.05,
+      "tn_carr": 47.05
     }
   ],
   "lotes": [
@@ -243,10 +251,10 @@
       "cliente": "CSN MOC",
       "produto": "PETCOKE",
       "prog": 13,
-      "carr": 6,
-      "falta": 7,
-      "tn_prev": 608.69,
-      "tn_carr": 284.69,
+      "carr": 7,
+      "falta": 6,
+      "tn_prev": 609.93,
+      "tn_carr": 333.93,
       "transportadoras": [
         {
           "nome": "RODOSAFRA (RJ)",
@@ -261,10 +269,10 @@
           "nome": "RODEIRO (RJ)",
           "cnpj": "26178616000302",
           "prog": 11,
-          "carr": 5,
-          "falta": 6,
-          "tn_prev": 534.77,
-          "tn_carr": 246.77
+          "carr": 6,
+          "falta": 5,
+          "tn_prev": 536.01,
+          "tn_carr": 296.01
         }
       ]
     },
@@ -359,23 +367,23 @@
       ]
     },
     {
-      "lote": "*ITAMBÉ - GESSO - MAGIC CELESTE - PILHA 19",
-      "cliente": "*ITAMBÉ",
-      "produto": "GESSO",
-      "prog": 6,
-      "carr": 3,
+      "lote": "COPELMI- TÉRMICO MV ATLAS S - EXP. DIRETA",
+      "cliente": "COPELMI",
+      "produto": "TÉRMICO",
+      "prog": 7,
+      "carr": 4,
       "falta": 3,
-      "tn_prev": 225.1,
-      "tn_carr": 113.1,
+      "tn_prev": 248.87,
+      "tn_carr": 133.87,
       "transportadoras": [
         {
-          "nome": "PAULISTA TRANSP. (SC)",
-          "cnpj": "80776784000264",
-          "prog": 6,
-          "carr": 3,
+          "nome": "PAGANI (SC)",
+          "cnpj": "26291836000186",
+          "prog": 7,
+          "carr": 4,
           "falta": 3,
-          "tn_prev": 225.1,
-          "tn_carr": 113.1
+          "tn_prev": 248.87,
+          "tn_carr": 133.87
         }
       ]
     },
@@ -410,23 +418,23 @@
       ]
     },
     {
-      "lote": "COPELMI- TÉRMICO MV ATLAS S - EXP. DIRETA",
-      "cliente": "COPELMI",
-      "produto": "TÉRMICO",
+      "lote": "*ITAMBÉ - GESSO - MAGIC CELESTE - PILHA 19",
+      "cliente": "*ITAMBÉ",
+      "produto": "GESSO",
       "prog": 6,
-      "carr": 4,
-      "falta": 2,
-      "tn_prev": 217.87,
-      "tn_carr": 133.87,
+      "carr": 6,
+      "falta": 0,
+      "tn_prev": 223.88,
+      "tn_carr": 223.88,
       "transportadoras": [
         {
-          "nome": "PAGANI (SC)",
-          "cnpj": "26291836000186",
+          "nome": "PAULISTA TRANSP. (SC)",
+          "cnpj": "80776784000264",
           "prog": 6,
-          "carr": 4,
-          "falta": 2,
-          "tn_prev": 217.87,
-          "tn_carr": 133.87
+          "carr": 6,
+          "falta": 0,
+          "tn_prev": 223.88,
+          "tn_carr": 223.88
         }
       ]
     },
@@ -456,19 +464,19 @@
       "cliente": "TRINDADE MINERAÇÃO",
       "produto": "Sinter Feed",
       "prog": 5,
-      "carr": 2,
-      "falta": 3,
-      "tn_prev": 183.98,
-      "tn_carr": 72.48,
+      "carr": 5,
+      "falta": 0,
+      "tn_prev": 176.6,
+      "tn_carr": 176.6,
       "transportadoras": [
         {
           "nome": "RODEIRO (MG)",
           "cnpj": "26178616000140",
           "prog": 5,
-          "carr": 2,
-          "falta": 3,
-          "tn_prev": 183.98,
-          "tn_carr": 72.48
+          "carr": 5,
+          "falta": 0,
+          "tn_prev": 176.6,
+          "tn_carr": 176.6
         }
       ]
     },
@@ -477,40 +485,19 @@
       "cliente": "INTERCEMENT",
       "produto": "Ijací",
       "prog": 4,
-      "carr": 0,
-      "falta": 4,
-      "tn_prev": 148.0,
-      "tn_carr": 0.0,
+      "carr": 3,
+      "falta": 1,
+      "tn_prev": 149.56,
+      "tn_carr": 115.56,
       "transportadoras": [
         {
           "nome": "AR MACEDO (RJ)",
           "cnpj": "08443139000383",
           "prog": 4,
-          "carr": 0,
-          "falta": 4,
-          "tn_prev": 148.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "PETRORECONCAVO - PETROLEO - GUAMARE",
-      "cliente": "PETRORECONCAVO",
-      "produto": "PETRÓLEO",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 100.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "MINAS TRADING (RN)",
-          "cnpj": "05456420001091",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 100.0,
-          "tn_carr": 0.0
+          "carr": 3,
+          "falta": 1,
+          "tn_prev": 149.56,
+          "tn_carr": 115.56
         }
       ]
     },
@@ -532,6 +519,48 @@
           "falta": 1,
           "tn_prev": 98.19,
           "tn_carr": 50.19
+        }
+      ]
+    },
+    {
+      "lote": "PETRORECONCAVO - PETROLEO - GUAMARE",
+      "cliente": "PETRORECONCAVO",
+      "produto": "PETRÓLEO",
+      "prog": 2,
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 97.05,
+      "tn_carr": 47.05,
+      "transportadoras": [
+        {
+          "nome": "MINAS TRADING (RN)",
+          "cnpj": "05456420001091",
+          "prog": 2,
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 97.05,
+          "tn_carr": 47.05
+        }
+      ]
+    },
+    {
+      "lote": "CSN CANTAGALO - GESSO - LAWIN ARROW - PILHA 53- PEDIDO NOVEMBRO",
+      "cliente": "CSN CANTAGALO",
+      "produto": "GESSO",
+      "prog": 1,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 33.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "EXP. ROTA LIVRE (RJ)",
+          "cnpj": "26240904000269",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 33.0,
+          "tn_carr": 0.0
         }
       ]
     }
