@@ -1,12 +1,12 @@
 {
   "data_relatorio": "29/11/2026",
-  "gerado_em": "2026-11-29T08:34:21",
-  "atualizado_em": "2026-11-29T11:35:21",
+  "gerado_em": "2026-11-29T09:00:09",
+  "atualizado_em": "2026-11-29T12:05:30",
   "totais": {
-    "prog": 18,
+    "prog": 22,
     "carr": 0,
-    "falta": 18,
-    "tn_prev": 780.88,
+    "falta": 22,
+    "tn_prev": 923.88,
     "tn_carr": 0.0
   },
   "por_cliente": [
@@ -16,6 +16,14 @@
       "carr": 0,
       "falta": 7,
       "tn_prev": 321.0,
+      "tn_carr": 0.0
+    },
+    {
+      "cliente": "CSN P. LEOPOLDO",
+      "prog": 5,
+      "carr": 0,
+      "falta": 5,
+      "tn_prev": 182.0,
       "tn_carr": 0.0
     },
     {
@@ -51,14 +59,6 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "CSN P. LEOPOLDO",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 39.0,
-      "tn_carr": 0.0
-    },
-    {
       "cliente": "DESCARGA MINÉRIO",
       "prog": 1,
       "carr": 0,
@@ -70,10 +70,10 @@
   "por_produto": [
     {
       "produto": "PETCOKE",
-      "prog": 9,
+      "prog": 13,
       "carr": 0,
-      "falta": 9,
-      "tn_prev": 408.0,
+      "falta": 13,
+      "tn_prev": 551.0,
       "tn_carr": 0.0
     },
     {
@@ -119,6 +119,27 @@
           "carr": 0,
           "falta": 7,
           "tn_prev": 321.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "CSN P. LEOPOLDO - PETCOKE - MINAS PORT - MV SILHOUETTE - PILHA 59",
+      "cliente": "CSN P. LEOPOLDO",
+      "produto": "PETCOKE",
+      "prog": 5,
+      "carr": 0,
+      "falta": 5,
+      "tn_prev": 182.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 5,
+          "carr": 0,
+          "falta": 5,
+          "tn_prev": 182.0,
           "tn_carr": 0.0
         }
       ]
@@ -203,27 +224,6 @@
           "carr": 0,
           "falta": 1,
           "tn_prev": 48.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "CSN P. LEOPOLDO - PETCOKE - MINAS PORT - MV SILHOUETTE - PILHA 59",
-      "cliente": "CSN P. LEOPOLDO",
-      "produto": "PETCOKE",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 39.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 39.0,
           "tn_carr": 0.0
         }
       ]
