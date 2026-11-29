@@ -1,13 +1,13 @@
 {
   "data_relatorio": "29/11/2026",
-  "gerado_em": "2026-11-29T13:00:05",
-  "atualizado_em": "2026-11-29T16:05:23",
+  "gerado_em": "2026-11-29T14:00:13",
+  "atualizado_em": "2026-11-29T17:05:23",
   "totais": {
-    "prog": 36,
-    "carr": 14,
-    "falta": 22,
-    "tn_prev": 1485.44,
-    "tn_carr": 620.2
+    "prog": 37,
+    "carr": 18,
+    "falta": 19,
+    "tn_prev": 1527.05,
+    "tn_carr": 801.45
   },
   "por_cliente": [
     {
@@ -19,20 +19,28 @@
       "tn_carr": 94.04
     },
     {
+      "cliente": "DESCARGA MINÉRIO",
+      "prog": 6,
+      "carr": 1,
+      "falta": 5,
+      "tn_prev": 213.52,
+      "tn_carr": 36.92
+    },
+    {
       "cliente": "CSN ARCOS",
       "prog": 5,
-      "carr": 2,
-      "falta": 3,
-      "tn_prev": 210.8,
-      "tn_carr": 79.8
+      "carr": 4,
+      "falta": 1,
+      "tn_prev": 212.78,
+      "tn_carr": 164.78
     },
     {
       "cliente": "CSN BARROSO",
       "prog": 4,
-      "carr": 3,
-      "falta": 1,
-      "tn_prev": 188.75,
-      "tn_carr": 143.75
+      "carr": 4,
+      "falta": 0,
+      "tn_prev": 192.95,
+      "tn_carr": 192.95
     },
     {
       "cliente": "COQUE METALURGICO",
@@ -51,20 +59,12 @@
       "tn_carr": 37.85
     },
     {
-      "cliente": "DESCARGA MINÉRIO",
-      "prog": 5,
-      "carr": 1,
-      "falta": 4,
-      "tn_prev": 177.16,
-      "tn_carr": 36.92
-    },
-    {
       "cliente": "PETRORECONCAVO",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 96.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 95.07,
+      "tn_carr": 47.07
     },
     {
       "cliente": "CSN CANTAGALO",
@@ -79,18 +79,26 @@
     {
       "produto": "PETCOKE",
       "prog": 18,
-      "carr": 6,
-      "falta": 12,
-      "tn_prev": 740.64,
-      "tn_carr": 275.64
+      "carr": 7,
+      "falta": 11,
+      "tn_prev": 744.84,
+      "tn_carr": 324.84
     },
     {
       "produto": "GESSO",
       "prog": 7,
-      "carr": 3,
-      "falta": 4,
-      "tn_prev": 287.0,
-      "tn_carr": 123.0
+      "carr": 5,
+      "falta": 2,
+      "tn_prev": 288.98,
+      "tn_carr": 207.98
+    },
+    {
+      "produto": "Trindade",
+      "prog": 6,
+      "carr": 1,
+      "falta": 5,
+      "tn_prev": 213.52,
+      "tn_carr": 36.92
     },
     {
       "produto": "Csn V. Red",
@@ -101,20 +109,12 @@
       "tn_carr": 184.64
     },
     {
-      "produto": "Trindade",
-      "prog": 5,
-      "carr": 1,
-      "falta": 4,
-      "tn_prev": 177.16,
-      "tn_carr": 36.92
-    },
-    {
       "produto": "PETRÓLEO",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 96.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 95.07,
+      "tn_carr": 47.07
     }
   ],
   "lotes": [
@@ -140,23 +140,44 @@
       ]
     },
     {
+      "lote": "DESCARGA MINÉRIO - TRINDADE - SINTER FEED - PILHA 18",
+      "cliente": "DESCARGA MINÉRIO",
+      "produto": "Trindade",
+      "prog": 6,
+      "carr": 1,
+      "falta": 5,
+      "tn_prev": 213.52,
+      "tn_carr": 36.92,
+      "transportadoras": [
+        {
+          "nome": "EMPREENDIMENTOS RODEIRO S/A",
+          "cnpj": "26178616000140",
+          "prog": 6,
+          "carr": 1,
+          "falta": 5,
+          "tn_prev": 213.52,
+          "tn_carr": 36.92
+        }
+      ]
+    },
+    {
       "lote": "CSN ARCOS - GESSO - LAWIN ARROW - PILHA 53- PEDIDO NOVEMBRO",
       "cliente": "CSN ARCOS",
       "produto": "GESSO",
       "prog": 5,
-      "carr": 2,
-      "falta": 3,
-      "tn_prev": 210.8,
-      "tn_carr": 79.8,
+      "carr": 4,
+      "falta": 1,
+      "tn_prev": 212.78,
+      "tn_carr": 164.78,
       "transportadoras": [
         {
           "nome": "AR MACEDO (RJ)",
           "cnpj": "08443139000383",
           "prog": 5,
-          "carr": 2,
-          "falta": 3,
-          "tn_prev": 210.8,
-          "tn_carr": 79.8
+          "carr": 4,
+          "falta": 1,
+          "tn_prev": 212.78,
+          "tn_carr": 164.78
         }
       ]
     },
@@ -165,10 +186,10 @@
       "cliente": "CSN BARROSO",
       "produto": "PETCOKE",
       "prog": 4,
-      "carr": 3,
-      "falta": 1,
-      "tn_prev": 188.75,
-      "tn_carr": 143.75,
+      "carr": 4,
+      "falta": 0,
+      "tn_prev": 192.95,
+      "tn_carr": 192.95,
       "transportadoras": [
         {
           "nome": "RODOSAFRA (RJ)",
@@ -183,10 +204,10 @@
           "nome": "RODEIRO (RJ)",
           "cnpj": "26178616000302",
           "prog": 3,
-          "carr": 2,
-          "falta": 1,
-          "tn_prev": 140.76,
-          "tn_carr": 95.76
+          "carr": 3,
+          "falta": 0,
+          "tn_prev": 144.96,
+          "tn_carr": 144.96
         }
       ]
     },
@@ -233,44 +254,23 @@
       ]
     },
     {
-      "lote": "DESCARGA MINÉRIO - TRINDADE - SINTER FEED - PILHA 18",
-      "cliente": "DESCARGA MINÉRIO",
-      "produto": "Trindade",
-      "prog": 5,
-      "carr": 1,
-      "falta": 4,
-      "tn_prev": 177.16,
-      "tn_carr": 36.92,
-      "transportadoras": [
-        {
-          "nome": "EMPREENDIMENTOS RODEIRO S/A",
-          "cnpj": "26178616000140",
-          "prog": 5,
-          "carr": 1,
-          "falta": 4,
-          "tn_prev": 177.16,
-          "tn_carr": 36.92
-        }
-      ]
-    },
-    {
       "lote": "PETRORECONCAVO - PETROLEO - GUAMARE",
       "cliente": "PETRORECONCAVO",
       "produto": "PETRÓLEO",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 96.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 95.07,
+      "tn_carr": 47.07,
       "transportadoras": [
         {
           "nome": "MINAS TRADING (RN)",
           "cnpj": "05456420001091",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 96.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 95.07,
+          "tn_carr": 47.07
         }
       ]
     },
