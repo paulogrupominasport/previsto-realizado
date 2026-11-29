@@ -1,13 +1,13 @@
 {
   "data_relatorio": "29/11/2026",
-  "gerado_em": "2026-11-29T15:00:07",
-  "atualizado_em": "2026-11-29T18:05:24",
+  "gerado_em": "2026-11-29T16:00:17",
+  "atualizado_em": "2026-11-29T19:05:23",
   "totais": {
-    "prog": 37,
-    "carr": 20,
-    "falta": 17,
-    "tn_prev": 1528.76,
-    "tn_carr": 873.52
+    "prog": 38,
+    "carr": 26,
+    "falta": 12,
+    "tn_prev": 1580.8,
+    "tn_carr": 1110.89
   },
   "por_cliente": [
     {
@@ -19,20 +19,28 @@
       "tn_carr": 94.04
     },
     {
-      "cliente": "DESCARGA MINÉRIO",
-      "prog": 6,
-      "carr": 2,
-      "falta": 4,
-      "tn_prev": 213.54,
-      "tn_carr": 72.3
+      "cliente": "COQUE METALURGICO",
+      "prog": 5,
+      "carr": 5,
+      "falta": 0,
+      "tn_prev": 230.5,
+      "tn_carr": 230.5
     },
     {
       "cliente": "CSN ARCOS",
       "prog": 5,
+      "carr": 5,
+      "falta": 0,
+      "tn_prev": 214.06,
+      "tn_carr": 214.06
+    },
+    {
+      "cliente": "DESCARGA MINÉRIO",
+      "prog": 6,
       "carr": 4,
-      "falta": 1,
-      "tn_prev": 212.78,
-      "tn_carr": 164.78
+      "falta": 2,
+      "tn_prev": 213.63,
+      "tn_carr": 141.72
     },
     {
       "cliente": "CSN BARROSO",
@@ -43,20 +51,12 @@
       "tn_carr": 192.95
     },
     {
-      "cliente": "COQUE METALURGICO",
-      "prog": 4,
-      "carr": 4,
-      "falta": 0,
-      "tn_prev": 184.64,
-      "tn_carr": 184.64
-    },
-    {
       "cliente": "CSN P. LEOPOLDO",
       "prog": 6,
-      "carr": 2,
-      "falta": 4,
-      "tn_prev": 183.54,
-      "tn_carr": 74.54
+      "carr": 3,
+      "falta": 3,
+      "tn_prev": 186.07,
+      "tn_carr": 112.07
     },
     {
       "cliente": "PETRORECONCAVO",
@@ -69,44 +69,44 @@
     {
       "cliente": "CSN CANTAGALO",
       "prog": 2,
-      "carr": 1,
-      "falta": 1,
-      "tn_prev": 76.2,
-      "tn_carr": 43.2
+      "carr": 2,
+      "falta": 0,
+      "tn_prev": 78.48,
+      "tn_carr": 78.48
     }
   ],
   "por_produto": [
     {
       "produto": "PETCOKE",
       "prog": 18,
-      "carr": 8,
-      "falta": 10,
-      "tn_prev": 746.53,
-      "tn_carr": 361.53
+      "carr": 9,
+      "falta": 9,
+      "tn_prev": 749.06,
+      "tn_carr": 399.06
     },
     {
       "produto": "GESSO",
       "prog": 7,
+      "carr": 7,
+      "falta": 0,
+      "tn_prev": 292.54,
+      "tn_carr": 292.54
+    },
+    {
+      "produto": "Csn V. Red",
+      "prog": 5,
       "carr": 5,
-      "falta": 2,
-      "tn_prev": 288.98,
-      "tn_carr": 207.98
+      "falta": 0,
+      "tn_prev": 230.5,
+      "tn_carr": 230.5
     },
     {
       "produto": "Trindade",
       "prog": 6,
-      "carr": 2,
-      "falta": 4,
-      "tn_prev": 213.54,
-      "tn_carr": 72.3
-    },
-    {
-      "produto": "Csn V. Red",
-      "prog": 4,
       "carr": 4,
-      "falta": 0,
-      "tn_prev": 184.64,
-      "tn_carr": 184.64
+      "falta": 2,
+      "tn_prev": 213.63,
+      "tn_carr": 141.72
     },
     {
       "produto": "PETRÓLEO",
@@ -140,23 +140,23 @@
       ]
     },
     {
-      "lote": "DESCARGA MINÉRIO - TRINDADE - SINTER FEED - PILHA 18",
-      "cliente": "DESCARGA MINÉRIO",
-      "produto": "Trindade",
-      "prog": 6,
-      "carr": 2,
-      "falta": 4,
-      "tn_prev": 213.54,
-      "tn_carr": 72.3,
+      "lote": "COQUE METALURGICO - CSN V. RED - PORTO DO AÇU",
+      "cliente": "COQUE METALURGICO",
+      "produto": "Csn V. Red",
+      "prog": 5,
+      "carr": 5,
+      "falta": 0,
+      "tn_prev": 230.5,
+      "tn_carr": 230.5,
       "transportadoras": [
         {
-          "nome": "EMPREENDIMENTOS RODEIRO S/A",
-          "cnpj": "26178616000140",
-          "prog": 6,
-          "carr": 2,
-          "falta": 4,
-          "tn_prev": 213.54,
-          "tn_carr": 72.3
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 5,
+          "carr": 5,
+          "falta": 0,
+          "tn_prev": 230.5,
+          "tn_carr": 230.5
         }
       ]
     },
@@ -165,19 +165,40 @@
       "cliente": "CSN ARCOS",
       "produto": "GESSO",
       "prog": 5,
-      "carr": 4,
-      "falta": 1,
-      "tn_prev": 212.78,
-      "tn_carr": 164.78,
+      "carr": 5,
+      "falta": 0,
+      "tn_prev": 214.06,
+      "tn_carr": 214.06,
       "transportadoras": [
         {
           "nome": "AR MACEDO (RJ)",
           "cnpj": "08443139000383",
           "prog": 5,
+          "carr": 5,
+          "falta": 0,
+          "tn_prev": 214.06,
+          "tn_carr": 214.06
+        }
+      ]
+    },
+    {
+      "lote": "DESCARGA MINÉRIO - TRINDADE - SINTER FEED - PILHA 18",
+      "cliente": "DESCARGA MINÉRIO",
+      "produto": "Trindade",
+      "prog": 6,
+      "carr": 4,
+      "falta": 2,
+      "tn_prev": 213.63,
+      "tn_carr": 141.72,
+      "transportadoras": [
+        {
+          "nome": "EMPREENDIMENTOS RODEIRO S/A",
+          "cnpj": "26178616000140",
+          "prog": 6,
           "carr": 4,
-          "falta": 1,
-          "tn_prev": 212.78,
-          "tn_carr": 164.78
+          "falta": 2,
+          "tn_prev": 213.63,
+          "tn_carr": 141.72
         }
       ]
     },
@@ -212,44 +233,23 @@
       ]
     },
     {
-      "lote": "COQUE METALURGICO - CSN V. RED - PORTO DO AÇU",
-      "cliente": "COQUE METALURGICO",
-      "produto": "Csn V. Red",
-      "prog": 4,
-      "carr": 4,
-      "falta": 0,
-      "tn_prev": 184.64,
-      "tn_carr": 184.64,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 4,
-          "carr": 4,
-          "falta": 0,
-          "tn_prev": 184.64,
-          "tn_carr": 184.64
-        }
-      ]
-    },
-    {
       "lote": "CSN P. LEOPOLDO - PETCOKE - MINAS PORT - MV SILHOUETTE - PILHA 59",
       "cliente": "CSN P. LEOPOLDO",
       "produto": "PETCOKE",
       "prog": 6,
-      "carr": 2,
-      "falta": 4,
-      "tn_prev": 183.54,
-      "tn_carr": 74.54,
+      "carr": 3,
+      "falta": 3,
+      "tn_prev": 186.07,
+      "tn_carr": 112.07,
       "transportadoras": [
         {
           "nome": "RODEIRO (RJ)",
           "cnpj": "26178616000302",
           "prog": 6,
-          "carr": 2,
-          "falta": 4,
-          "tn_prev": 183.54,
-          "tn_carr": 74.54
+          "carr": 3,
+          "falta": 3,
+          "tn_prev": 186.07,
+          "tn_carr": 112.07
         }
       ]
     },
@@ -279,19 +279,19 @@
       "cliente": "CSN CANTAGALO",
       "produto": "GESSO",
       "prog": 2,
-      "carr": 1,
-      "falta": 1,
-      "tn_prev": 76.2,
-      "tn_carr": 43.2,
+      "carr": 2,
+      "falta": 0,
+      "tn_prev": 78.48,
+      "tn_carr": 78.48,
       "transportadoras": [
         {
           "nome": "EXP. ROTA LIVRE (RJ)",
           "cnpj": "26240904000269",
           "prog": 2,
-          "carr": 1,
-          "falta": 1,
-          "tn_prev": 76.2,
-          "tn_carr": 43.2
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 78.48,
+          "tn_carr": 78.48
         }
       ]
     }
