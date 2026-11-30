@@ -1,13 +1,13 @@
 {
   "data_relatorio": "30/11/2026",
-  "gerado_em": "2026-11-30T11:02:13",
-  "atualizado_em": "2026-11-30T14:05:30",
+  "gerado_em": "2026-11-30T12:00:19",
+  "atualizado_em": "2026-11-30T15:05:28",
   "totais": {
-    "prog": 63,
-    "carr": 6,
-    "falta": 57,
-    "tn_prev": 2376.08,
-    "tn_carr": 230.55
+    "prog": 68,
+    "carr": 14,
+    "falta": 54,
+    "tn_prev": 2436.28,
+    "tn_carr": 438.29
   },
   "por_cliente": [
     {
@@ -20,19 +20,19 @@
     },
     {
       "cliente": "ITAMBÉ",
-      "prog": 13,
-      "carr": 2,
-      "falta": 11,
-      "tn_prev": 485.13,
-      "tn_carr": 75.13
+      "prog": 14,
+      "carr": 6,
+      "falta": 8,
+      "tn_prev": 521.41,
+      "tn_carr": 225.41
     },
     {
       "cliente": "SUPREMO",
-      "prog": 11,
-      "carr": 2,
-      "falta": 9,
-      "tn_prev": 417.95,
-      "tn_carr": 78.95
+      "prog": 12,
+      "carr": 4,
+      "falta": 8,
+      "tn_prev": 451.15,
+      "tn_carr": 151.15
     },
     {
       "cliente": "BRASKEM",
@@ -59,6 +59,14 @@
       "tn_carr": 0.0
     },
     {
+      "cliente": "FERGUMINAS",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 112.0,
+      "tn_carr": 0.0
+    },
+    {
       "cliente": "PETRORECONCAVO",
       "prog": 2,
       "carr": 0,
@@ -69,10 +77,10 @@
     {
       "cliente": "RIO DESERTO",
       "prog": 2,
-      "carr": 1,
-      "falta": 1,
+      "carr": 2,
+      "falta": 0,
       "tn_prev": 70.0,
-      "tn_carr": 28.65
+      "tn_carr": 59.19
     },
     {
       "cliente": "NASSAU",
@@ -80,14 +88,6 @@
       "carr": 0,
       "falta": 2,
       "tn_prev": 64.0,
-      "tn_carr": 0.0
-    },
-    {
-      "cliente": "*DESCARGA",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 48.0,
       "tn_carr": 0.0
     },
     {
@@ -99,22 +99,22 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "FERGUMINAS",
+      "cliente": "*DESCARGA",
       "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 28.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": -45.28,
+      "tn_carr": -45.28
     }
   ],
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 25,
-      "carr": 4,
-      "falta": 21,
-      "tn_prev": 951.08,
-      "tn_carr": 154.08
+      "prog": 27,
+      "carr": 11,
+      "falta": 16,
+      "tn_prev": 927.28,
+      "tn_carr": 331.28
     },
     {
       "produto": "Sinter Feed",
@@ -149,6 +149,14 @@
       "tn_carr": 0.0
     },
     {
+      "produto": "Minerio De Ferro",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 112.0,
+      "tn_carr": 0.0
+    },
+    {
       "produto": "PETRÓLEO",
       "prog": 2,
       "carr": 0,
@@ -159,18 +167,10 @@
     {
       "produto": "CARVÃO",
       "prog": 2,
-      "carr": 1,
-      "falta": 1,
+      "carr": 2,
+      "falta": 0,
       "tn_prev": 70.0,
-      "tn_carr": 28.65
-    },
-    {
-      "produto": "Minerio De Ferro",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 28.0,
-      "tn_carr": 0.0
+      "tn_carr": 59.19
     }
   ],
   "lotes": [
@@ -208,38 +208,38 @@
       "lote": "ITAMBÉ - COQUE VERDE -MV CONCARAN - PILHA 22",
       "cliente": "ITAMBÉ",
       "produto": "COQUE",
-      "prog": 13,
-      "carr": 2,
-      "falta": 11,
-      "tn_prev": 485.13,
-      "tn_carr": 75.13,
+      "prog": 14,
+      "carr": 6,
+      "falta": 8,
+      "tn_prev": 521.41,
+      "tn_carr": 225.41,
       "transportadoras": [
         {
           "nome": "TRANSP. TELLES (SC)",
           "cnpj": "78266228000115",
-          "prog": 3,
+          "prog": 4,
           "carr": 0,
-          "falta": 3,
-          "tn_prev": 111.0,
+          "falta": 4,
+          "tn_prev": 149.0,
           "tn_carr": 0.0
         },
         {
           "nome": "ICOOLTRAN (SC)",
           "cnpj": "23839841000192",
           "prog": 4,
-          "carr": 1,
-          "falta": 3,
-          "tn_prev": 149.4,
-          "tn_carr": 37.4
+          "carr": 3,
+          "falta": 1,
+          "tn_prev": 148.13,
+          "tn_carr": 112.13
         },
         {
           "nome": "H.R. TRANSP. (SC)",
           "cnpj": "79838694000190",
           "prog": 6,
-          "carr": 1,
-          "falta": 5,
-          "tn_prev": 224.73,
-          "tn_carr": 37.73
+          "carr": 3,
+          "falta": 3,
+          "tn_prev": 224.28,
+          "tn_carr": 113.28
         }
       ]
     },
@@ -247,11 +247,11 @@
       "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
       "cliente": "SUPREMO",
       "produto": "COQUE",
-      "prog": 11,
-      "carr": 2,
-      "falta": 9,
-      "tn_prev": 417.95,
-      "tn_carr": 78.95,
+      "prog": 12,
+      "carr": 4,
+      "falta": 8,
+      "tn_prev": 451.15,
+      "tn_carr": 151.15,
       "transportadoras": [
         {
           "nome": "PARAISO TRANSP. DE FERTILIZANTES",
@@ -266,19 +266,19 @@
           "nome": "PAGANI (SC)",
           "cnpj": "26291836000186",
           "prog": 3,
-          "carr": 0,
-          "falta": 3,
-          "tn_prev": 111.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 2,
+          "tn_prev": 108.99,
+          "tn_carr": 34.99
         },
         {
           "nome": "ICOOLTRAN (SC)",
           "cnpj": "23839841000192",
-          "prog": 3,
-          "carr": 0,
+          "prog": 4,
+          "carr": 1,
           "falta": 3,
-          "tn_prev": 114.0,
-          "tn_carr": 0.0
+          "tn_prev": 149.21,
+          "tn_carr": 37.21
         },
         {
           "nome": "GWM LOGISTICA INTEGRADA LTDA",
@@ -373,6 +373,27 @@
       ]
     },
     {
+      "lote": "FERGUMINAS - MINERIO DE FERRO- PILHA 72 - ITAÚNA",
+      "cliente": "FERGUMINAS",
+      "produto": "Minerio De Ferro",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 112.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "SOUDOR TRANSPORTES",
+          "cnpj": "35167897000127",
+          "prog": 4,
+          "carr": 0,
+          "falta": 4,
+          "tn_prev": 112.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
       "lote": "PETRORECONCAVO - PETROLEO - GUAMARE",
       "cliente": "PETRORECONCAVO",
       "produto": "PETRÓLEO",
@@ -398,19 +419,19 @@
       "cliente": "RIO DESERTO",
       "produto": "CARVÃO",
       "prog": 2,
-      "carr": 1,
-      "falta": 1,
+      "carr": 2,
+      "falta": 0,
       "tn_prev": 70.0,
-      "tn_carr": 28.65,
+      "tn_carr": 59.19,
       "transportadoras": [
         {
           "nome": "ATR MINHOCAO",
           "cnpj": "66866968000103",
           "prog": 2,
-          "carr": 1,
-          "falta": 1,
+          "carr": 2,
+          "falta": 0,
           "tn_prev": 70.0,
-          "tn_carr": 28.65
+          "tn_carr": 59.19
         }
       ]
     },
@@ -431,27 +452,6 @@
           "carr": 0,
           "falta": 2,
           "tn_prev": 64.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "*DESCARGA - COQUE MET - CSN VOLTA RED",
-      "cliente": "*DESCARGA",
-      "produto": "COQUE",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 48.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 48.0,
           "tn_carr": 0.0
         }
       ]
@@ -478,23 +478,23 @@
       ]
     },
     {
-      "lote": "FERGUMINAS - MINERIO DE FERRO- PILHA 72 - ITAÚNA",
-      "cliente": "FERGUMINAS",
-      "produto": "Minerio De Ferro",
+      "lote": "*DESCARGA - COQUE MET - CSN VOLTA RED",
+      "cliente": "*DESCARGA",
+      "produto": "COQUE",
       "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 28.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": -45.28,
+      "tn_carr": -45.28,
       "transportadoras": [
         {
-          "nome": "SOUDOR TRANSPORTES",
-          "cnpj": "35167897000127",
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
           "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 28.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": -45.28,
+          "tn_carr": -45.28
         }
       ]
     }
