@@ -1,12 +1,12 @@
 {
   "data_relatorio": "30/11/2026",
-  "gerado_em": "2026-11-30T19:00:17",
-  "atualizado_em": "2026-11-30T22:05:27",
+  "gerado_em": "2026-11-30T19:51:22",
+  "atualizado_em": "2026-11-30T22:55:24",
   "totais": {
-    "prog": 95,
+    "prog": 83,
     "carr": 65,
-    "falta": 30,
-    "tn_prev": 3512.58,
+    "falta": 18,
+    "tn_prev": 3056.58,
     "tn_carr": 2292.47
   },
   "por_cliente": [
@@ -17,14 +17,6 @@
       "falta": 4,
       "tn_prev": 709.18,
       "tn_carr": 557.18
-    },
-    {
-      "cliente": "TRINDADE MINERAÇÃO",
-      "prog": 16,
-      "carr": 2,
-      "falta": 14,
-      "tn_prev": 603.75,
-      "tn_carr": 71.75
     },
     {
       "cliente": "SUPREMO",
@@ -81,6 +73,14 @@
       "falta": 4,
       "tn_prev": 154.0,
       "tn_carr": 0.0
+    },
+    {
+      "cliente": "TRINDADE MINERAÇÃO",
+      "prog": 4,
+      "carr": 2,
+      "falta": 2,
+      "tn_prev": 147.75,
+      "tn_carr": 71.75
     },
     {
       "cliente": "RIO DESERTO",
@@ -149,14 +149,6 @@
       "tn_carr": 856.18
     },
     {
-      "produto": "Sinter Feed",
-      "prog": 16,
-      "carr": 2,
-      "falta": 14,
-      "tn_prev": 603.75,
-      "tn_carr": 71.75
-    },
-    {
       "produto": "TÉRMICO",
       "prog": 15,
       "carr": 10,
@@ -195,6 +187,14 @@
       "falta": 4,
       "tn_prev": 154.0,
       "tn_carr": 0.0
+    },
+    {
+      "produto": "Sinter Feed",
+      "prog": 4,
+      "carr": 2,
+      "falta": 2,
+      "tn_prev": 147.75,
+      "tn_carr": 71.75
     },
     {
       "produto": "CARVÃO",
@@ -258,36 +258,6 @@
           "falta": 2,
           "tn_prev": 335.91,
           "tn_carr": 259.91
-        }
-      ]
-    },
-    {
-      "lote": "TRINDADE MINERAÇÃO - SINTER FEED - BARAO COCAIS/MG",
-      "cliente": "TRINDADE MINERAÇÃO",
-      "produto": "Sinter Feed",
-      "prog": 16,
-      "carr": 2,
-      "falta": 14,
-      "tn_prev": 603.75,
-      "tn_carr": 71.75,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (MG)",
-          "cnpj": "26178616000140",
-          "prog": 4,
-          "carr": 2,
-          "falta": 2,
-          "tn_prev": 147.75,
-          "tn_carr": 71.75
-        },
-        {
-          "nome": "MRX TRANSP. (MG)",
-          "cnpj": "26586645000141",
-          "prog": 12,
-          "carr": 0,
-          "falta": 12,
-          "tn_prev": 456.0,
-          "tn_carr": 0.0
         }
       ]
     },
@@ -480,6 +450,27 @@
           "falta": 3,
           "tn_prev": 114.0,
           "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "TRINDADE MINERAÇÃO - SINTER FEED - BARAO COCAIS/MG",
+      "cliente": "TRINDADE MINERAÇÃO",
+      "produto": "Sinter Feed",
+      "prog": 4,
+      "carr": 2,
+      "falta": 2,
+      "tn_prev": 147.75,
+      "tn_carr": 71.75,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (MG)",
+          "cnpj": "26178616000140",
+          "prog": 4,
+          "carr": 2,
+          "falta": 2,
+          "tn_prev": 147.75,
+          "tn_carr": 71.75
         }
       ]
     },
