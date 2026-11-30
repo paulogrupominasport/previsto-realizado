@@ -1,21 +1,21 @@
 {
   "data_relatorio": "30/11/2026",
-  "gerado_em": "2026-11-30T14:00:17",
-  "atualizado_em": "2026-11-30T17:05:25",
+  "gerado_em": "2026-11-30T15:00:17",
+  "atualizado_em": "2026-11-30T18:05:23",
   "totais": {
-    "prog": 76,
-    "carr": 24,
-    "falta": 52,
-    "tn_prev": 2763.34,
-    "tn_carr": 787.33
+    "prog": 81,
+    "carr": 30,
+    "falta": 51,
+    "tn_prev": 2930.19,
+    "tn_carr": 1000.4
   },
   "por_cliente": [
     {
       "cliente": "ITAMBÉ",
-      "prog": 16,
+      "prog": 17,
       "carr": 7,
-      "falta": 9,
-      "tn_prev": 595.69,
+      "falta": 10,
+      "tn_prev": 631.69,
       "tn_carr": 261.69
     },
     {
@@ -29,10 +29,10 @@
     {
       "cliente": "SUPREMO",
       "prog": 12,
-      "carr": 7,
-      "falta": 5,
-      "tn_prev": 453.08,
-      "tn_carr": 267.08
+      "carr": 9,
+      "falta": 3,
+      "tn_prev": 455.28,
+      "tn_carr": 344.28
     },
     {
       "cliente": "BRASKEM",
@@ -53,10 +53,10 @@
     {
       "cliente": "CSN (ARCOS)",
       "prog": 3,
-      "carr": 0,
-      "falta": 3,
+      "carr": 1,
+      "falta": 2,
       "tn_prev": 144.0,
-      "tn_carr": 0.0
+      "tn_carr": 34.99
     },
     {
       "cliente": "CSN CANTAGALO",
@@ -64,6 +64,14 @@
       "carr": 0,
       "falta": 4,
       "tn_prev": 140.0,
+      "tn_carr": 0.0
+    },
+    {
+      "cliente": "COPELMI",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 136.0,
       "tn_carr": 0.0
     },
     {
@@ -77,10 +85,10 @@
     {
       "cliente": "RIO DESERTO",
       "prog": 3,
-      "carr": 2,
-      "falta": 1,
+      "carr": 3,
+      "falta": 0,
       "tn_prev": 105.0,
-      "tn_carr": 59.19
+      "tn_carr": 87.42
     },
     {
       "cliente": "PETRORECONCAVO",
@@ -93,25 +101,25 @@
     {
       "cliente": "*ITAMBÉ",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 76.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 76.14,
+      "tn_carr": 38.14
     },
     {
       "cliente": "NASSAU",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 64.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 66.51,
+      "tn_carr": 34.51
     },
     {
-      "cliente": "COPELMI",
+      "cliente": "BELLUNO",
       "prog": 1,
       "carr": 0,
       "falta": 1,
-      "tn_prev": 37.0,
+      "tn_prev": 27.0,
       "tn_carr": 0.0
     },
     {
@@ -126,11 +134,11 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 29,
-      "carr": 15,
-      "falta": 14,
-      "tn_prev": 1003.49,
-      "tn_carr": 483.49
+      "prog": 30,
+      "carr": 17,
+      "falta": 13,
+      "tn_prev": 1041.69,
+      "tn_carr": 560.69
     },
     {
       "produto": "Sinter Feed",
@@ -142,19 +150,19 @@
     },
     {
       "produto": "TÉRMICO",
-      "prog": 9,
+      "prog": 12,
       "carr": 1,
-      "falta": 8,
-      "tn_prev": 339.0,
+      "falta": 11,
+      "tn_prev": 438.0,
       "tn_carr": 47.82
     },
     {
       "produto": "GESSO",
       "prog": 8,
-      "carr": 0,
-      "falta": 8,
-      "tn_prev": 280.0,
-      "tn_carr": 0.0
+      "carr": 2,
+      "falta": 6,
+      "tn_prev": 282.65,
+      "tn_carr": 72.65
     },
     {
       "produto": "Csn V. Red",
@@ -167,10 +175,10 @@
     {
       "produto": "PETCOKE",
       "prog": 3,
-      "carr": 0,
-      "falta": 3,
+      "carr": 1,
+      "falta": 2,
       "tn_prev": 144.0,
-      "tn_carr": 0.0
+      "tn_carr": 34.99
     },
     {
       "produto": "Minerio De Ferro",
@@ -183,10 +191,10 @@
     {
       "produto": "CARVÃO",
       "prog": 3,
-      "carr": 2,
-      "falta": 1,
+      "carr": 3,
+      "falta": 0,
       "tn_prev": 105.0,
-      "tn_carr": 59.19
+      "tn_carr": 87.42
     },
     {
       "produto": "PETRÓLEO",
@@ -195,6 +203,14 @@
       "falta": 1,
       "tn_prev": 97.03,
       "tn_carr": 47.03
+    },
+    {
+      "produto": "Premium Hvb",
+      "prog": 1,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 27.0,
+      "tn_carr": 0.0
     }
   ],
   "lotes": [
@@ -202,10 +218,10 @@
       "lote": "ITAMBÉ - COQUE VERDE -MV CONCARAN - PILHA 22",
       "cliente": "ITAMBÉ",
       "produto": "COQUE",
-      "prog": 16,
+      "prog": 17,
       "carr": 7,
-      "falta": 9,
-      "tn_prev": 595.69,
+      "falta": 10,
+      "tn_prev": 631.69,
       "tn_carr": 261.69,
       "transportadoras": [
         {
@@ -229,10 +245,10 @@
         {
           "nome": "H.R. TRANSP. (SC)",
           "cnpj": "79838694000190",
-          "prog": 7,
+          "prog": 8,
           "carr": 3,
-          "falta": 4,
-          "tn_prev": 260.28,
+          "falta": 5,
+          "tn_prev": 296.28,
           "tn_carr": 113.28
         }
       ]
@@ -272,28 +288,28 @@
       "cliente": "SUPREMO",
       "produto": "COQUE",
       "prog": 12,
-      "carr": 7,
-      "falta": 5,
-      "tn_prev": 453.08,
-      "tn_carr": 267.08,
+      "carr": 9,
+      "falta": 3,
+      "tn_prev": 455.28,
+      "tn_carr": 344.28,
       "transportadoras": [
         {
           "nome": "PARAISO TRANSP. DE FERTILIZANTES",
           "cnpj": "15058185000162",
           "prog": 3,
-          "carr": 2,
-          "falta": 1,
-          "tn_prev": 116.74,
-          "tn_carr": 78.74
+          "carr": 3,
+          "falta": 0,
+          "tn_prev": 117.66,
+          "tn_carr": 117.66
         },
         {
           "nome": "PAGANI (SC)",
           "cnpj": "26291836000186",
           "prog": 3,
-          "carr": 1,
-          "falta": 2,
-          "tn_prev": 108.99,
-          "tn_carr": 34.99
+          "carr": 2,
+          "falta": 1,
+          "tn_prev": 110.27,
+          "tn_carr": 73.27
         },
         {
           "nome": "ICOOLTRAN (SC)",
@@ -380,19 +396,19 @@
       "cliente": "CSN (ARCOS)",
       "produto": "PETCOKE",
       "prog": 3,
-      "carr": 0,
-      "falta": 3,
+      "carr": 1,
+      "falta": 2,
       "tn_prev": 144.0,
-      "tn_carr": 0.0,
+      "tn_carr": 34.99,
       "transportadoras": [
         {
           "nome": "MR LOG (SC)",
           "cnpj": "58324544000199",
           "prog": 3,
-          "carr": 0,
-          "falta": 3,
+          "carr": 1,
+          "falta": 2,
           "tn_prev": 144.0,
-          "tn_carr": 0.0
+          "tn_carr": 34.99
         }
       ]
     },
@@ -413,6 +429,27 @@
           "carr": 0,
           "falta": 4,
           "tn_prev": 140.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "COPELMI- TÉRMICO MV ATLAS S - PILHA 23",
+      "cliente": "COPELMI",
+      "produto": "TÉRMICO",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 136.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "PAGANI (SC)",
+          "cnpj": "26291836000186",
+          "prog": 4,
+          "carr": 0,
+          "falta": 4,
+          "tn_prev": 136.0,
           "tn_carr": 0.0
         }
       ]
@@ -443,19 +480,19 @@
       "cliente": "RIO DESERTO",
       "produto": "CARVÃO",
       "prog": 3,
-      "carr": 2,
-      "falta": 1,
+      "carr": 3,
+      "falta": 0,
       "tn_prev": 105.0,
-      "tn_carr": 59.19,
+      "tn_carr": 87.42,
       "transportadoras": [
         {
           "nome": "ATR MINHOCAO",
           "cnpj": "66866968000103",
           "prog": 3,
-          "carr": 2,
-          "falta": 1,
+          "carr": 3,
+          "falta": 0,
           "tn_prev": 105.0,
-          "tn_carr": 59.19
+          "tn_carr": 87.42
         }
       ]
     },
@@ -485,19 +522,19 @@
       "cliente": "*ITAMBÉ",
       "produto": "GESSO",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 76.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 76.14,
+      "tn_carr": 38.14,
       "transportadoras": [
         {
           "nome": "PAULISTA TRANSP. (SC)",
           "cnpj": "80776784000264",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 76.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 76.14,
+          "tn_carr": 38.14
         }
       ]
     },
@@ -506,39 +543,39 @@
       "cliente": "NASSAU",
       "produto": "GESSO",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 64.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 66.51,
+      "tn_carr": 34.51,
       "transportadoras": [
         {
           "nome": "RANGEL (RJ)",
           "cnpj": "47836361000136",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 64.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 66.51,
+          "tn_carr": 34.51
         }
       ]
     },
     {
-      "lote": "COPELMI- TÉRMICO MV ATLAS S - PILHA 23",
-      "cliente": "COPELMI",
-      "produto": "TÉRMICO",
+      "lote": "BELLUNO - PREMIUM HVB - PACIFIC TALENT - PILHA 91",
+      "cliente": "BELLUNO",
+      "produto": "Premium Hvb",
       "prog": 1,
       "carr": 0,
       "falta": 1,
-      "tn_prev": 37.0,
+      "tn_prev": 27.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
-          "nome": "PAGANI (SC)",
-          "cnpj": "26291836000186",
+          "nome": "BELLUNO (SC)",
+          "cnpj": "83163576000105",
           "prog": 1,
           "carr": 0,
           "falta": 1,
-          "tn_prev": 37.0,
+          "tn_prev": 27.0,
           "tn_carr": 0.0
         }
       ]
