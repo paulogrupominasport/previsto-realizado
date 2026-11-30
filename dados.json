@@ -1,13 +1,13 @@
 {
   "data_relatorio": "30/11/2026",
-  "gerado_em": "2026-11-30T10:00:06",
-  "atualizado_em": "2026-11-30T13:05:24",
+  "gerado_em": "2026-11-30T11:02:13",
+  "atualizado_em": "2026-11-30T14:05:30",
   "totais": {
-    "prog": 58,
-    "carr": 4,
-    "falta": 54,
-    "tn_prev": 2107.35,
-    "tn_carr": 145.0
+    "prog": 63,
+    "carr": 6,
+    "falta": 57,
+    "tn_prev": 2376.08,
+    "tn_carr": 230.55
   },
   "por_cliente": [
     {
@@ -21,10 +21,10 @@
     {
       "cliente": "ITAMBÉ",
       "prog": 13,
-      "carr": 1,
-      "falta": 12,
-      "tn_prev": 485.4,
-      "tn_carr": 37.4
+      "carr": 2,
+      "falta": 11,
+      "tn_prev": 485.13,
+      "tn_carr": 75.13
     },
     {
       "cliente": "SUPREMO",
@@ -36,10 +36,18 @@
     },
     {
       "cliente": "BRASKEM",
-      "prog": 9,
+      "prog": 8,
+      "carr": 1,
+      "falta": 7,
+      "tn_prev": 302.0,
+      "tn_carr": 47.82
+    },
+    {
+      "cliente": "COQUE METALURGICO",
+      "prog": 4,
       "carr": 0,
-      "falta": 9,
-      "tn_prev": 258.0,
+      "falta": 4,
+      "tn_prev": 154.0,
       "tn_carr": 0.0
     },
     {
@@ -59,6 +67,14 @@
       "tn_carr": 0.0
     },
     {
+      "cliente": "RIO DESERTO",
+      "prog": 2,
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 70.0,
+      "tn_carr": 28.65
+    },
+    {
       "cliente": "NASSAU",
       "prog": 2,
       "carr": 0,
@@ -67,11 +83,11 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "COQUE METALURGICO",
+      "cliente": "*DESCARGA",
       "prog": 1,
       "carr": 0,
       "falta": 1,
-      "tn_prev": 40.0,
+      "tn_prev": 48.0,
       "tn_carr": 0.0
     },
     {
@@ -83,22 +99,22 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "RIO DESERTO",
+      "cliente": "FERGUMINAS",
       "prog": 1,
-      "carr": 1,
-      "falta": 0,
-      "tn_prev": 35.0,
-      "tn_carr": 28.65
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 28.0,
+      "tn_carr": 0.0
     }
   ],
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 24,
-      "carr": 3,
+      "prog": 25,
+      "carr": 4,
       "falta": 21,
-      "tn_prev": 903.35,
-      "tn_carr": 116.35
+      "tn_prev": 951.08,
+      "tn_carr": 154.08
     },
     {
       "produto": "Sinter Feed",
@@ -110,11 +126,11 @@
     },
     {
       "produto": "TÉRMICO",
-      "prog": 9,
-      "carr": 0,
-      "falta": 9,
-      "tn_prev": 258.0,
-      "tn_carr": 0.0
+      "prog": 8,
+      "carr": 1,
+      "falta": 7,
+      "tn_prev": 302.0,
+      "tn_carr": 47.82
     },
     {
       "produto": "GESSO",
@@ -122,6 +138,14 @@
       "carr": 0,
       "falta": 7,
       "tn_prev": 242.0,
+      "tn_carr": 0.0
+    },
+    {
+      "produto": "Csn V. Red",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 154.0,
       "tn_carr": 0.0
     },
     {
@@ -133,20 +157,20 @@
       "tn_carr": 0.0
     },
     {
-      "produto": "Csn V. Red",
+      "produto": "CARVÃO",
+      "prog": 2,
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 70.0,
+      "tn_carr": 28.65
+    },
+    {
+      "produto": "Minerio De Ferro",
       "prog": 1,
       "carr": 0,
       "falta": 1,
-      "tn_prev": 40.0,
+      "tn_prev": 28.0,
       "tn_carr": 0.0
-    },
-    {
-      "produto": "CARVÃO",
-      "prog": 1,
-      "carr": 1,
-      "falta": 0,
-      "tn_prev": 35.0,
-      "tn_carr": 28.65
     }
   ],
   "lotes": [
@@ -185,10 +209,10 @@
       "cliente": "ITAMBÉ",
       "produto": "COQUE",
       "prog": 13,
-      "carr": 1,
-      "falta": 12,
-      "tn_prev": 485.4,
-      "tn_carr": 37.4,
+      "carr": 2,
+      "falta": 11,
+      "tn_prev": 485.13,
+      "tn_carr": 75.13,
       "transportadoras": [
         {
           "nome": "TRANSP. TELLES (SC)",
@@ -212,10 +236,10 @@
           "nome": "H.R. TRANSP. (SC)",
           "cnpj": "79838694000190",
           "prog": 6,
-          "carr": 0,
-          "falta": 6,
-          "tn_prev": 225.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 5,
+          "tn_prev": 224.73,
+          "tn_carr": 37.73
         }
       ]
     },
@@ -271,11 +295,11 @@
       "lote": "BRASKEM - TÉRMICO MV TI DAWN - PILHA 94",
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
-      "prog": 9,
-      "carr": 0,
-      "falta": 9,
-      "tn_prev": 258.0,
-      "tn_carr": 0.0,
+      "prog": 8,
+      "carr": 1,
+      "falta": 7,
+      "tn_prev": 302.0,
+      "tn_carr": 47.82,
       "transportadoras": [
         {
           "nome": "MR LOG (SC)",
@@ -289,10 +313,40 @@
         {
           "nome": "CANEVER (SC)",
           "cnpj": "42029409000180",
-          "prog": 2,
+          "prog": 1,
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 48.0,
+          "tn_carr": 47.82
+        }
+      ]
+    },
+    {
+      "lote": "COQUE METALURGICO - CSN V. RED - PORTO DO AÇU",
+      "cliente": "COQUE METALURGICO",
+      "produto": "Csn V. Red",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 154.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "EXP. ROTA LIVRE (RJ)",
+          "cnpj": "26240904000269",
+          "prog": 1,
           "carr": 0,
-          "falta": 2,
-          "tn_prev": 4.0,
+          "falta": 1,
+          "tn_prev": 40.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "AR MACEDO (RJ)",
+          "cnpj": "08443139000383",
+          "prog": 3,
+          "carr": 0,
+          "falta": 3,
+          "tn_prev": 114.0,
           "tn_carr": 0.0
         }
       ]
@@ -340,6 +394,27 @@
       ]
     },
     {
+      "lote": "RIO DESERTO - REJEITO DE CARVÃO - R4",
+      "cliente": "RIO DESERTO",
+      "produto": "CARVÃO",
+      "prog": 2,
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 70.0,
+      "tn_carr": 28.65,
+      "transportadoras": [
+        {
+          "nome": "ATR MINHOCAO",
+          "cnpj": "66866968000103",
+          "prog": 2,
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 70.0,
+          "tn_carr": 28.65
+        }
+      ]
+    },
+    {
       "lote": "NASSAU - GESSO - LAWIN ARROW - PILHA 53",
       "cliente": "NASSAU",
       "produto": "GESSO",
@@ -361,22 +436,22 @@
       ]
     },
     {
-      "lote": "COQUE METALURGICO - CSN V. RED - PORTO DO AÇU",
-      "cliente": "COQUE METALURGICO",
-      "produto": "Csn V. Red",
+      "lote": "*DESCARGA - COQUE MET - CSN VOLTA RED",
+      "cliente": "*DESCARGA",
+      "produto": "COQUE",
       "prog": 1,
       "carr": 0,
       "falta": 1,
-      "tn_prev": 40.0,
+      "tn_prev": 48.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
-          "nome": "EXP. ROTA LIVRE (RJ)",
-          "cnpj": "26240904000269",
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
           "prog": 1,
           "carr": 0,
           "falta": 1,
-          "tn_prev": 40.0,
+          "tn_prev": 48.0,
           "tn_carr": 0.0
         }
       ]
@@ -403,23 +478,23 @@
       ]
     },
     {
-      "lote": "RIO DESERTO - REJEITO DE CARVÃO - R4",
-      "cliente": "RIO DESERTO",
-      "produto": "CARVÃO",
+      "lote": "FERGUMINAS - MINERIO DE FERRO- PILHA 72 - ITAÚNA",
+      "cliente": "FERGUMINAS",
+      "produto": "Minerio De Ferro",
       "prog": 1,
-      "carr": 1,
-      "falta": 0,
-      "tn_prev": 35.0,
-      "tn_carr": 28.65,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 28.0,
+      "tn_carr": 0.0,
       "transportadoras": [
         {
-          "nome": "ATR MINHOCAO",
-          "cnpj": "66866968000103",
+          "nome": "SOUDOR TRANSPORTES",
+          "cnpj": "35167897000127",
           "prog": 1,
-          "carr": 1,
-          "falta": 0,
-          "tn_prev": 35.0,
-          "tn_carr": 28.65
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 28.0,
+          "tn_carr": 0.0
         }
       ]
     }
