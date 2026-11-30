@@ -8445,32 +8445,38 @@
     }
   },
   "2026-11-30": {
-    "gerado_em": "2026-11-30T08:00:08",
-    "atualizado_em": "2026-11-30T11:05:25",
+    "gerado_em": "2026-11-30T09:00:07",
+    "atualizado_em": "2026-11-30T12:05:26",
     "totais": {
-      "prog": 21,
-      "carr": 0,
-      "falta": 21,
-      "tn_prev": 828.0,
-      "tn_carr": 0.0
+      "prog": 41,
+      "carr": 2,
+      "falta": 39,
+      "tn_prev": 1567.4,
+      "tn_carr": 76.4
     },
     "por_cliente": {
       "ITAMBÉ": {
-        "prog": 7,
-        "carr": 0,
-        "tn_prev": 264.0,
-        "tn_carr": 0.0
+        "prog": 15,
+        "carr": 1,
+        "tn_prev": 566.4,
+        "tn_carr": 37.4
       },
       "SUPREMO": {
-        "prog": 6,
-        "carr": 0,
-        "tn_prev": 228.0,
-        "tn_carr": 0.0
+        "prog": 8,
+        "carr": 1,
+        "tn_prev": 304.0,
+        "tn_carr": 39.0
       },
       "CSN BARROSO": {
-        "prog": 3,
+        "prog": 5,
         "carr": 0,
-        "tn_prev": 126.0,
+        "tn_prev": 202.0,
+        "tn_carr": 0.0
+      },
+      "BRASKEM": {
+        "prog": 4,
+        "carr": 0,
+        "tn_prev": 145.0,
         "tn_carr": 0.0
       },
       "PETRORECONCAVO": {
@@ -8479,19 +8485,31 @@
         "tn_prev": 100.0,
         "tn_carr": 0.0
       },
+      "TRINDADE MINERAÇÃO": {
+        "prog": 2,
+        "carr": 0,
+        "tn_prev": 73.0,
+        "tn_carr": 0.0
+      },
+      "NASSAU": {
+        "prog": 2,
+        "carr": 0,
+        "tn_prev": 64.0,
+        "tn_carr": 0.0
+      },
       "COQUE METALURGICO": {
         "prog": 1,
         "carr": 0,
         "tn_prev": 40.0,
         "tn_carr": 0.0
       },
-      "RIO DESERTO": {
+      "*ITAMBÉ": {
         "prog": 1,
         "carr": 0,
-        "tn_prev": 35.0,
+        "tn_prev": 38.0,
         "tn_carr": 0.0
       },
-      "TRINDADE MINERAÇÃO": {
+      "RIO DESERTO": {
         "prog": 1,
         "carr": 0,
         "tn_prev": 35.0,
@@ -8500,21 +8518,39 @@
     },
     "por_produto": {
       "COQUE": {
-        "prog": 13,
-        "carr": 0,
-        "tn_prev": 492.0,
-        "tn_carr": 0.0
+        "prog": 23,
+        "carr": 2,
+        "tn_prev": 870.4,
+        "tn_carr": 76.4
       },
       "PETCOKE": {
+        "prog": 5,
+        "carr": 0,
+        "tn_prev": 202.0,
+        "tn_carr": 0.0
+      },
+      "TÉRMICO": {
+        "prog": 4,
+        "carr": 0,
+        "tn_prev": 145.0,
+        "tn_carr": 0.0
+      },
+      "GESSO": {
         "prog": 3,
         "carr": 0,
-        "tn_prev": 126.0,
+        "tn_prev": 102.0,
         "tn_carr": 0.0
       },
       "PETRÓLEO": {
         "prog": 2,
         "carr": 0,
         "tn_prev": 100.0,
+        "tn_carr": 0.0
+      },
+      "Sinter Feed": {
+        "prog": 2,
+        "carr": 0,
+        "tn_prev": 73.0,
         "tn_carr": 0.0
       },
       "Csn V. Red": {
@@ -8524,12 +8560,6 @@
         "tn_carr": 0.0
       },
       "CARVÃO": {
-        "prog": 1,
-        "carr": 0,
-        "tn_prev": 35.0,
-        "tn_carr": 0.0
-      },
-      "Sinter Feed": {
         "prog": 1,
         "carr": 0,
         "tn_prev": 35.0,
