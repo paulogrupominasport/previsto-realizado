@@ -1,22 +1,30 @@
 {
   "data_relatorio": "01/12/2026",
-  "gerado_em": "2026-12-01T10:00:08",
-  "atualizado_em": "2026-12-01T13:05:27",
+  "gerado_em": "2026-12-01T11:00:05",
+  "atualizado_em": "2026-12-01T14:05:25",
   "totais": {
-    "prog": 78,
-    "carr": 6,
-    "falta": 72,
-    "tn_prev": 3109.82,
-    "tn_carr": 254.36
+    "prog": 81,
+    "carr": 11,
+    "falta": 70,
+    "tn_prev": 3191.55,
+    "tn_carr": 442.09
   },
   "por_cliente": [
     {
       "cliente": "ITAMBÉ",
       "prog": 20,
-      "carr": 0,
-      "falta": 20,
-      "tn_prev": 773.0,
-      "tn_carr": 0.0
+      "carr": 2,
+      "falta": 18,
+      "tn_prev": 772.91,
+      "tn_carr": 85.91
+    },
+    {
+      "cliente": "COPELMI",
+      "prog": 11,
+      "carr": 3,
+      "falta": 8,
+      "tn_prev": 391.82,
+      "tn_carr": 101.82
     },
     {
       "cliente": "CSN (ARCOS)",
@@ -35,28 +43,20 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "BRASKEM",
-      "prog": 8,
-      "carr": 2,
-      "falta": 6,
-      "tn_prev": 339.0,
-      "tn_carr": 84.8
-    },
-    {
-      "cliente": "COPELMI",
-      "prog": 8,
-      "carr": 0,
-      "falta": 8,
-      "tn_prev": 288.0,
-      "tn_carr": 0.0
-    },
-    {
       "cliente": "SUPREMO",
-      "prog": 6,
+      "prog": 7,
       "carr": 0,
-      "falta": 6,
-      "tn_prev": 225.0,
+      "falta": 7,
+      "tn_prev": 263.0,
       "tn_carr": 0.0
+    },
+    {
+      "cliente": "BRASKEM",
+      "prog": 6,
+      "carr": 2,
+      "falta": 4,
+      "tn_prev": 243.0,
+      "tn_carr": 84.8
     },
     {
       "cliente": "COQUE METALURGICO",
@@ -99,6 +99,14 @@
       "tn_carr": 0.0
     },
     {
+      "cliente": "SUPREMO POMERODE",
+      "prog": 1,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 36.0,
+      "tn_carr": 0.0
+    },
+    {
       "cliente": "DESCARGA MINÉRIO",
       "prog": 1,
       "carr": 0,
@@ -110,19 +118,19 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 26,
-      "carr": 0,
+      "prog": 28,
+      "carr": 2,
       "falta": 26,
-      "tn_prev": 998.0,
-      "tn_carr": 0.0
+      "tn_prev": 1071.91,
+      "tn_carr": 85.91
     },
     {
       "produto": "TÉRMICO",
-      "prog": 16,
-      "carr": 2,
-      "falta": 14,
-      "tn_prev": 627.0,
-      "tn_carr": 84.8
+      "prog": 17,
+      "carr": 5,
+      "falta": 12,
+      "tn_prev": 634.82,
+      "tn_carr": 186.62
     },
     {
       "produto": "GESSO",
@@ -179,10 +187,10 @@
       "cliente": "ITAMBÉ",
       "produto": "COQUE",
       "prog": 20,
-      "carr": 0,
-      "falta": 20,
-      "tn_prev": 773.0,
-      "tn_carr": 0.0,
+      "carr": 2,
+      "falta": 18,
+      "tn_prev": 772.91,
+      "tn_carr": 85.91,
       "transportadoras": [
         {
           "nome": "TRANSP. TELLES (SC)",
@@ -197,19 +205,40 @@
           "nome": "TRANSP. BONTORIN (SC)",
           "cnpj": "81429755000299",
           "prog": 6,
-          "carr": 0,
-          "falta": 6,
-          "tn_prev": 246.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 5,
+          "tn_prev": 246.58,
+          "tn_carr": 48.58
         },
         {
           "nome": "H.R. TRANSP. (SC)",
           "cnpj": "79838694000190",
           "prog": 7,
-          "carr": 0,
-          "falta": 7,
-          "tn_prev": 261.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 6,
+          "tn_prev": 260.33,
+          "tn_carr": 37.33
+        }
+      ]
+    },
+    {
+      "lote": "COPELMI- TÉRMICO MV ATLAS S - PILHA 23",
+      "cliente": "COPELMI",
+      "produto": "TÉRMICO",
+      "prog": 11,
+      "carr": 3,
+      "falta": 8,
+      "tn_prev": 391.82,
+      "tn_carr": 101.82,
+      "transportadoras": [
+        {
+          "nome": "PAGANI (SC)",
+          "cnpj": "26291836000186",
+          "prog": 11,
+          "carr": 3,
+          "falta": 8,
+          "tn_prev": 391.82,
+          "tn_carr": 101.82
         }
       ]
     },
@@ -265,13 +294,61 @@
       ]
     },
     {
+      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
+      "cliente": "SUPREMO",
+      "produto": "COQUE",
+      "prog": 7,
+      "carr": 0,
+      "falta": 7,
+      "tn_prev": 263.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "PARAISO TRANSP. DE FERTILIZANTES",
+          "cnpj": "15058185000162",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 38.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "PAGANI (SC)",
+          "cnpj": "26291836000186",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 75.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "ICOOLTRAN (SC)",
+          "cnpj": "23839841000192",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 74.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "GWM LOGISTICA INTEGRADA LTDA",
+          "cnpj": "34462809000408",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 76.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
       "lote": "BRASKEM - TÉRMICO MV TI DAWN - PILHA 94",
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
-      "prog": 8,
+      "prog": 6,
       "carr": 2,
-      "falta": 6,
-      "tn_prev": 339.0,
+      "falta": 4,
+      "tn_prev": 243.0,
       "tn_carr": 84.8,
       "transportadoras": [
         {
@@ -281,15 +358,6 @@
           "carr": 0,
           "falta": 1,
           "tn_prev": 35.0,
-          "tn_carr": 0.0
-        },
-        {
-          "nome": "MR LOG (SC)",
-          "cnpj": "58324544000199",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 96.0,
           "tn_carr": 0.0
         },
         {
@@ -318,66 +386,6 @@
           "falta": 1,
           "tn_prev": 76.0,
           "tn_carr": 37.75
-        }
-      ]
-    },
-    {
-      "lote": "COPELMI- TÉRMICO MV ATLAS S - PILHA 23",
-      "cliente": "COPELMI",
-      "produto": "TÉRMICO",
-      "prog": 8,
-      "carr": 0,
-      "falta": 8,
-      "tn_prev": 288.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "PAGANI (SC)",
-          "cnpj": "26291836000186",
-          "prog": 8,
-          "carr": 0,
-          "falta": 8,
-          "tn_prev": 288.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
-      "cliente": "SUPREMO",
-      "produto": "COQUE",
-      "prog": 6,
-      "carr": 0,
-      "falta": 6,
-      "tn_prev": 225.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "PAGANI (SC)",
-          "cnpj": "26291836000186",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 75.0,
-          "tn_carr": 0.0
-        },
-        {
-          "nome": "ICOOLTRAN (SC)",
-          "cnpj": "23839841000192",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 74.0,
-          "tn_carr": 0.0
-        },
-        {
-          "nome": "GWM LOGISTICA INTEGRADA LTDA",
-          "cnpj": "34462809000408",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 76.0,
-          "tn_carr": 0.0
         }
       ]
     },
@@ -482,6 +490,27 @@
           "carr": 0,
           "falta": 2,
           "tn_prev": 64.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "SUPREMO POMERODE - COQUE VERDE -MV CONCARAN- PILHA 24",
+      "cliente": "SUPREMO POMERODE",
+      "produto": "COQUE",
+      "prog": 1,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 36.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "ICOOLTRAN (SC)",
+          "cnpj": "23839841000192",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 36.0,
           "tn_carr": 0.0
         }
       ]
