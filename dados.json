@@ -1,13 +1,13 @@
 {
   "data_relatorio": "01/12/2026",
-  "gerado_em": "2026-12-01T17:00:09",
-  "atualizado_em": "2026-12-01T20:05:27",
+  "gerado_em": "2026-12-01T17:29:38",
+  "atualizado_em": "2026-12-01T20:35:33",
   "totais": {
-    "prog": 132,
-    "carr": 68,
-    "falta": 64,
-    "tn_prev": 5293.59,
-    "tn_carr": 2587.63
+    "prog": 134,
+    "carr": 69,
+    "falta": 65,
+    "tn_prev": 5360.85,
+    "tn_carr": 2634.89
   },
   "por_cliente": [
     {
@@ -20,35 +20,27 @@
     },
     {
       "cliente": "ITAMBÉ",
-      "prog": 23,
+      "prog": 24,
       "carr": 19,
-      "falta": 4,
-      "tn_prev": 858.44,
+      "falta": 5,
+      "tn_prev": 906.44,
       "tn_carr": 696.44
     },
     {
       "cliente": "TRINDADE MINERAÇÃO",
-      "prog": 12,
+      "prog": 13,
       "carr": 7,
-      "falta": 5,
-      "tn_prev": 463.24,
+      "falta": 6,
+      "tn_prev": 501.24,
       "tn_carr": 273.24
     },
     {
       "cliente": "COQUE METALURGICO",
       "prog": 10,
-      "carr": 6,
-      "falta": 4,
-      "tn_prev": 445.31,
-      "tn_carr": 269.4
-    },
-    {
-      "cliente": "SUPREMO",
-      "prog": 11,
-      "carr": 4,
-      "falta": 7,
-      "tn_prev": 425.99,
-      "tn_carr": 151.99
+      "carr": 7,
+      "falta": 3,
+      "tn_prev": 442.57,
+      "tn_carr": 316.66
     },
     {
       "cliente": "CSN (ARCOS)",
@@ -57,6 +49,14 @@
       "falta": 0,
       "tn_prev": 385.86,
       "tn_carr": 288.76
+    },
+    {
+      "cliente": "SUPREMO",
+      "prog": 10,
+      "carr": 4,
+      "falta": 6,
+      "tn_prev": 377.99,
+      "tn_carr": 151.99
     },
     {
       "cliente": "COPELMI",
@@ -115,19 +115,19 @@
       "tn_carr": 68.98
     },
     {
+      "cliente": "SUPREMO POMERODE",
+      "prog": 2,
+      "carr": 0,
+      "falta": 2,
+      "tn_prev": 68.0,
+      "tn_carr": 0.0
+    },
+    {
       "cliente": "CSN BARROSO",
       "prog": 1,
       "carr": 0,
       "falta": 1,
       "tn_prev": 48.0,
-      "tn_carr": 0.0
-    },
-    {
-      "cliente": "SUPREMO POMERODE",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 36.0,
       "tn_carr": 0.0
     },
     {
@@ -142,10 +142,10 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 69,
+      "prog": 70,
       "carr": 25,
-      "falta": 44,
-      "tn_prev": 2746.43,
+      "falta": 45,
+      "tn_prev": 2778.43,
       "tn_carr": 930.01
     },
     {
@@ -157,6 +157,14 @@
       "tn_carr": 589.45
     },
     {
+      "produto": "Sinter Feed",
+      "prog": 13,
+      "carr": 7,
+      "falta": 6,
+      "tn_prev": 501.24,
+      "tn_carr": 273.24
+    },
+    {
       "produto": "GESSO",
       "prog": 13,
       "carr": 5,
@@ -165,20 +173,12 @@
       "tn_carr": 189.74
     },
     {
-      "produto": "Sinter Feed",
-      "prog": 12,
-      "carr": 7,
-      "falta": 5,
-      "tn_prev": 463.24,
-      "tn_carr": 273.24
-    },
-    {
       "produto": "Csn V. Red",
       "prog": 10,
-      "carr": 6,
-      "falta": 4,
-      "tn_prev": 445.31,
-      "tn_carr": 269.4
+      "carr": 7,
+      "falta": 3,
+      "tn_prev": 442.57,
+      "tn_carr": 316.66
     },
     {
       "produto": "PETCOKE",
@@ -240,10 +240,10 @@
       "lote": "ITAMBÉ - COQUE VERDE -MV CONCARAN - PILHA 22",
       "cliente": "ITAMBÉ",
       "produto": "COQUE",
-      "prog": 23,
+      "prog": 24,
       "carr": 19,
-      "falta": 4,
-      "tn_prev": 858.4361,
+      "falta": 5,
+      "tn_prev": 906.4361,
       "tn_carr": 696.4361,
       "transportadoras": [
         {
@@ -267,10 +267,10 @@
         {
           "nome": "ICOOLTRAN (SC)",
           "cnpj": "23839841000192",
-          "prog": 2,
+          "prog": 3,
           "carr": 1,
-          "falta": 1,
-          "tn_prev": 88.68,
+          "falta": 2,
+          "tn_prev": 136.68,
           "tn_carr": 40.68
         },
         {
@@ -288,19 +288,19 @@
       "lote": "TRINDADE MINERAÇÃO - SINTER FEED - BARAO COCAIS/MG",
       "cliente": "TRINDADE MINERAÇÃO",
       "produto": "Sinter Feed",
-      "prog": 12,
+      "prog": 13,
       "carr": 7,
-      "falta": 5,
-      "tn_prev": 463.24,
+      "falta": 6,
+      "tn_prev": 501.24,
       "tn_carr": 273.24,
       "transportadoras": [
         {
           "nome": "RODEIRO (MG)",
           "cnpj": "26178616000140",
-          "prog": 5,
+          "prog": 6,
           "carr": 1,
-          "falta": 4,
-          "tn_prev": 187.96,
+          "falta": 5,
+          "tn_prev": 225.96,
           "tn_carr": 35.96
         },
         {
@@ -319,10 +319,10 @@
       "cliente": "COQUE METALURGICO",
       "produto": "Csn V. Red",
       "prog": 10,
-      "carr": 6,
-      "falta": 4,
-      "tn_prev": 445.31,
-      "tn_carr": 269.4,
+      "carr": 7,
+      "falta": 3,
+      "tn_prev": 442.57,
+      "tn_carr": 316.66,
       "transportadoras": [
         {
           "nome": "RODEIRO (RJ)",
@@ -337,58 +337,10 @@
           "nome": "EXP. ROTA LIVRE (RJ)",
           "cnpj": "26240904000269",
           "prog": 5,
-          "carr": 4,
-          "falta": 1,
-          "tn_prev": 208.97,
-          "tn_carr": 177.06
-        }
-      ]
-    },
-    {
-      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
-      "cliente": "SUPREMO",
-      "produto": "COQUE",
-      "prog": 11,
-      "carr": 4,
-      "falta": 7,
-      "tn_prev": 425.99,
-      "tn_carr": 151.99,
-      "transportadoras": [
-        {
-          "nome": "PARAISO TRANSP. DE FERTILIZANTES",
-          "cnpj": "15058185000162",
-          "prog": 4,
-          "carr": 1,
-          "falta": 3,
-          "tn_prev": 151.8,
-          "tn_carr": 37.8
-        },
-        {
-          "nome": "PAGANI (SC)",
-          "cnpj": "26291836000186",
-          "prog": 2,
-          "carr": 2,
+          "carr": 5,
           "falta": 0,
-          "tn_prev": 75.5,
-          "tn_carr": 75.5
-        },
-        {
-          "nome": "ICOOLTRAN (SC)",
-          "cnpj": "23839841000192",
-          "prog": 3,
-          "carr": 1,
-          "falta": 2,
-          "tn_prev": 122.69,
-          "tn_carr": 38.69
-        },
-        {
-          "nome": "GWM LOGISTICA INTEGRADA LTDA",
-          "cnpj": "34462809000408",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 76.0,
-          "tn_carr": 0.0
+          "tn_prev": 206.23,
+          "tn_carr": 224.32
         }
       ]
     },
@@ -419,6 +371,54 @@
           "falta": 0,
           "tn_prev": 96.5,
           "tn_carr": 82.61
+        }
+      ]
+    },
+    {
+      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
+      "cliente": "SUPREMO",
+      "produto": "COQUE",
+      "prog": 10,
+      "carr": 4,
+      "falta": 6,
+      "tn_prev": 377.99,
+      "tn_carr": 151.99,
+      "transportadoras": [
+        {
+          "nome": "PARAISO TRANSP. DE FERTILIZANTES",
+          "cnpj": "15058185000162",
+          "prog": 4,
+          "carr": 1,
+          "falta": 3,
+          "tn_prev": 151.8,
+          "tn_carr": 37.8
+        },
+        {
+          "nome": "PAGANI (SC)",
+          "cnpj": "26291836000186",
+          "prog": 2,
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 75.5,
+          "tn_carr": 75.5
+        },
+        {
+          "nome": "ICOOLTRAN (SC)",
+          "cnpj": "23839841000192",
+          "prog": 2,
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 74.69,
+          "tn_carr": 38.69
+        },
+        {
+          "nome": "GWM LOGISTICA INTEGRADA LTDA",
+          "cnpj": "34462809000408",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 76.0,
+          "tn_carr": 0.0
         }
       ]
     },
@@ -606,6 +606,27 @@
       ]
     },
     {
+      "lote": "SUPREMO POMERODE - COQUE VERDE -MV CONCARAN- PILHA 24",
+      "cliente": "SUPREMO POMERODE",
+      "produto": "COQUE",
+      "prog": 2,
+      "carr": 0,
+      "falta": 2,
+      "tn_prev": 68.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "ICOOLTRAN (SC)",
+          "cnpj": "23839841000192",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 68.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
       "lote": "CSN BARROSO - PETCOKE - MINAS PORT - MV SILHOUETTE - PILHA 59",
       "cliente": "CSN BARROSO",
       "produto": "PETCOKE",
@@ -622,27 +643,6 @@
           "carr": 0,
           "falta": 1,
           "tn_prev": 48.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "SUPREMO POMERODE - COQUE VERDE -MV CONCARAN- PILHA 24",
-      "cliente": "SUPREMO POMERODE",
-      "produto": "COQUE",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 36.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "ICOOLTRAN (SC)",
-          "cnpj": "23839841000192",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 36.0,
           "tn_carr": 0.0
         }
       ]
