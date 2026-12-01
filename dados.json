@@ -1,15 +1,23 @@
 {
   "data_relatorio": "01/12/2026",
-  "gerado_em": "2026-12-01T13:33:24",
-  "atualizado_em": "2026-12-01T16:35:29",
+  "gerado_em": "2026-12-01T14:00:11",
+  "atualizado_em": "2026-12-01T17:05:36",
   "totais": {
-    "prog": 99,
-    "carr": 32,
-    "falta": 67,
-    "tn_prev": 3977.04,
-    "tn_carr": 1262.61
+    "prog": 122,
+    "carr": 35,
+    "falta": 87,
+    "tn_prev": 4902.04,
+    "tn_carr": 1364.17
   },
   "por_cliente": [
+    {
+      "cliente": "CIM. LIZ",
+      "prog": 24,
+      "carr": 0,
+      "falta": 24,
+      "tn_prev": 970.0,
+      "tn_carr": 0.0
+    },
     {
       "cliente": "ITAMBÉ",
       "prog": 22,
@@ -21,10 +29,10 @@
     {
       "cliente": "CSN (ARCOS)",
       "prog": 14,
-      "carr": 9,
-      "falta": 5,
+      "carr": 12,
+      "falta": 2,
       "tn_prev": 672.0,
-      "tn_carr": 351.93
+      "tn_carr": 453.49
     },
     {
       "cliente": "TRINDADE MINERAÇÃO",
@@ -115,14 +123,6 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "CIM. LIZ",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 45.0,
-      "tn_carr": 0.0
-    },
-    {
       "cliente": "SUPREMO POMERODE",
       "prog": 1,
       "carr": 0,
@@ -142,19 +142,19 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 33,
+      "prog": 56,
       "carr": 9,
-      "falta": 24,
-      "tn_prev": 1286.77,
+      "falta": 47,
+      "tn_prev": 2211.77,
       "tn_carr": 348.43
     },
     {
       "produto": "PETCOKE",
       "prog": 15,
-      "carr": 9,
-      "falta": 6,
+      "carr": 12,
+      "falta": 3,
       "tn_prev": 720.0,
-      "tn_carr": 351.93
+      "tn_carr": 453.49
     },
     {
       "produto": "TÉRMICO",
@@ -206,6 +206,36 @@
     }
   ],
   "lotes": [
+    {
+      "lote": "CIM. LIZ - COQUE VERDE - EXP DIRETA ST OLGA",
+      "cliente": "CIM. LIZ",
+      "produto": "COQUE",
+      "prog": 24,
+      "carr": 0,
+      "falta": 24,
+      "tn_prev": 970.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 9,
+          "carr": 0,
+          "falta": 9,
+          "tn_prev": 411.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "LENARGE (RJ)",
+          "cnpj": "02870124000315",
+          "prog": 15,
+          "carr": 0,
+          "falta": 15,
+          "tn_prev": 559.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
     {
       "lote": "ITAMBÉ - COQUE VERDE -MV CONCARAN - PILHA 22",
       "cliente": "ITAMBÉ",
@@ -259,19 +289,19 @@
       "cliente": "CSN (ARCOS)",
       "produto": "PETCOKE",
       "prog": 14,
-      "carr": 9,
-      "falta": 5,
+      "carr": 12,
+      "falta": 2,
       "tn_prev": 672.0,
-      "tn_carr": 351.93,
+      "tn_carr": 453.49,
       "transportadoras": [
         {
           "nome": "MR LOG (SC)",
           "cnpj": "58324544000199",
           "prog": 9,
-          "carr": 5,
-          "falta": 4,
+          "carr": 8,
+          "falta": 1,
           "tn_prev": 432.0,
-          "tn_carr": 182.37
+          "tn_carr": 283.93
         },
         {
           "nome": "CANEVER (SC)",
@@ -583,27 +613,6 @@
           "carr": 0,
           "falta": 1,
           "tn_prev": 48.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "CIM. LIZ - COQUE VERDE - EXP DIRETA ST OLGA",
-      "cliente": "CIM. LIZ",
-      "produto": "COQUE",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 45.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 45.0,
           "tn_carr": 0.0
         }
       ]
