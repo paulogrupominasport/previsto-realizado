@@ -1,13 +1,13 @@
 {
   "data_relatorio": "01/12/2026",
-  "gerado_em": "2026-12-01T09:00:08",
-  "atualizado_em": "2026-12-01T12:05:26",
+  "gerado_em": "2026-12-01T10:00:08",
+  "atualizado_em": "2026-12-01T13:05:27",
   "totais": {
-    "prog": 68,
-    "carr": 4,
-    "falta": 64,
-    "tn_prev": 2751.82,
-    "tn_carr": 169.56
+    "prog": 78,
+    "carr": 6,
+    "falta": 72,
+    "tn_prev": 3109.82,
+    "tn_carr": 254.36
   },
   "por_cliente": [
     {
@@ -37,17 +37,25 @@
     {
       "cliente": "BRASKEM",
       "prog": 8,
-      "carr": 0,
-      "falta": 8,
+      "carr": 2,
+      "falta": 6,
       "tn_prev": 339.0,
-      "tn_carr": 0.0
+      "tn_carr": 84.8
     },
     {
       "cliente": "COPELMI",
-      "prog": 7,
+      "prog": 8,
       "carr": 0,
-      "falta": 7,
-      "tn_prev": 257.0,
+      "falta": 8,
+      "tn_prev": 288.0,
+      "tn_carr": 0.0
+    },
+    {
+      "cliente": "SUPREMO",
+      "prog": 6,
+      "carr": 0,
+      "falta": 6,
+      "tn_prev": 225.0,
       "tn_carr": 0.0
     },
     {
@@ -56,6 +64,14 @@
       "carr": 0,
       "falta": 4,
       "tn_prev": 200.0,
+      "tn_carr": 0.0
+    },
+    {
+      "cliente": "*ITAMBÉ",
+      "prog": 5,
+      "carr": 0,
+      "falta": 5,
+      "tn_prev": 190.0,
       "tn_carr": 0.0
     },
     {
@@ -75,19 +91,11 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "SUPREMO",
+      "cliente": "NASSAU",
       "prog": 2,
       "carr": 0,
       "falta": 2,
-      "tn_prev": 76.0,
-      "tn_carr": 0.0
-    },
-    {
-      "cliente": "*ITAMBÉ",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 76.0,
+      "tn_prev": 64.0,
       "tn_carr": 0.0
     },
     {
@@ -102,18 +110,26 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 22,
+      "prog": 26,
       "carr": 0,
-      "falta": 22,
-      "tn_prev": 849.0,
+      "falta": 26,
+      "tn_prev": 998.0,
       "tn_carr": 0.0
     },
     {
       "produto": "TÉRMICO",
-      "prog": 15,
+      "prog": 16,
+      "carr": 2,
+      "falta": 14,
+      "tn_prev": 627.0,
+      "tn_carr": 84.8
+    },
+    {
+      "produto": "GESSO",
+      "prog": 11,
       "carr": 0,
-      "falta": 15,
-      "tn_prev": 596.0,
+      "falta": 11,
+      "tn_prev": 390.0,
       "tn_carr": 0.0
     },
     {
@@ -130,14 +146,6 @@
       "carr": 0,
       "falta": 10,
       "tn_prev": 380.0,
-      "tn_carr": 0.0
-    },
-    {
-      "produto": "GESSO",
-      "prog": 6,
-      "carr": 0,
-      "falta": 6,
-      "tn_prev": 212.0,
       "tn_carr": 0.0
     },
     {
@@ -261,10 +269,10 @@
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
       "prog": 8,
-      "carr": 0,
-      "falta": 8,
+      "carr": 2,
+      "falta": 6,
       "tn_prev": 339.0,
-      "tn_carr": 0.0,
+      "tn_carr": 84.8,
       "transportadoras": [
         {
           "nome": "ROTA 101 (SC)",
@@ -297,19 +305,19 @@
           "nome": "CANEVER (SC)",
           "cnpj": "42029409000180",
           "prog": 1,
-          "carr": 0,
-          "falta": 1,
+          "carr": 1,
+          "falta": 0,
           "tn_prev": 48.0,
-          "tn_carr": 0.0
+          "tn_carr": 47.05
         },
         {
           "nome": "ATR MINHOCAO",
           "cnpj": "66866968000103",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
+          "carr": 1,
+          "falta": 1,
           "tn_prev": 76.0,
-          "tn_carr": 0.0
+          "tn_carr": 37.75
         }
       ]
     },
@@ -317,19 +325,58 @@
       "lote": "COPELMI- TÉRMICO MV ATLAS S - PILHA 23",
       "cliente": "COPELMI",
       "produto": "TÉRMICO",
-      "prog": 7,
+      "prog": 8,
       "carr": 0,
-      "falta": 7,
-      "tn_prev": 257.0,
+      "falta": 8,
+      "tn_prev": 288.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
           "nome": "PAGANI (SC)",
           "cnpj": "26291836000186",
-          "prog": 7,
+          "prog": 8,
           "carr": 0,
-          "falta": 7,
-          "tn_prev": 257.0,
+          "falta": 8,
+          "tn_prev": 288.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
+      "cliente": "SUPREMO",
+      "produto": "COQUE",
+      "prog": 6,
+      "carr": 0,
+      "falta": 6,
+      "tn_prev": 225.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "PAGANI (SC)",
+          "cnpj": "26291836000186",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 75.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "ICOOLTRAN (SC)",
+          "cnpj": "23839841000192",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 74.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "GWM LOGISTICA INTEGRADA LTDA",
+          "cnpj": "34462809000408",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 76.0,
           "tn_carr": 0.0
         }
       ]
@@ -351,6 +398,27 @@
           "carr": 0,
           "falta": 4,
           "tn_prev": 200.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "*ITAMBÉ - GESSO - MAGIC CELESTE - PILHA 19",
+      "cliente": "*ITAMBÉ",
+      "produto": "GESSO",
+      "prog": 5,
+      "carr": 0,
+      "falta": 5,
+      "tn_prev": 190.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "PAULISTA TRANSP. (SC)",
+          "cnpj": "80776784000264",
+          "prog": 5,
+          "carr": 0,
+          "falta": 5,
+          "tn_prev": 190.0,
           "tn_carr": 0.0
         }
       ]
@@ -398,43 +466,22 @@
       ]
     },
     {
-      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
-      "cliente": "SUPREMO",
-      "produto": "COQUE",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 76.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "GWM LOGISTICA INTEGRADA LTDA",
-          "cnpj": "34462809000408",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 76.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "*ITAMBÉ - GESSO - MAGIC CELESTE - PILHA 19",
-      "cliente": "*ITAMBÉ",
+      "lote": "NASSAU - GESSO - LAWIN ARROW - PILHA 53",
+      "cliente": "NASSAU",
       "produto": "GESSO",
       "prog": 2,
       "carr": 0,
       "falta": 2,
-      "tn_prev": 76.0,
+      "tn_prev": 64.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
-          "nome": "PAULISTA TRANSP. (SC)",
-          "cnpj": "80776784000264",
+          "nome": "RANGEL (RJ)",
+          "cnpj": "47836361000136",
           "prog": 2,
           "carr": 0,
           "falta": 2,
-          "tn_prev": 76.0,
+          "tn_prev": 64.0,
           "tn_carr": 0.0
         }
       ]
