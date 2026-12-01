@@ -1,30 +1,30 @@
 {
   "data_relatorio": "01/12/2026",
-  "gerado_em": "2026-12-01T14:00:11",
-  "atualizado_em": "2026-12-01T17:05:36",
+  "gerado_em": "2026-12-01T15:00:11",
+  "atualizado_em": "2026-12-01T18:05:47",
   "totais": {
-    "prog": 122,
-    "carr": 35,
-    "falta": 87,
-    "tn_prev": 4902.04,
-    "tn_carr": 1364.17
+    "prog": 132,
+    "carr": 44,
+    "falta": 88,
+    "tn_prev": 5325.65,
+    "tn_carr": 1680.41
   },
   "por_cliente": [
     {
       "cliente": "CIM. LIZ",
-      "prog": 24,
+      "prog": 32,
       "carr": 0,
-      "falta": 24,
-      "tn_prev": 970.0,
+      "falta": 32,
+      "tn_prev": 1346.0,
       "tn_carr": 0.0
     },
     {
       "cliente": "ITAMBÉ",
-      "prog": 22,
-      "carr": 9,
-      "falta": 13,
-      "tn_prev": 850.43,
-      "tn_carr": 348.43
+      "prog": 23,
+      "carr": 13,
+      "falta": 10,
+      "tn_prev": 856.83,
+      "tn_carr": 475.83
     },
     {
       "cliente": "CSN (ARCOS)",
@@ -51,6 +51,14 @@
       "tn_carr": 204.89
     },
     {
+      "cliente": "SUPREMO",
+      "prog": 8,
+      "carr": 1,
+      "falta": 7,
+      "tn_prev": 301.25,
+      "tn_carr": 38.25
+    },
+    {
       "cliente": "COQUE METALURGICO",
       "prog": 6,
       "carr": 5,
@@ -59,20 +67,12 @@
       "tn_carr": 233.22
     },
     {
-      "cliente": "SUPREMO",
-      "prog": 7,
-      "carr": 0,
-      "falta": 7,
-      "tn_prev": 263.0,
-      "tn_carr": 0.0
-    },
-    {
       "cliente": "BRASKEM",
       "prog": 6,
-      "carr": 2,
-      "falta": 4,
+      "carr": 5,
+      "falta": 1,
       "tn_prev": 243.0,
-      "tn_carr": 84.8
+      "tn_carr": 200.43
     },
     {
       "cliente": "*ITAMBÉ",
@@ -109,10 +109,10 @@
     {
       "cliente": "NASSAU",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 64.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 66.96,
+      "tn_carr": 34.96
     },
     {
       "cliente": "CSN BARROSO",
@@ -142,11 +142,11 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 56,
-      "carr": 9,
-      "falta": 47,
-      "tn_prev": 2211.77,
-      "tn_carr": 348.43
+      "prog": 66,
+      "carr": 14,
+      "falta": 52,
+      "tn_prev": 2632.42,
+      "tn_carr": 514.08
     },
     {
       "produto": "PETCOKE",
@@ -159,10 +159,10 @@
     {
       "produto": "TÉRMICO",
       "prog": 17,
-      "carr": 8,
-      "falta": 9,
+      "carr": 11,
+      "falta": 6,
       "tn_prev": 632.89,
-      "tn_carr": 289.69
+      "tn_carr": 405.32
     },
     {
       "produto": "Sinter Feed",
@@ -175,10 +175,10 @@
     {
       "produto": "GESSO",
       "prog": 11,
-      "carr": 1,
-      "falta": 10,
-      "tn_prev": 391.34,
-      "tn_carr": 39.34
+      "carr": 2,
+      "falta": 9,
+      "tn_prev": 394.3,
+      "tn_carr": 74.3
     },
     {
       "produto": "Csn V. Red",
@@ -210,19 +210,19 @@
       "lote": "CIM. LIZ - COQUE VERDE - EXP DIRETA ST OLGA",
       "cliente": "CIM. LIZ",
       "produto": "COQUE",
-      "prog": 24,
+      "prog": 32,
       "carr": 0,
-      "falta": 24,
-      "tn_prev": 970.0,
+      "falta": 32,
+      "tn_prev": 1346.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
           "nome": "RODEIRO (RJ)",
           "cnpj": "26178616000302",
-          "prog": 9,
+          "prog": 17,
           "carr": 0,
-          "falta": 9,
-          "tn_prev": 411.0,
+          "falta": 17,
+          "tn_prev": 787.0,
           "tn_carr": 0.0
         },
         {
@@ -240,37 +240,37 @@
       "lote": "ITAMBÉ - COQUE VERDE -MV CONCARAN - PILHA 22",
       "cliente": "ITAMBÉ",
       "produto": "COQUE",
-      "prog": 22,
-      "carr": 9,
-      "falta": 13,
-      "tn_prev": 850.43,
-      "tn_carr": 348.43,
+      "prog": 23,
+      "carr": 13,
+      "falta": 10,
+      "tn_prev": 856.8261,
+      "tn_carr": 475.8261,
       "transportadoras": [
         {
           "nome": "TRANSP. TELLES (SC)",
           "cnpj": "78266228000115",
           "prog": 7,
-          "carr": 4,
-          "falta": 3,
-          "tn_prev": 266.88,
-          "tn_carr": 152.88
+          "carr": 5,
+          "falta": 2,
+          "tn_prev": 228.9161,
+          "tn_carr": 152.9161
         },
         {
           "nome": "TRANSP. BONTORIN (SC)",
           "cnpj": "81429755000299",
           "prog": 6,
-          "carr": 1,
-          "falta": 5,
-          "tn_prev": 246.58,
-          "tn_carr": 48.58
+          "carr": 4,
+          "falta": 2,
+          "tn_prev": 242.94,
+          "tn_carr": 175.94
         },
         {
           "nome": "ICOOLTRAN (SC)",
           "cnpj": "23839841000192",
-          "prog": 1,
+          "prog": 2,
           "carr": 0,
-          "falta": 1,
-          "tn_prev": 38.0,
+          "falta": 2,
+          "tn_prev": 86.0,
           "tn_carr": 0.0
         },
         {
@@ -366,6 +366,54 @@
       ]
     },
     {
+      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
+      "cliente": "SUPREMO",
+      "produto": "COQUE",
+      "prog": 8,
+      "carr": 1,
+      "falta": 7,
+      "tn_prev": 301.25,
+      "tn_carr": 38.25,
+      "transportadoras": [
+        {
+          "nome": "PARAISO TRANSP. DE FERTILIZANTES",
+          "cnpj": "15058185000162",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 76.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "PAGANI (SC)",
+          "cnpj": "26291836000186",
+          "prog": 2,
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 75.25,
+          "tn_carr": 38.25
+        },
+        {
+          "nome": "ICOOLTRAN (SC)",
+          "cnpj": "23839841000192",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 74.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "GWM LOGISTICA INTEGRADA LTDA",
+          "cnpj": "34462809000408",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 76.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
       "lote": "COQUE METALURGICO - CSN V. RED - PORTO DO AÇU",
       "cliente": "COQUE METALURGICO",
       "produto": "Csn V. Red",
@@ -396,80 +444,32 @@
       ]
     },
     {
-      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
-      "cliente": "SUPREMO",
-      "produto": "COQUE",
-      "prog": 7,
-      "carr": 0,
-      "falta": 7,
-      "tn_prev": 263.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "PARAISO TRANSP. DE FERTILIZANTES",
-          "cnpj": "15058185000162",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 38.0,
-          "tn_carr": 0.0
-        },
-        {
-          "nome": "PAGANI (SC)",
-          "cnpj": "26291836000186",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 75.0,
-          "tn_carr": 0.0
-        },
-        {
-          "nome": "ICOOLTRAN (SC)",
-          "cnpj": "23839841000192",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 74.0,
-          "tn_carr": 0.0
-        },
-        {
-          "nome": "GWM LOGISTICA INTEGRADA LTDA",
-          "cnpj": "34462809000408",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 76.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
       "lote": "BRASKEM - TÉRMICO MV TI DAWN - PILHA 94",
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
       "prog": 6,
-      "carr": 2,
-      "falta": 4,
+      "carr": 5,
+      "falta": 1,
       "tn_prev": 243.0,
-      "tn_carr": 84.8,
+      "tn_carr": 200.43,
       "transportadoras": [
         {
           "nome": "ROTA 101 (SC)",
           "cnpj": "21269148000287",
           "prog": 1,
-          "carr": 0,
-          "falta": 1,
+          "carr": 1,
+          "falta": 0,
           "tn_prev": 35.0,
-          "tn_carr": 0.0
+          "tn_carr": 33.39
         },
         {
           "nome": "LUAN DE SOUZA BONFANTE (SC)",
           "cnpj": "21430615000128",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
+          "carr": 2,
+          "falta": 0,
           "tn_prev": 84.0,
-          "tn_carr": 0.0
+          "tn_carr": 82.24
         },
         {
           "nome": "CANEVER (SC)",
@@ -580,19 +580,19 @@
       "cliente": "NASSAU",
       "produto": "GESSO",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 64.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 66.96,
+      "tn_carr": 34.96,
       "transportadoras": [
         {
           "nome": "RANGEL (RJ)",
           "cnpj": "47836361000136",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 64.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 66.96,
+          "tn_carr": 34.96
         }
       ]
     },
