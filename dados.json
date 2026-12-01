@@ -1,13 +1,13 @@
 {
   "data_relatorio": "01/12/2026",
-  "gerado_em": "2026-12-01T12:00:18",
-  "atualizado_em": "2026-12-01T15:05:29",
+  "gerado_em": "2026-12-01T13:00:15",
+  "atualizado_em": "2026-12-01T16:05:26",
   "totais": {
-    "prog": 89,
-    "carr": 27,
-    "falta": 62,
-    "tn_prev": 3503.7,
-    "tn_carr": 1080.24
+    "prog": 90,
+    "carr": 30,
+    "falta": 60,
+    "tn_prev": 3551.7,
+    "tn_carr": 1185.87
   },
   "por_cliente": [
     {
@@ -27,20 +27,20 @@
       "tn_carr": 0.0
     },
     {
+      "cliente": "CSN (ARCOS)",
+      "prog": 9,
+      "carr": 7,
+      "falta": 2,
+      "tn_prev": 432.0,
+      "tn_carr": 275.19
+    },
+    {
       "cliente": "COPELMI",
       "prog": 11,
       "carr": 6,
       "falta": 5,
       "tn_prev": 389.89,
       "tn_carr": 204.89
-    },
-    {
-      "cliente": "CSN (ARCOS)",
-      "prog": 8,
-      "carr": 4,
-      "falta": 4,
-      "tn_prev": 384.0,
-      "tn_carr": 169.56
     },
     {
       "cliente": "COQUE METALURGICO",
@@ -141,20 +141,20 @@
       "tn_carr": 0.0
     },
     {
+      "produto": "PETCOKE",
+      "prog": 9,
+      "carr": 7,
+      "falta": 2,
+      "tn_prev": 432.0,
+      "tn_carr": 275.19
+    },
+    {
       "produto": "GESSO",
       "prog": 11,
       "carr": 1,
       "falta": 10,
       "tn_prev": 391.34,
       "tn_carr": 39.34
-    },
-    {
-      "produto": "PETCOKE",
-      "prog": 8,
-      "carr": 4,
-      "falta": 4,
-      "tn_prev": 384.0,
-      "tn_carr": 169.56
     },
     {
       "produto": "Csn V. Red",
@@ -261,6 +261,36 @@
       ]
     },
     {
+      "lote": "CSN (ARCOS) - PETCOKE -CONCARAN - PILHA 22",
+      "cliente": "CSN (ARCOS)",
+      "produto": "PETCOKE",
+      "prog": 9,
+      "carr": 7,
+      "falta": 2,
+      "tn_prev": 432.0,
+      "tn_carr": 275.19,
+      "transportadoras": [
+        {
+          "nome": "MR LOG (SC)",
+          "cnpj": "58324544000199",
+          "prog": 4,
+          "carr": 3,
+          "falta": 1,
+          "tn_prev": 192.0,
+          "tn_carr": 105.63
+        },
+        {
+          "nome": "CANEVER (SC)",
+          "cnpj": "42029409000180",
+          "prog": 5,
+          "carr": 4,
+          "falta": 1,
+          "tn_prev": 240.0,
+          "tn_carr": 169.56
+        }
+      ]
+    },
+    {
       "lote": "COPELMI- TÉRMICO MV ATLAS S - PILHA 23",
       "cliente": "COPELMI",
       "produto": "TÉRMICO",
@@ -278,36 +308,6 @@
           "falta": 5,
           "tn_prev": 389.89,
           "tn_carr": 204.89
-        }
-      ]
-    },
-    {
-      "lote": "CSN (ARCOS) - PETCOKE -CONCARAN - PILHA 22",
-      "cliente": "CSN (ARCOS)",
-      "produto": "PETCOKE",
-      "prog": 8,
-      "carr": 4,
-      "falta": 4,
-      "tn_prev": 384.0,
-      "tn_carr": 169.56,
-      "transportadoras": [
-        {
-          "nome": "MR LOG (SC)",
-          "cnpj": "58324544000199",
-          "prog": 4,
-          "carr": 0,
-          "falta": 4,
-          "tn_prev": 192.0,
-          "tn_carr": 0.0
-        },
-        {
-          "nome": "CANEVER (SC)",
-          "cnpj": "42029409000180",
-          "prog": 4,
-          "carr": 4,
-          "falta": 0,
-          "tn_prev": 192.0,
-          "tn_carr": 169.56
         }
       ]
     },
