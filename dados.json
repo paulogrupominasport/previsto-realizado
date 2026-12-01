@@ -1,30 +1,30 @@
 {
   "data_relatorio": "01/12/2026",
-  "gerado_em": "2026-12-01T08:00:11",
-  "atualizado_em": "2026-12-01T11:05:27",
+  "gerado_em": "2026-12-01T09:00:08",
+  "atualizado_em": "2026-12-01T12:05:26",
   "totais": {
-    "prog": 63,
-    "carr": 0,
-    "falta": 63,
-    "tn_prev": 2566.0,
-    "tn_carr": 0.0
+    "prog": 68,
+    "carr": 4,
+    "falta": 64,
+    "tn_prev": 2751.82,
+    "tn_carr": 169.56
   },
   "por_cliente": [
     {
       "cliente": "ITAMBÉ",
-      "prog": 15,
+      "prog": 20,
       "carr": 0,
-      "falta": 15,
-      "tn_prev": 586.0,
+      "falta": 20,
+      "tn_prev": 773.0,
       "tn_carr": 0.0
     },
     {
       "cliente": "CSN (ARCOS)",
       "prog": 8,
-      "carr": 0,
-      "falta": 8,
+      "carr": 4,
+      "falta": 4,
       "tn_prev": 384.0,
-      "tn_carr": 0.0
+      "tn_carr": 169.56
     },
     {
       "cliente": "TRINDADE MINERAÇÃO",
@@ -44,10 +44,10 @@
     },
     {
       "cliente": "COPELMI",
-      "prog": 9,
+      "prog": 7,
       "carr": 0,
-      "falta": 9,
-      "tn_prev": 331.0,
+      "falta": 7,
+      "tn_prev": 257.0,
       "tn_carr": 0.0
     },
     {
@@ -84,37 +84,45 @@
     },
     {
       "cliente": "*ITAMBÉ",
+      "prog": 2,
+      "carr": 0,
+      "falta": 2,
+      "tn_prev": 76.0,
+      "tn_carr": 0.0
+    },
+    {
+      "cliente": "DESCARGA MINÉRIO",
       "prog": 1,
       "carr": 0,
       "falta": 1,
-      "tn_prev": 38.0,
+      "tn_prev": 34.82,
       "tn_carr": 0.0
     }
   ],
   "por_produto": [
     {
-      "produto": "TÉRMICO",
-      "prog": 17,
+      "produto": "COQUE",
+      "prog": 22,
       "carr": 0,
-      "falta": 17,
-      "tn_prev": 670.0,
+      "falta": 22,
+      "tn_prev": 849.0,
       "tn_carr": 0.0
     },
     {
-      "produto": "COQUE",
-      "prog": 17,
+      "produto": "TÉRMICO",
+      "prog": 15,
       "carr": 0,
-      "falta": 17,
-      "tn_prev": 662.0,
+      "falta": 15,
+      "tn_prev": 596.0,
       "tn_carr": 0.0
     },
     {
       "produto": "PETCOKE",
       "prog": 8,
-      "carr": 0,
-      "falta": 8,
+      "carr": 4,
+      "falta": 4,
       "tn_prev": 384.0,
-      "tn_carr": 0.0
+      "tn_carr": 169.56
     },
     {
       "produto": "Sinter Feed",
@@ -122,6 +130,14 @@
       "carr": 0,
       "falta": 10,
       "tn_prev": 380.0,
+      "tn_carr": 0.0
+    },
+    {
+      "produto": "GESSO",
+      "prog": 6,
+      "carr": 0,
+      "falta": 6,
+      "tn_prev": 212.0,
       "tn_carr": 0.0
     },
     {
@@ -133,19 +149,19 @@
       "tn_carr": 0.0
     },
     {
-      "produto": "GESSO",
-      "prog": 5,
-      "carr": 0,
-      "falta": 5,
-      "tn_prev": 174.0,
-      "tn_carr": 0.0
-    },
-    {
       "produto": "PETRÓLEO",
       "prog": 2,
       "carr": 0,
       "falta": 2,
       "tn_prev": 96.0,
+      "tn_carr": 0.0
+    },
+    {
+      "produto": "Trindade",
+      "prog": 1,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 34.82,
       "tn_carr": 0.0
     }
   ],
@@ -154,37 +170,37 @@
       "lote": "ITAMBÉ - COQUE VERDE -MV CONCARAN - PILHA 22",
       "cliente": "ITAMBÉ",
       "produto": "COQUE",
-      "prog": 15,
+      "prog": 20,
       "carr": 0,
-      "falta": 15,
-      "tn_prev": 586.0,
+      "falta": 20,
+      "tn_prev": 773.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
           "nome": "TRANSP. TELLES (SC)",
           "cnpj": "78266228000115",
-          "prog": 5,
+          "prog": 7,
           "carr": 0,
-          "falta": 5,
-          "tn_prev": 190.0,
+          "falta": 7,
+          "tn_prev": 266.0,
           "tn_carr": 0.0
         },
         {
           "nome": "TRANSP. BONTORIN (SC)",
           "cnpj": "81429755000299",
-          "prog": 5,
+          "prog": 6,
           "carr": 0,
-          "falta": 5,
-          "tn_prev": 211.0,
+          "falta": 6,
+          "tn_prev": 246.0,
           "tn_carr": 0.0
         },
         {
           "nome": "H.R. TRANSP. (SC)",
           "cnpj": "79838694000190",
-          "prog": 5,
+          "prog": 7,
           "carr": 0,
-          "falta": 5,
-          "tn_prev": 185.0,
+          "falta": 7,
+          "tn_prev": 261.0,
           "tn_carr": 0.0
         }
       ]
@@ -194,10 +210,10 @@
       "cliente": "CSN (ARCOS)",
       "produto": "PETCOKE",
       "prog": 8,
-      "carr": 0,
-      "falta": 8,
+      "carr": 4,
+      "falta": 4,
       "tn_prev": 384.0,
-      "tn_carr": 0.0,
+      "tn_carr": 169.56,
       "transportadoras": [
         {
           "nome": "MR LOG (SC)",
@@ -212,10 +228,10 @@
           "nome": "CANEVER (SC)",
           "cnpj": "42029409000180",
           "prog": 4,
-          "carr": 0,
-          "falta": 4,
+          "carr": 4,
+          "falta": 0,
           "tn_prev": 192.0,
-          "tn_carr": 0.0
+          "tn_carr": 169.56
         }
       ]
     },
@@ -301,19 +317,19 @@
       "lote": "COPELMI- TÉRMICO MV ATLAS S - PILHA 23",
       "cliente": "COPELMI",
       "produto": "TÉRMICO",
-      "prog": 9,
+      "prog": 7,
       "carr": 0,
-      "falta": 9,
-      "tn_prev": 331.0,
+      "falta": 7,
+      "tn_prev": 257.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
           "nome": "PAGANI (SC)",
           "cnpj": "26291836000186",
-          "prog": 9,
+          "prog": 7,
           "carr": 0,
-          "falta": 9,
-          "tn_prev": 331.0,
+          "falta": 7,
+          "tn_prev": 257.0,
           "tn_carr": 0.0
         }
       ]
@@ -406,19 +422,40 @@
       "lote": "*ITAMBÉ - GESSO - MAGIC CELESTE - PILHA 19",
       "cliente": "*ITAMBÉ",
       "produto": "GESSO",
-      "prog": 1,
+      "prog": 2,
       "carr": 0,
-      "falta": 1,
-      "tn_prev": 38.0,
+      "falta": 2,
+      "tn_prev": 76.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
           "nome": "PAULISTA TRANSP. (SC)",
           "cnpj": "80776784000264",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 76.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "DESCARGA MINÉRIO - TRINDADE - SINTER FEED - PILHA 18",
+      "cliente": "DESCARGA MINÉRIO",
+      "produto": "Trindade",
+      "prog": 1,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 34.82,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "EMPREENDIMENTOS RODEIRO S/A",
+          "cnpj": "26178616000140",
           "prog": 1,
           "carr": 0,
           "falta": 1,
-          "tn_prev": 38.0,
+          "tn_prev": 34.82,
           "tn_carr": 0.0
         }
       ]
