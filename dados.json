@@ -1,22 +1,22 @@
 {
   "data_relatorio": "01/12/2026",
-  "gerado_em": "2026-12-01T20:00:13",
-  "atualizado_em": "2026-12-01T23:05:35",
+  "gerado_em": "2026-12-01T21:00:12",
+  "atualizado_em": "2026-12-02T00:05:34",
   "totais": {
-    "prog": 122,
-    "carr": 88,
-    "falta": 34,
-    "tn_prev": 4935.47,
-    "tn_carr": 3412.23
+    "prog": 118,
+    "carr": 87,
+    "falta": 31,
+    "tn_prev": 4750.29,
+    "tn_carr": 3365.56
   },
   "por_cliente": [
     {
       "cliente": "ITAMBÉ",
       "prog": 24,
-      "carr": 20,
-      "falta": 4,
-      "tn_prev": 903.45,
-      "tn_carr": 731.45
+      "carr": 21,
+      "falta": 3,
+      "tn_prev": 903.77,
+      "tn_carr": 779.77
     },
     {
       "cliente": "CIM. LIZ",
@@ -35,20 +35,20 @@
       "tn_carr": 313.49
     },
     {
-      "cliente": "CSN (ARCOS)",
-      "prog": 12,
-      "carr": 12,
-      "falta": 0,
-      "tn_prev": 532.86,
-      "tn_carr": 455.16
-    },
-    {
       "cliente": "COQUE METALURGICO",
       "prog": 11,
       "carr": 11,
       "falta": 0,
       "tn_prev": 484.97,
       "tn_carr": 503.06
+    },
+    {
+      "cliente": "CSN (ARCOS)",
+      "prog": 9,
+      "carr": 9,
+      "falta": 0,
+      "tn_prev": 385.86,
+      "tn_carr": 322.67
     },
     {
       "cliente": "SUPREMO",
@@ -67,20 +67,20 @@
       "tn_carr": 351.16
     },
     {
-      "cliente": "*ITAMBÉ",
-      "prog": 7,
-      "carr": 5,
-      "falta": 2,
-      "tn_prev": 272.84,
-      "tn_carr": 196.84
-    },
-    {
       "cliente": "BRASKEM",
       "prog": 6,
       "carr": 6,
       "falta": 0,
       "tn_prev": 243.0,
       "tn_carr": 238.29
+    },
+    {
+      "cliente": "*ITAMBÉ",
+      "prog": 6,
+      "carr": 6,
+      "falta": 0,
+      "tn_prev": 234.34,
+      "tn_carr": 234.34
     },
     {
       "cliente": "DESCARGA",
@@ -135,10 +135,10 @@
     {
       "produto": "COQUE",
       "prog": 56,
-      "carr": 30,
-      "falta": 26,
-      "tn_prev": 2268.07,
-      "tn_carr": 1113.15
+      "carr": 31,
+      "falta": 25,
+      "tn_prev": 2268.39,
+      "tn_carr": 1161.47
     },
     {
       "produto": "TÉRMICO",
@@ -157,14 +157,6 @@
       "tn_carr": 313.49
     },
     {
-      "produto": "PETCOKE",
-      "prog": 12,
-      "carr": 12,
-      "falta": 0,
-      "tn_prev": 532.86,
-      "tn_carr": 455.16
-    },
-    {
       "produto": "Csn V. Red",
       "prog": 11,
       "carr": 11,
@@ -173,12 +165,20 @@
       "tn_carr": 503.06
     },
     {
+      "produto": "PETCOKE",
+      "prog": 9,
+      "carr": 9,
+      "falta": 0,
+      "tn_prev": 385.86,
+      "tn_carr": 322.67
+    },
+    {
       "produto": "GESSO",
-      "prog": 10,
-      "carr": 8,
-      "falta": 2,
-      "tn_prev": 384.98,
-      "tn_carr": 308.98
+      "prog": 9,
+      "carr": 9,
+      "falta": 0,
+      "tn_prev": 346.48,
+      "tn_carr": 346.48
     },
     {
       "produto": "PETRÓLEO",
@@ -203,10 +203,10 @@
       "cliente": "ITAMBÉ",
       "produto": "COQUE",
       "prog": 24,
-      "carr": 20,
-      "falta": 4,
-      "tn_prev": 903.4461,
-      "tn_carr": 731.4461,
+      "carr": 21,
+      "falta": 3,
+      "tn_prev": 903.7661,
+      "tn_carr": 779.7661,
       "transportadoras": [
         {
           "nome": "TRANSP. TELLES (SC)",
@@ -230,10 +230,10 @@
           "nome": "ICOOLTRAN (SC)",
           "cnpj": "23839841000192",
           "prog": 3,
-          "carr": 1,
-          "falta": 2,
-          "tn_prev": 136.68,
-          "tn_carr": 40.68
+          "carr": 2,
+          "falta": 1,
+          "tn_prev": 137.0,
+          "tn_carr": 89.0
         },
         {
           "nome": "H.R. TRANSP. (SC)",
@@ -298,36 +298,6 @@
       ]
     },
     {
-      "lote": "CSN (ARCOS) - PETCOKE -CONCARAN - PILHA 22",
-      "cliente": "CSN (ARCOS)",
-      "produto": "PETCOKE",
-      "prog": 12,
-      "carr": 12,
-      "falta": 0,
-      "tn_prev": 532.86,
-      "tn_carr": 455.16,
-      "transportadoras": [
-        {
-          "nome": "MR LOG (SC)",
-          "cnpj": "58324544000199",
-          "prog": 9,
-          "carr": 9,
-          "falta": 0,
-          "tn_prev": 388.36,
-          "tn_carr": 338.64
-        },
-        {
-          "nome": "CANEVER (SC)",
-          "cnpj": "42029409000180",
-          "prog": 3,
-          "carr": 3,
-          "falta": 0,
-          "tn_prev": 144.5,
-          "tn_carr": 116.52
-        }
-      ]
-    },
-    {
       "lote": "COQUE METALURGICO - CSN V. RED - PORTO DO AÇU",
       "cliente": "COQUE METALURGICO",
       "produto": "Csn V. Red",
@@ -354,6 +324,36 @@
           "falta": 0,
           "tn_prev": 252.33,
           "tn_carr": 270.42
+        }
+      ]
+    },
+    {
+      "lote": "CSN (ARCOS) - PETCOKE -CONCARAN - PILHA 22",
+      "cliente": "CSN (ARCOS)",
+      "produto": "PETCOKE",
+      "prog": 9,
+      "carr": 9,
+      "falta": 0,
+      "tn_prev": 385.86,
+      "tn_carr": 322.67,
+      "transportadoras": [
+        {
+          "nome": "MR LOG (SC)",
+          "cnpj": "58324544000199",
+          "prog": 6,
+          "carr": 6,
+          "falta": 0,
+          "tn_prev": 241.36,
+          "tn_carr": 206.15
+        },
+        {
+          "nome": "CANEVER (SC)",
+          "cnpj": "42029409000180",
+          "prog": 3,
+          "carr": 3,
+          "falta": 0,
+          "tn_prev": 144.5,
+          "tn_carr": 116.52
         }
       ]
     },
@@ -427,27 +427,6 @@
       ]
     },
     {
-      "lote": "*ITAMBÉ - GESSO - MAGIC CELESTE - PILHA 19",
-      "cliente": "*ITAMBÉ",
-      "produto": "GESSO",
-      "prog": 7,
-      "carr": 5,
-      "falta": 2,
-      "tn_prev": 272.84,
-      "tn_carr": 196.84,
-      "transportadoras": [
-        {
-          "nome": "PAULISTA TRANSP. (SC)",
-          "cnpj": "80776784000264",
-          "prog": 7,
-          "carr": 5,
-          "falta": 2,
-          "tn_prev": 272.84,
-          "tn_carr": 196.84
-        }
-      ]
-    },
-    {
       "lote": "BRASKEM - TÉRMICO MV TI DAWN - PILHA 94",
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
@@ -492,6 +471,27 @@
           "falta": 0,
           "tn_prev": 76.0,
           "tn_carr": 75.61
+        }
+      ]
+    },
+    {
+      "lote": "*ITAMBÉ - GESSO - MAGIC CELESTE - PILHA 19",
+      "cliente": "*ITAMBÉ",
+      "produto": "GESSO",
+      "prog": 6,
+      "carr": 6,
+      "falta": 0,
+      "tn_prev": 234.34,
+      "tn_carr": 234.34,
+      "transportadoras": [
+        {
+          "nome": "PAULISTA TRANSP. (SC)",
+          "cnpj": "80776784000264",
+          "prog": 6,
+          "carr": 6,
+          "falta": 0,
+          "tn_prev": 234.34,
+          "tn_carr": 234.34
         }
       ]
     },
