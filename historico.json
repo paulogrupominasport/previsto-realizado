@@ -8367,27 +8367,27 @@
     }
   },
   "2026-12-02": {
-    "gerado_em": "2026-12-02T16:08:22",
-    "atualizado_em": "2026-12-02T19:16:14",
+    "gerado_em": "2026-12-02T17:00:24",
+    "atualizado_em": "2026-12-02T20:05:23",
     "totais": {
-      "prog": 158,
-      "carr": 95,
-      "falta": 63,
-      "tn_prev": 5848.82,
-      "tn_carr": 3620.72
+      "prog": 167,
+      "carr": 106,
+      "falta": 61,
+      "tn_prev": 6222.06,
+      "tn_carr": 4011.63
     },
     "por_cliente": {
       "ITAMBÉ": {
         "prog": 24,
-        "carr": 18,
-        "tn_prev": 889.93,
-        "tn_carr": 661.93
+        "carr": 20,
+        "tn_prev": 887.83,
+        "tn_carr": 733.83
       },
       "CSN P. LEOPOLDO": {
         "prog": 20,
-        "carr": 1,
-        "tn_prev": 703.68,
-        "tn_carr": 37.68
+        "carr": 5,
+        "tn_prev": 745.18,
+        "tn_carr": 189.18
       },
       "CSN BARRODO": {
         "prog": 17,
@@ -8396,10 +8396,16 @@
         "tn_carr": 0.0
       },
       "DESCARGA": {
-        "prog": 9,
+        "prog": 12,
+        "carr": 9,
+        "tn_prev": 529.47,
+        "tn_carr": 419.51
+      },
+      "BRASKEM": {
+        "prog": 10,
         "carr": 8,
-        "tn_prev": 419.75,
-        "tn_carr": 372.61
+        "tn_prev": 391.0,
+        "tn_carr": 332.43
       },
       "CSN (ARCOS)": {
         "prog": 11,
@@ -8415,21 +8421,15 @@
       },
       "BELOCAL ARCOS": {
         "prog": 8,
-        "carr": 5,
-        "tn_prev": 372.52,
-        "tn_carr": 228.52
+        "carr": 6,
+        "tn_prev": 372.16,
+        "tn_carr": 276.16
       },
       "CARBOBRAS": {
         "prog": 17,
-        "carr": 12,
+        "carr": 13,
         "tn_prev": 340.0,
-        "tn_carr": 250.04
-      },
-      "BRASKEM": {
-        "prog": 8,
-        "carr": 7,
-        "tn_prev": 323.0,
-        "tn_carr": 293.96
+        "tn_carr": 250.06
       },
       "DESCARGA MINÉRIO": {
         "prog": 8,
@@ -8467,6 +8467,12 @@
         "tn_prev": 97.01,
         "tn_carr": 47.01
       },
+      "BELOCAL SJL": {
+        "prog": 2,
+        "carr": 0,
+        "tn_prev": 76.0,
+        "tn_carr": 0.0
+      },
       "*ITAMBÉ": {
         "prog": 2,
         "carr": 2,
@@ -8475,8 +8481,14 @@
       },
       "NASSAU": {
         "prog": 2,
+        "carr": 1,
+        "tn_prev": 66.48,
+        "tn_carr": 34.48
+      },
+      "CSN MOC": {
+        "prog": 1,
         "carr": 0,
-        "tn_prev": 64.0,
+        "tn_prev": 48.0,
         "tn_carr": 0.0
       },
       "SUPREMO POMERODE": {
@@ -8484,26 +8496,32 @@
         "carr": 0,
         "tn_prev": 36.0,
         "tn_carr": 0.0
+      },
+      "LOTE TESTE": {
+        "prog": 1,
+        "carr": 0,
+        "tn_prev": 30.0,
+        "tn_carr": 0.0
       }
     },
     "por_produto": {
       "COQUE": {
-        "prog": 76,
-        "carr": 43,
-        "tn_prev": 3099.55,
-        "tn_carr": 1753.41
+        "prog": 81,
+        "carr": 47,
+        "tn_prev": 3282.81,
+        "tn_carr": 1919.85
       },
       "Exp Direta Olga": {
-        "prog": 20,
-        "carr": 1,
-        "tn_prev": 703.68,
-        "tn_carr": 37.68
+        "prog": 21,
+        "carr": 5,
+        "tn_prev": 793.18,
+        "tn_carr": 189.18
       },
       "TÉRMICO": {
-        "prog": 12,
-        "carr": 11,
-        "tn_prev": 473.07,
-        "tn_carr": 444.03
+        "prog": 14,
+        "carr": 12,
+        "tn_prev": 541.07,
+        "tn_carr": 482.5
       },
       "PETCOKE": {
         "prog": 11,
@@ -8513,9 +8531,9 @@
       },
       "Antracito Phoenician": {
         "prog": 17,
-        "carr": 12,
+        "carr": 13,
         "tn_prev": 340.0,
-        "tn_carr": 250.04
+        "tn_carr": 250.06
       },
       "Trindade": {
         "prog": 8,
@@ -8525,9 +8543,9 @@
       },
       "GESSO": {
         "prog": 7,
-        "carr": 5,
-        "tn_prev": 250.39,
-        "tn_carr": 186.39
+        "carr": 6,
+        "tn_prev": 252.87,
+        "tn_carr": 220.87
       },
       "Sinter Feed": {
         "prog": 5,
@@ -8540,6 +8558,12 @@
         "carr": 1,
         "tn_prev": 97.01,
         "tn_carr": 47.01
+      },
+      "OUTROS": {
+        "prog": 1,
+        "carr": 0,
+        "tn_prev": 30.0,
+        "tn_carr": 0.0
       }
     }
   }
