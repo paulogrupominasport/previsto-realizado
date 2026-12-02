@@ -1,38 +1,30 @@
 {
   "data_relatorio": "02/12/2026",
-  "gerado_em": "2026-12-02T13:00:05",
-  "atualizado_em": "2026-12-02T16:05:28",
+  "gerado_em": "2026-12-02T14:00:19",
+  "atualizado_em": "2026-12-02T17:05:38",
   "totais": {
-    "prog": 155,
-    "carr": 61,
-    "falta": 94,
-    "tn_prev": 5729.6,
-    "tn_carr": 2352.01
+    "prog": 153,
+    "carr": 74,
+    "falta": 79,
+    "tn_prev": 5652.74,
+    "tn_carr": 2826.53
   },
   "por_cliente": [
     {
       "cliente": "ITAMBÉ",
-      "prog": 19,
-      "carr": 2,
-      "falta": 17,
-      "tn_prev": 707.6,
-      "tn_carr": 82.6
+      "prog": 22,
+      "carr": 10,
+      "falta": 12,
+      "tn_prev": 811.3,
+      "tn_carr": 371.3
     },
     {
       "cliente": "CSN BARRODO",
-      "prog": 16,
+      "prog": 17,
       "carr": 0,
-      "falta": 16,
-      "tn_prev": 646.0,
+      "falta": 17,
+      "tn_prev": 694.0,
       "tn_carr": 0.0
-    },
-    {
-      "cliente": "CIM. LIZ",
-      "prog": 15,
-      "carr": 5,
-      "falta": 10,
-      "tn_prev": 604.72,
-      "tn_carr": 217.72
     },
     {
       "cliente": "CSN P. LEOPOLDO",
@@ -59,6 +51,14 @@
       "tn_carr": 430.58
     },
     {
+      "cliente": "CIM. LIZ",
+      "prog": 9,
+      "carr": 5,
+      "falta": 4,
+      "tn_prev": 376.72,
+      "tn_carr": 217.72
+    },
+    {
       "cliente": "BELOCAL ARCOS",
       "prog": 8,
       "carr": 4,
@@ -69,26 +69,26 @@
     {
       "cliente": "BRASKEM",
       "prog": 9,
-      "carr": 4,
-      "falta": 5,
+      "carr": 5,
+      "falta": 4,
       "tn_prev": 353.0,
-      "tn_carr": 168.93
+      "tn_carr": 217.15
     },
     {
       "cliente": "CARBOBRAS",
       "prog": 17,
-      "carr": 8,
-      "falta": 9,
+      "carr": 9,
+      "falta": 8,
       "tn_prev": 340.0,
-      "tn_carr": 166.18
+      "tn_carr": 186.67
     },
     {
       "cliente": "DESCARGA MINÉRIO",
       "prog": 8,
-      "carr": 5,
-      "falta": 3,
-      "tn_prev": 314.29,
-      "tn_carr": 194.33
+      "carr": 7,
+      "falta": 1,
+      "tn_prev": 314.33,
+      "tn_carr": 274.04
     },
     {
       "cliente": "SUPREMO",
@@ -133,10 +133,10 @@
     {
       "cliente": "*ITAMBÉ",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 74.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 73.4,
+      "tn_carr": 37.4
     },
     {
       "cliente": "NASSAU",
@@ -150,11 +150,11 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 75,
-      "carr": 22,
-      "falta": 53,
-      "tn_prev": 3062.79,
-      "tn_carr": 941.29
+      "prog": 73,
+      "carr": 30,
+      "falta": 43,
+      "tn_prev": 2986.49,
+      "tn_carr": 1229.99
     },
     {
       "produto": "Exp Direta Olga",
@@ -167,10 +167,10 @@
     {
       "produto": "TÉRMICO",
       "prog": 13,
-      "carr": 8,
-      "falta": 5,
+      "carr": 9,
+      "falta": 4,
       "tn_prev": 503.07,
-      "tn_carr": 319.0
+      "tn_carr": 367.22
     },
     {
       "produto": "PETCOKE",
@@ -183,26 +183,26 @@
     {
       "produto": "Antracito Phoenician",
       "prog": 17,
-      "carr": 8,
-      "falta": 9,
+      "carr": 9,
+      "falta": 8,
       "tn_prev": 340.0,
-      "tn_carr": 166.18
+      "tn_carr": 186.67
     },
     {
       "produto": "Trindade",
       "prog": 8,
-      "carr": 5,
-      "falta": 3,
-      "tn_prev": 314.29,
-      "tn_carr": 194.33
+      "carr": 7,
+      "falta": 1,
+      "tn_prev": 314.33,
+      "tn_carr": 274.04
     },
     {
       "produto": "GESSO",
       "prog": 7,
-      "carr": 3,
-      "falta": 4,
-      "tn_prev": 250.4,
-      "tn_carr": 112.4
+      "carr": 4,
+      "falta": 3,
+      "tn_prev": 249.8,
+      "tn_carr": 149.8
     },
     {
       "produto": "Sinter Feed",
@@ -226,38 +226,47 @@
       "lote": "ITAMBÉ - COQUE VERDE -MV CONCARAN - PILHA 22",
       "cliente": "ITAMBÉ",
       "produto": "COQUE",
-      "prog": 19,
-      "carr": 2,
-      "falta": 17,
-      "tn_prev": 707.6,
-      "tn_carr": 82.6,
+      "prog": 22,
+      "carr": 10,
+      "falta": 12,
+      "tn_prev": 811.3,
+      "tn_carr": 371.3,
       "transportadoras": [
         {
           "nome": "TRANSP. TELLES (SC)",
           "cnpj": "78266228000115",
           "prog": 6,
-          "carr": 0,
-          "falta": 6,
-          "tn_prev": 224.0,
-          "tn_carr": 0.0
+          "carr": 4,
+          "falta": 2,
+          "tn_prev": 215.14,
+          "tn_carr": 139.14
         },
         {
           "nome": "TRANSP. BONTORIN (SC)",
           "cnpj": "81429755000299",
           "prog": 2,
-          "carr": 1,
-          "falta": 1,
-          "tn_prev": 81.4,
-          "tn_carr": 46.4
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 83.15,
+          "tn_carr": 83.15
+        },
+        {
+          "nome": "ICOOLTRAN (SC)",
+          "cnpj": "23839841000192",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 76.0,
+          "tn_carr": 0.0
         },
         {
           "nome": "H.R. TRANSP. (SC)",
           "cnpj": "79838694000190",
-          "prog": 11,
-          "carr": 1,
-          "falta": 10,
-          "tn_prev": 402.2,
-          "tn_carr": 36.2
+          "prog": 12,
+          "carr": 4,
+          "falta": 8,
+          "tn_prev": 437.01,
+          "tn_carr": 149.01
         }
       ]
     },
@@ -265,49 +274,19 @@
       "lote": "CSN BARRODO - COQUE VERDE - EXP DIRETA ST OLGA",
       "cliente": "CSN BARRODO",
       "produto": "COQUE",
-      "prog": 16,
+      "prog": 17,
       "carr": 0,
-      "falta": 16,
-      "tn_prev": 646.0,
+      "falta": 17,
+      "tn_prev": 694.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
           "nome": "RODOSAFRA (RJ)",
           "cnpj": "26549889000669",
-          "prog": 16,
+          "prog": 17,
           "carr": 0,
-          "falta": 16,
-          "tn_prev": 646.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "CIM. LIZ - COQUE VERDE - EXP DIRETA ST OLGA",
-      "cliente": "CIM. LIZ",
-      "produto": "COQUE",
-      "prog": 15,
-      "carr": 5,
-      "falta": 10,
-      "tn_prev": 604.72,
-      "tn_carr": 217.72,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 7,
-          "carr": 5,
-          "falta": 2,
-          "tn_prev": 300.72,
-          "tn_carr": 217.72
-        },
-        {
-          "nome": "MRX TRANSP. (RJ)",
-          "cnpj": "26586645000222",
-          "prog": 8,
-          "carr": 0,
-          "falta": 8,
-          "tn_prev": 304.0,
+          "falta": 17,
+          "tn_prev": 694.0,
           "tn_carr": 0.0
         }
       ]
@@ -394,6 +373,36 @@
       ]
     },
     {
+      "lote": "CIM. LIZ - COQUE VERDE - EXP DIRETA ST OLGA",
+      "cliente": "CIM. LIZ",
+      "produto": "COQUE",
+      "prog": 9,
+      "carr": 5,
+      "falta": 4,
+      "tn_prev": 376.72,
+      "tn_carr": 217.72,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 7,
+          "carr": 5,
+          "falta": 2,
+          "tn_prev": 300.72,
+          "tn_carr": 217.72
+        },
+        {
+          "nome": "MRX TRANSP. (RJ)",
+          "cnpj": "26586645000222",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 76.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
       "lote": "BELOCAL ARCOS- COQUE VERDE - EXP DIRETA ST OLGA",
       "cliente": "BELOCAL ARCOS",
       "produto": "COQUE",
@@ -419,10 +428,10 @@
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
       "prog": 9,
-      "carr": 4,
-      "falta": 5,
+      "carr": 5,
+      "falta": 4,
       "tn_prev": 353.0,
-      "tn_carr": 168.93,
+      "tn_carr": 217.15,
       "transportadoras": [
         {
           "nome": "MR LOG (SC)",
@@ -464,10 +473,10 @@
           "nome": "CANEVER (SC)",
           "cnpj": "42029409000180",
           "prog": 2,
-          "carr": 1,
-          "falta": 1,
+          "carr": 2,
+          "falta": 0,
           "tn_prev": 96.0,
-          "tn_carr": 47.29
+          "tn_carr": 95.51
         }
       ]
     },
@@ -476,19 +485,19 @@
       "cliente": "CARBOBRAS",
       "produto": "Antracito Phoenician",
       "prog": 17,
-      "carr": 8,
-      "falta": 9,
+      "carr": 9,
+      "falta": 8,
       "tn_prev": 340.0,
-      "tn_carr": 166.18,
+      "tn_carr": 186.67,
       "transportadoras": [
         {
           "nome": "CARBOBRÁS (SC)",
           "cnpj": "02640179000177",
           "prog": 17,
-          "carr": 8,
-          "falta": 9,
+          "carr": 9,
+          "falta": 8,
           "tn_prev": 340.0,
-          "tn_carr": 166.18
+          "tn_carr": 186.67
         }
       ]
     },
@@ -497,19 +506,19 @@
       "cliente": "DESCARGA MINÉRIO",
       "produto": "Trindade",
       "prog": 8,
-      "carr": 5,
-      "falta": 3,
-      "tn_prev": 314.29,
-      "tn_carr": 194.33,
+      "carr": 7,
+      "falta": 1,
+      "tn_prev": 314.33,
+      "tn_carr": 274.04,
       "transportadoras": [
         {
           "nome": "MRX TRANSPORTES LTDA ME",
           "cnpj": "26586645000141",
           "prog": 7,
-          "carr": 4,
-          "falta": 3,
-          "tn_prev": 277.45,
-          "tn_carr": 157.49
+          "carr": 6,
+          "falta": 1,
+          "tn_prev": 277.49,
+          "tn_carr": 237.2
         },
         {
           "nome": "EMPREENDIMENTOS RODEIRO S/A",
@@ -650,19 +659,19 @@
       "cliente": "*ITAMBÉ",
       "produto": "GESSO",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 74.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 73.4,
+      "tn_carr": 37.4,
       "transportadoras": [
         {
           "nome": "PAULISTA TRANSP. (SC)",
           "cnpj": "80776784000264",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 74.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 73.4,
+          "tn_carr": 37.4
         }
       ]
     },
