@@ -1,30 +1,30 @@
 {
   "data_relatorio": "02/12/2026",
-  "gerado_em": "2026-12-02T15:00:18",
-  "atualizado_em": "2026-12-02T18:05:37",
+  "gerado_em": "2026-12-02T16:08:22",
+  "atualizado_em": "2026-12-02T19:16:14",
   "totais": {
-    "prog": 157,
-    "carr": 85,
-    "falta": 72,
-    "tn_prev": 5798.15,
-    "tn_carr": 3237.93
+    "prog": 158,
+    "carr": 95,
+    "falta": 63,
+    "tn_prev": 5848.82,
+    "tn_carr": 3620.72
   },
   "por_cliente": [
     {
       "cliente": "ITAMBÉ",
-      "prog": 22,
-      "carr": 14,
-      "falta": 8,
-      "tn_prev": 807.86,
-      "tn_carr": 515.86
+      "prog": 24,
+      "carr": 18,
+      "falta": 6,
+      "tn_prev": 889.93,
+      "tn_carr": 661.93
     },
     {
       "cliente": "CSN P. LEOPOLDO",
       "prog": 20,
-      "carr": 0,
-      "falta": 20,
-      "tn_prev": 740.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 19,
+      "tn_prev": 703.68,
+      "tn_carr": 37.68
     },
     {
       "cliente": "CSN BARRODO",
@@ -37,18 +37,18 @@
     {
       "cliente": "DESCARGA",
       "prog": 9,
-      "carr": 6,
-      "falta": 3,
-      "tn_prev": 420.57,
-      "tn_carr": 279.81
+      "carr": 8,
+      "falta": 1,
+      "tn_prev": 419.75,
+      "tn_carr": 372.61
     },
     {
       "cliente": "CSN (ARCOS)",
-      "prog": 12,
-      "carr": 9,
-      "falta": 3,
-      "tn_prev": 382.82,
-      "tn_carr": 392.15
+      "prog": 11,
+      "carr": 10,
+      "falta": 1,
+      "tn_prev": 382.56,
+      "tn_carr": 439.89
     },
     {
       "cliente": "CIM. LIZ",
@@ -67,20 +67,20 @@
       "tn_carr": 228.52
     },
     {
-      "cliente": "BRASKEM",
-      "prog": 9,
-      "carr": 6,
-      "falta": 3,
-      "tn_prev": 353.0,
-      "tn_carr": 255.9
-    },
-    {
       "cliente": "CARBOBRAS",
       "prog": 17,
-      "carr": 11,
-      "falta": 6,
+      "carr": 12,
+      "falta": 5,
       "tn_prev": 340.0,
-      "tn_carr": 229.6
+      "tn_carr": 250.04
+    },
+    {
+      "cliente": "BRASKEM",
+      "prog": 8,
+      "carr": 7,
+      "falta": 1,
+      "tn_prev": 323.0,
+      "tn_carr": 293.96
     },
     {
       "cliente": "DESCARGA MINÉRIO",
@@ -145,48 +145,56 @@
       "falta": 2,
       "tn_prev": 64.0,
       "tn_carr": 0.0
+    },
+    {
+      "cliente": "SUPREMO POMERODE",
+      "prog": 1,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 36.0,
+      "tn_carr": 0.0
     }
   ],
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 73,
-      "carr": 37,
-      "falta": 36,
-      "tn_prev": 2982.3,
-      "tn_carr": 1514.54
+      "prog": 76,
+      "carr": 43,
+      "falta": 33,
+      "tn_prev": 3099.55,
+      "tn_carr": 1753.41
     },
     {
       "produto": "Exp Direta Olga",
       "prog": 20,
-      "carr": 0,
-      "falta": 20,
-      "tn_prev": 740.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 19,
+      "tn_prev": 703.68,
+      "tn_carr": 37.68
     },
     {
       "produto": "TÉRMICO",
-      "prog": 13,
-      "carr": 10,
-      "falta": 3,
-      "tn_prev": 503.07,
-      "tn_carr": 405.97
+      "prog": 12,
+      "carr": 11,
+      "falta": 1,
+      "tn_prev": 473.07,
+      "tn_carr": 444.03
     },
     {
       "produto": "PETCOKE",
-      "prog": 12,
-      "carr": 9,
-      "falta": 3,
-      "tn_prev": 382.82,
-      "tn_carr": 392.15
+      "prog": 11,
+      "carr": 10,
+      "falta": 1,
+      "tn_prev": 382.56,
+      "tn_carr": 439.89
     },
     {
       "produto": "Antracito Phoenician",
       "prog": 17,
-      "carr": 11,
-      "falta": 6,
+      "carr": 12,
+      "falta": 5,
       "tn_prev": 340.0,
-      "tn_carr": 229.6
+      "tn_carr": 250.04
     },
     {
       "produto": "Trindade",
@@ -226,11 +234,11 @@
       "lote": "ITAMBÉ - COQUE VERDE -MV CONCARAN - PILHA 22",
       "cliente": "ITAMBÉ",
       "produto": "COQUE",
-      "prog": 22,
-      "carr": 14,
-      "falta": 8,
-      "tn_prev": 807.86,
-      "tn_carr": 515.86,
+      "prog": 24,
+      "carr": 18,
+      "falta": 6,
+      "tn_prev": 889.93,
+      "tn_carr": 661.93,
       "transportadoras": [
         {
           "nome": "TRANSP. TELLES (SC)",
@@ -238,8 +246,8 @@
           "prog": 6,
           "carr": 6,
           "falta": 0,
-          "tn_prev": 214.35,
-          "tn_carr": 214.35
+          "tn_prev": 218.63,
+          "tn_carr": 218.63
         },
         {
           "nome": "TRANSP. BONTORIN (SC)",
@@ -253,20 +261,20 @@
         {
           "nome": "ICOOLTRAN (SC)",
           "cnpj": "23839841000192",
-          "prog": 2,
-          "carr": 0,
+          "prog": 3,
+          "carr": 1,
           "falta": 2,
-          "tn_prev": 76.0,
-          "tn_carr": 0.0
+          "tn_prev": 120.96,
+          "tn_carr": 34.96
         },
         {
           "nome": "H.R. TRANSP. (SC)",
           "cnpj": "79838694000190",
-          "prog": 12,
-          "carr": 6,
-          "falta": 6,
-          "tn_prev": 434.36,
-          "tn_carr": 218.36
+          "prog": 13,
+          "carr": 9,
+          "falta": 4,
+          "tn_prev": 467.19,
+          "tn_carr": 325.19
         }
       ]
     },
@@ -275,10 +283,10 @@
       "cliente": "CSN P. LEOPOLDO",
       "produto": "Exp Direta Olga",
       "prog": 20,
-      "carr": 0,
-      "falta": 20,
-      "tn_prev": 740.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 19,
+      "tn_prev": 703.68,
+      "tn_carr": 37.68,
       "transportadoras": [
         {
           "nome": "MRX TRANSP. (RJ)",
@@ -293,10 +301,10 @@
           "nome": "LENARGE (RJ)",
           "cnpj": "02870124000315",
           "prog": 16,
-          "carr": 0,
-          "falta": 16,
-          "tn_prev": 588.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 15,
+          "tn_prev": 551.68,
+          "tn_carr": 37.68
         }
       ]
     },
@@ -326,28 +334,28 @@
       "cliente": "DESCARGA",
       "produto": "COQUE",
       "prog": 9,
-      "carr": 6,
-      "falta": 3,
-      "tn_prev": 420.57,
-      "tn_carr": 279.81,
+      "carr": 8,
+      "falta": 1,
+      "tn_prev": 419.75,
+      "tn_carr": 372.61,
       "transportadoras": [
         {
           "nome": "EXPRESSO ROTA LIVRE LTDA - RJ-Filial",
           "cnpj": "26240904000269",
           "prog": 5,
-          "carr": 4,
-          "falta": 1,
-          "tn_prev": 234.28,
-          "tn_carr": 187.5
+          "carr": 5,
+          "falta": 0,
+          "tn_prev": 233.9,
+          "tn_carr": 233.9
         },
         {
           "nome": "EMPREENDIMENTOS RODEIRO S.A.",
           "cnpj": "26178616000302",
           "prog": 4,
-          "carr": 2,
-          "falta": 2,
-          "tn_prev": 186.29,
-          "tn_carr": 92.31
+          "carr": 3,
+          "falta": 1,
+          "tn_prev": 185.85,
+          "tn_carr": 138.71
         }
       ]
     },
@@ -355,27 +363,27 @@
       "lote": "CSN (ARCOS) - PETCOKE -CONCARAN - PILHA 22",
       "cliente": "CSN (ARCOS)",
       "produto": "PETCOKE",
-      "prog": 12,
-      "carr": 9,
-      "falta": 3,
-      "tn_prev": 382.82,
-      "tn_carr": 392.15,
+      "prog": 11,
+      "carr": 10,
+      "falta": 1,
+      "tn_prev": 382.56,
+      "tn_carr": 439.89,
       "transportadoras": [
         {
           "nome": "MR LOG (SC)",
           "cnpj": "58324544000199",
           "prog": 7,
-          "carr": 6,
-          "falta": 1,
-          "tn_prev": 237.78,
-          "tn_carr": 257.97
+          "carr": 7,
+          "falta": 0,
+          "tn_prev": 237.52,
+          "tn_carr": 305.71
         },
         {
           "nome": "CANEVER (SC)",
           "cnpj": "42029409000180",
-          "prog": 5,
+          "prog": 4,
           "carr": 3,
-          "falta": 2,
+          "falta": 1,
           "tn_prev": 145.04,
           "tn_carr": 134.18
         }
@@ -433,23 +441,44 @@
       ]
     },
     {
+      "lote": "CARBOBRAS - ANTRACITO PHOENICIAN - PILHA 93",
+      "cliente": "CARBOBRAS",
+      "produto": "Antracito Phoenician",
+      "prog": 17,
+      "carr": 12,
+      "falta": 5,
+      "tn_prev": 340.0,
+      "tn_carr": 250.04,
+      "transportadoras": [
+        {
+          "nome": "CARBOBRÁS (SC)",
+          "cnpj": "02640179000177",
+          "prog": 17,
+          "carr": 12,
+          "falta": 5,
+          "tn_prev": 340.0,
+          "tn_carr": 250.04
+        }
+      ]
+    },
+    {
       "lote": "BRASKEM - TÉRMICO MV TI DAWN - PILHA 94",
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
-      "prog": 9,
-      "carr": 6,
-      "falta": 3,
-      "tn_prev": 353.0,
-      "tn_carr": 255.9,
+      "prog": 8,
+      "carr": 7,
+      "falta": 1,
+      "tn_prev": 323.0,
+      "tn_carr": 293.96,
       "transportadoras": [
         {
           "nome": "MR LOG (SC)",
           "cnpj": "58324544000199",
           "prog": 3,
-          "carr": 1,
-          "falta": 2,
+          "carr": 2,
+          "falta": 1,
           "tn_prev": 112.0,
-          "tn_carr": 35.28
+          "tn_carr": 73.34
         },
         {
           "nome": "LUAN DE SOUZA BONFANTE (SC)",
@@ -463,10 +492,10 @@
         {
           "nome": "ICOOLTRAN (SC)",
           "cnpj": "23839841000192",
-          "prog": 2,
+          "prog": 1,
           "carr": 1,
-          "falta": 1,
-          "tn_prev": 60.0,
+          "falta": 0,
+          "tn_prev": 30.0,
           "tn_carr": 39.29
         },
         {
@@ -486,27 +515,6 @@
           "falta": 0,
           "tn_prev": 96.0,
           "tn_carr": 95.51
-        }
-      ]
-    },
-    {
-      "lote": "CARBOBRAS - ANTRACITO PHOENICIAN - PILHA 93",
-      "cliente": "CARBOBRAS",
-      "produto": "Antracito Phoenician",
-      "prog": 17,
-      "carr": 11,
-      "falta": 6,
-      "tn_prev": 340.0,
-      "tn_carr": 229.6,
-      "transportadoras": [
-        {
-          "nome": "CARBOBRÁS (SC)",
-          "cnpj": "02640179000177",
-          "prog": 17,
-          "carr": 11,
-          "falta": 6,
-          "tn_prev": 340.0,
-          "tn_carr": 229.6
         }
       ]
     },
@@ -701,6 +709,27 @@
           "carr": 0,
           "falta": 2,
           "tn_prev": 64.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "SUPREMO POMERODE - COQUE VERDE -MV CONCARAN- PILHA 24",
+      "cliente": "SUPREMO POMERODE",
+      "produto": "COQUE",
+      "prog": 1,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 36.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "ICOOLTRAN (SC)",
+          "cnpj": "23839841000192",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 36.0,
           "tn_carr": 0.0
         }
       ]
