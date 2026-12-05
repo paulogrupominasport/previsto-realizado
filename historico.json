@@ -8499,51 +8499,69 @@
     }
   },
   "2026-12-05": {
-    "gerado_em": "2026-12-05T11:00:14",
-    "atualizado_em": "2026-12-05T14:05:29",
+    "gerado_em": "2026-12-05T12:00:07",
+    "atualizado_em": "2026-12-05T15:05:24",
     "totais": {
-      "prog": 82,
-      "carr": 38,
-      "falta": 44,
-      "tn_prev": 3264.7,
-      "tn_carr": 1526.84
+      "prog": 103,
+      "carr": 53,
+      "falta": 50,
+      "tn_prev": 4108.92,
+      "tn_carr": 2103.58
     },
     "por_cliente": {
+      "CSN (BARROSO)": {
+        "prog": 21,
+        "carr": 10,
+        "tn_prev": 824.3,
+        "tn_carr": 396.3
+      },
       "ITAMBÉ": {
         "prog": 20,
-        "carr": 10,
-        "tn_prev": 752.41,
-        "tn_carr": 389.41
-      },
-      "CSN (BARROSO)": {
-        "prog": 19,
-        "carr": 6,
-        "tn_prev": 746.68,
-        "tn_carr": 236.68
+        "carr": 15,
+        "tn_prev": 753.52,
+        "tn_carr": 569.52
       },
       "CSN ARCOS": {
-        "prog": 9,
-        "carr": 5,
-        "tn_prev": 365.59,
-        "tn_carr": 203.59
+        "prog": 10,
+        "carr": 6,
+        "tn_prev": 413.27,
+        "tn_carr": 239.27
       },
       "CSN (MOC)": {
-        "prog": 7,
+        "prog": 10,
         "carr": 3,
-        "tn_prev": 261.5,
+        "tn_prev": 375.5,
         "tn_carr": 113.5
+      },
+      "CIM LIZ": {
+        "prog": 8,
+        "carr": 2,
+        "tn_prev": 314.74,
+        "tn_carr": 76.74
+      },
+      "DESCARGA MINÉRIO": {
+        "prog": 7,
+        "carr": 2,
+        "tn_prev": 277.33,
+        "tn_carr": 77.99
+      },
+      "CSN (P. LEOPOLDO)": {
+        "prog": 6,
+        "carr": 2,
+        "tn_prev": 237.04,
+        "tn_carr": 81.04
       },
       "BELOCAL MTZ": {
         "prog": 4,
-        "carr": 3,
-        "tn_prev": 187.3,
-        "tn_carr": 139.3
+        "carr": 4,
+        "tn_prev": 185.98,
+        "tn_carr": 185.98
       },
       "SUPREMO": {
         "prog": 4,
-        "carr": 1,
-        "tn_prev": 148.28,
-        "tn_carr": 37.28
+        "carr": 4,
+        "tn_prev": 147.24,
+        "tn_carr": 147.24
       },
       "CSN (ARCOS)": {
         "prog": 3,
@@ -8551,35 +8569,23 @@
         "tn_prev": 143.12,
         "tn_carr": 95.12
       },
-      "CIM LIZ": {
-        "prog": 3,
-        "carr": 2,
-        "tn_prev": 124.74,
-        "tn_carr": 76.74
-      },
-      "CSN (P. LEOPOLDO)": {
-        "prog": 3,
-        "carr": 2,
-        "tn_prev": 120.04,
-        "tn_carr": 81.04
-      },
       "*ITAMBÉ": {
         "prog": 3,
         "carr": 2,
         "tn_prev": 112.19,
         "tn_carr": 76.19
       },
+      "CSN VR": {
+        "prog": 2,
+        "carr": 0,
+        "tn_prev": 100.0,
+        "tn_carr": 0.0
+      },
       "PETRORECONCAVO": {
         "prog": 2,
         "carr": 0,
         "tn_prev": 96.0,
         "tn_carr": 0.0
-      },
-      "DESCARGA MINÉRIO": {
-        "prog": 2,
-        "carr": 2,
-        "tn_prev": 77.99,
-        "tn_carr": 77.99
       },
       "BELOCAL SJL PETCOKE": {
         "prog": 1,
@@ -8589,11 +8595,11 @@
       },
       "DESCARGA": {
         "prog": 1,
-        "carr": 0,
-        "tn_prev": 44.86,
-        "tn_carr": 0.0
+        "carr": 1,
+        "tn_prev": 44.69,
+        "tn_carr": 44.69
       },
-      "CSN MOC": {
+      "*DESCARGA": {
         "prog": 1,
         "carr": 0,
         "tn_prev": 36.0,
@@ -8602,28 +8608,34 @@
     },
     "por_produto": {
       "PETCOKE": {
-        "prog": 36,
-        "carr": 16,
-        "tn_prev": 1458.64,
-        "tn_carr": 665.64
+        "prog": 44,
+        "carr": 21,
+        "tn_prev": 1765.94,
+        "tn_carr": 871.94
       },
       "COQUE": {
-        "prog": 25,
-        "carr": 11,
-        "tn_prev": 945.55,
-        "tn_carr": 426.69
+        "prog": 26,
+        "carr": 20,
+        "tn_prev": 981.45,
+        "tn_carr": 761.45
       },
       "GESSO": {
-        "prog": 12,
-        "carr": 7,
-        "tn_prev": 477.78,
-        "tn_carr": 279.78
+        "prog": 15,
+        "carr": 8,
+        "tn_prev": 625.46,
+        "tn_carr": 315.46
       },
       "CARVÃO": {
-        "prog": 3,
+        "prog": 8,
         "carr": 2,
-        "tn_prev": 124.74,
+        "tn_prev": 314.74,
         "tn_carr": 76.74
+      },
+      "Trindade": {
+        "prog": 7,
+        "carr": 2,
+        "tn_prev": 277.33,
+        "tn_carr": 77.99
       },
       "PETRÓLEO": {
         "prog": 2,
@@ -8631,22 +8643,10 @@
         "tn_prev": 96.0,
         "tn_carr": 0.0
       },
-      "Trindade": {
-        "prog": 2,
-        "carr": 2,
-        "tn_prev": 77.99,
-        "tn_carr": 77.99
-      },
       "Olga": {
         "prog": 1,
         "carr": 0,
         "tn_prev": 48.0,
-        "tn_carr": 0.0
-      },
-      "Exp Direta Olga": {
-        "prog": 1,
-        "carr": 0,
-        "tn_prev": 36.0,
         "tn_carr": 0.0
       }
     }
