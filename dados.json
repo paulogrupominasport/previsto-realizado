@@ -1,12 +1,12 @@
 {
   "data_relatorio": "05/12/2026",
-  "gerado_em": "2026-12-05T07:00:10",
-  "atualizado_em": "2026-12-05T10:05:24",
+  "gerado_em": "2026-12-05T08:00:18",
+  "atualizado_em": "2026-12-05T11:05:24",
   "totais": {
-    "prog": 41,
+    "prog": 44,
     "carr": 0,
-    "falta": 41,
-    "tn_prev": 1611.9,
+    "falta": 44,
+    "tn_prev": 1746.9,
     "tn_carr": 0.0
   },
   "por_cliente": [
@@ -51,7 +51,15 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "PETRORECONCAVO",
+      "cliente": "CSN (P. LEOPOLDO)",
+      "prog": 3,
+      "carr": 0,
+      "falta": 3,
+      "tn_prev": 117.0,
+      "tn_carr": 0.0
+    },
+    {
+      "cliente": "BELOCAL MTZ",
       "prog": 2,
       "carr": 0,
       "falta": 2,
@@ -59,11 +67,11 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "CSN (P. LEOPOLDO)",
+      "cliente": "PETRORECONCAVO",
       "prog": 2,
       "carr": 0,
       "falta": 2,
-      "tn_prev": 78.0,
+      "tn_prev": 96.0,
       "tn_carr": 0.0
     },
     {
@@ -102,10 +110,10 @@
     },
     {
       "produto": "PETCOKE",
-      "prog": 11,
+      "prog": 14,
       "carr": 0,
-      "falta": 11,
-      "tn_prev": 458.0,
+      "falta": 14,
+      "tn_prev": 593.0,
       "tn_carr": 0.0
     },
     {
@@ -284,6 +292,48 @@
       ]
     },
     {
+      "lote": "CSN (P. LEOPOLDO) - PETCOKE - ST OLGA - PILHA 61",
+      "cliente": "CSN (P. LEOPOLDO)",
+      "produto": "PETCOKE",
+      "prog": 3,
+      "carr": 0,
+      "falta": 3,
+      "tn_prev": 117.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "WSV TRANSPORTES (RJ)",
+          "cnpj": "13349563000301",
+          "prog": 3,
+          "carr": 0,
+          "falta": 3,
+          "tn_prev": 117.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "BELOCAL MTZ - PETCOKE - OLGA - PILHA 61",
+      "cliente": "BELOCAL MTZ",
+      "produto": "PETCOKE",
+      "prog": 2,
+      "carr": 0,
+      "falta": 2,
+      "tn_prev": 96.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "LENARGE (RJ)",
+          "cnpj": "02870124000315",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 96.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
       "lote": "PETRORECONCAVO - PETROLEO - GUAMARE",
       "cliente": "PETRORECONCAVO",
       "produto": "PETRÓLEO",
@@ -300,27 +350,6 @@
           "carr": 0,
           "falta": 2,
           "tn_prev": 96.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "CSN (P. LEOPOLDO) - PETCOKE - ST OLGA - PILHA 61",
-      "cliente": "CSN (P. LEOPOLDO)",
-      "produto": "PETCOKE",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 78.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "WSV TRANSPORTES (RJ)",
-          "cnpj": "13349563000301",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 78.0,
           "tn_carr": 0.0
         }
       ]
