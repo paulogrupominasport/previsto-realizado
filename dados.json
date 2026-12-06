@@ -1,29 +1,29 @@
 {
   "data_relatorio": "06/12/2026",
-  "gerado_em": "2026-12-06T08:00:13",
-  "atualizado_em": "2026-12-06T11:05:22",
+  "gerado_em": "2026-12-06T08:26:25",
+  "atualizado_em": "2026-12-06T11:30:28",
   "totais": {
-    "prog": 40,
+    "prog": 41,
     "carr": 0,
-    "falta": 40,
-    "tn_prev": 1753.25,
+    "falta": 41,
+    "tn_prev": 1792.29,
     "tn_carr": 0.0
   },
   "por_cliente": [
-    {
-      "cliente": "CSN ARCOS",
-      "prog": 9,
-      "carr": 0,
-      "falta": 9,
-      "tn_prev": 391.0,
-      "tn_carr": 0.0
-    },
     {
       "cliente": "CSN (P. LEOPOLDO)",
       "prog": 8,
       "carr": 0,
       "falta": 8,
       "tn_prev": 384.0,
+      "tn_carr": 0.0
+    },
+    {
+      "cliente": "CSN ARCOS",
+      "prog": 8,
+      "carr": 0,
+      "falta": 8,
+      "tn_prev": 341.0,
       "tn_carr": 0.0
     },
     {
@@ -43,19 +43,19 @@
       "tn_carr": 0.0
     },
     {
+      "cliente": "DESCARGA MINÉRIO",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 157.29,
+      "tn_carr": 0.0
+    },
+    {
       "cliente": "CIM LIZ",
       "prog": 4,
       "carr": 0,
       "falta": 4,
       "tn_prev": 152.0,
-      "tn_carr": 0.0
-    },
-    {
-      "cliente": "DESCARGA MINÉRIO",
-      "prog": 3,
-      "carr": 0,
-      "falta": 3,
-      "tn_prev": 118.25,
       "tn_carr": 0.0
     },
     {
@@ -72,6 +72,14 @@
       "carr": 0,
       "falta": 2,
       "tn_prev": 96.0,
+      "tn_carr": 0.0
+    },
+    {
+      "cliente": "CSN VR",
+      "prog": 1,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 50.0,
       "tn_carr": 0.0
     },
     {
@@ -109,19 +117,19 @@
       "tn_carr": 0.0
     },
     {
+      "produto": "Trindade",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 157.29,
+      "tn_carr": 0.0
+    },
+    {
       "produto": "CARVÃO",
       "prog": 4,
       "carr": 0,
       "falta": 4,
       "tn_prev": 152.0,
-      "tn_carr": 0.0
-    },
-    {
-      "produto": "Trindade",
-      "prog": 3,
-      "carr": 0,
-      "falta": 3,
-      "tn_prev": 118.25,
       "tn_carr": 0.0
     },
     {
@@ -151,36 +159,6 @@
   ],
   "lotes": [
     {
-      "lote": "CSN ARCOS - GESSO - LAWIN ARROW - PILHA 53- PEDIDO NOVEMBRO",
-      "cliente": "CSN ARCOS",
-      "produto": "GESSO",
-      "prog": 9,
-      "carr": 0,
-      "falta": 9,
-      "tn_prev": 391.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "EXP. ROTA LIVRE (RJ)",
-          "cnpj": "26240904000269",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 50.0,
-          "tn_carr": 0.0
-        },
-        {
-          "nome": "AR MACEDO (RJ)",
-          "cnpj": "08443139000383",
-          "prog": 8,
-          "carr": 0,
-          "falta": 8,
-          "tn_prev": 341.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
       "lote": "CSN (P. LEOPOLDO) - PETCOKE - ST OLGA - PILHA 61 - PEDIDO NOVO",
       "cliente": "CSN (P. LEOPOLDO)",
       "produto": "PETCOKE",
@@ -197,6 +175,27 @@
           "carr": 0,
           "falta": 8,
           "tn_prev": 384.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "CSN ARCOS - GESSO - LAWIN ARROW - PILHA 53- PEDIDO NOVEMBRO",
+      "cliente": "CSN ARCOS",
+      "produto": "GESSO",
+      "prog": 8,
+      "carr": 0,
+      "falta": 8,
+      "tn_prev": 341.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "AR MACEDO (RJ)",
+          "cnpj": "08443139000383",
+          "prog": 8,
+          "carr": 0,
+          "falta": 8,
+          "tn_prev": 341.0,
           "tn_carr": 0.0
         }
       ]
@@ -236,6 +235,27 @@
           "carr": 0,
           "falta": 1,
           "tn_prev": 48.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "DESCARGA MINÉRIO - TRINDADE - SINTER FEED - PILHA 18",
+      "cliente": "DESCARGA MINÉRIO",
+      "produto": "Trindade",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 157.29,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "MRX TRANSPORTES LTDA ME",
+          "cnpj": "26586645000141",
+          "prog": 4,
+          "carr": 0,
+          "falta": 4,
+          "tn_prev": 157.29,
           "tn_carr": 0.0
         }
       ]
@@ -301,27 +321,6 @@
       ]
     },
     {
-      "lote": "DESCARGA MINÉRIO - TRINDADE - SINTER FEED - PILHA 18",
-      "cliente": "DESCARGA MINÉRIO",
-      "produto": "Trindade",
-      "prog": 3,
-      "carr": 0,
-      "falta": 3,
-      "tn_prev": 118.25,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "MRX TRANSPORTES LTDA ME",
-          "cnpj": "26586645000141",
-          "prog": 3,
-          "carr": 0,
-          "falta": 3,
-          "tn_prev": 118.25,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
       "lote": "BELOCAL MTZ - PETCOKE - OLGA - PILHA 61",
       "cliente": "BELOCAL MTZ",
       "produto": "PETCOKE",
@@ -359,6 +358,27 @@
           "carr": 0,
           "falta": 2,
           "tn_prev": 96.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "CSN VR - GESSO - LAWIN ARROW - PILHA 53- PEDIDO NOVEMBRO",
+      "cliente": "CSN VR",
+      "produto": "GESSO",
+      "prog": 1,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 50.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "EXP. ROTA LIVRE (RJ)",
+          "cnpj": "26240904000269",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 50.0,
           "tn_carr": 0.0
         }
       ]
