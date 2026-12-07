@@ -1,13 +1,13 @@
 {
   "data_relatorio": "07/12/2026",
-  "gerado_em": "2026-12-07T11:00:14",
-  "atualizado_em": "2026-12-07T14:05:23",
+  "gerado_em": "2026-12-07T12:00:14",
+  "atualizado_em": "2026-12-07T15:05:26",
   "totais": {
-    "prog": 72,
-    "carr": 16,
-    "falta": 56,
-    "tn_prev": 2839.33,
-    "tn_carr": 679.19
+    "prog": 81,
+    "carr": 21,
+    "falta": 60,
+    "tn_prev": 3147.25,
+    "tn_carr": 802.11
   },
   "por_cliente": [
     {
@@ -21,10 +21,10 @@
     {
       "cliente": "CSN (ARCOS)",
       "prog": 11,
-      "carr": 2,
-      "falta": 9,
-      "tn_prev": 486.74,
-      "tn_carr": 96.94
+      "carr": 3,
+      "falta": 8,
+      "tn_prev": 485.2,
+      "tn_carr": 144.4
     },
     {
       "cliente": "TRINDADE MINERAÇÃO",
@@ -36,11 +36,19 @@
     },
     {
       "cliente": "BRASKEM",
-      "prog": 9,
+      "prog": 8,
       "carr": 6,
-      "falta": 3,
-      "tn_prev": 388.0,
+      "falta": 2,
+      "tn_prev": 340.0,
       "tn_carr": 248.96
+    },
+    {
+      "cliente": "CSN (P. LEOPOLDO)",
+      "prog": 5,
+      "carr": 0,
+      "falta": 5,
+      "tn_prev": 230.0,
+      "tn_carr": 0.0
     },
     {
       "cliente": "CSN V. RED",
@@ -59,6 +67,22 @@
       "tn_carr": 0.0
     },
     {
+      "cliente": "CSN (CTG)",
+      "prog": 3,
+      "carr": 0,
+      "falta": 3,
+      "tn_prev": 120.0,
+      "tn_carr": 0.0
+    },
+    {
+      "cliente": "*ITAMBÉ",
+      "prog": 3,
+      "carr": 1,
+      "falta": 2,
+      "tn_prev": 113.28,
+      "tn_carr": 37.28
+    },
+    {
       "cliente": "CARBOBRAS",
       "prog": 5,
       "carr": 0,
@@ -67,20 +91,20 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "*ITAMBÉ",
+      "cliente": "CSN (MOC)",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 76.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 87.44,
+      "tn_carr": 39.44
     },
     {
       "cliente": "NASSAU",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 64.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 65.95,
+      "tn_carr": 33.95
     },
     {
       "cliente": "CSN (BARROSO)",
@@ -99,14 +123,6 @@
       "tn_carr": 50.39
     },
     {
-      "cliente": "BELOCAL SJL PETCOKE",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 48.0,
-      "tn_carr": 0.0
-    },
-    {
       "cliente": "DESCARGA",
       "prog": 1,
       "carr": 0,
@@ -123,7 +139,7 @@
       "tn_carr": 38.92
     },
     {
-      "cliente": "CSN (MOC)",
+      "cliente": "CIM LIZ",
       "prog": 1,
       "carr": 0,
       "falta": 1,
@@ -133,28 +149,28 @@
     {
       "cliente": "*DESCARGA",
       "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 36.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": -35.21,
+      "tn_carr": -35.21
     }
   ],
   "por_produto": [
     {
-      "produto": "COQUE",
-      "prog": 25,
-      "carr": 6,
-      "falta": 19,
-      "tn_prev": 975.24,
-      "tn_carr": 231.94
+      "produto": "PETCOKE",
+      "prog": 22,
+      "carr": 5,
+      "falta": 17,
+      "tn_prev": 973.6,
+      "tn_carr": 234.8
     },
     {
-      "produto": "PETCOKE",
-      "prog": 13,
-      "carr": 3,
-      "falta": 10,
-      "tn_prev": 575.7,
-      "tn_carr": 147.9
+      "produto": "COQUE",
+      "prog": 25,
+      "carr": 7,
+      "falta": 18,
+      "tn_prev": 904.03,
+      "tn_carr": 196.73
     },
     {
       "produto": "Sinter Feed",
@@ -166,19 +182,19 @@
     },
     {
       "produto": "TÉRMICO",
-      "prog": 9,
+      "prog": 8,
       "carr": 6,
-      "falta": 3,
-      "tn_prev": 388.0,
+      "falta": 2,
+      "tn_prev": 340.0,
       "tn_carr": 248.96
     },
     {
       "produto": "GESSO",
-      "prog": 5,
-      "carr": 1,
-      "falta": 4,
-      "tn_prev": 190.39,
-      "tn_carr": 50.39
+      "prog": 6,
+      "carr": 3,
+      "falta": 3,
+      "tn_prev": 229.62,
+      "tn_carr": 121.62
     },
     {
       "produto": "PETRÓLEO",
@@ -197,11 +213,11 @@
       "tn_carr": 0.0
     },
     {
-      "produto": "Olga",
+      "produto": "CARVÃO",
       "prog": 1,
       "carr": 0,
       "falta": 1,
-      "tn_prev": 48.0,
+      "tn_prev": 38.0,
       "tn_carr": 0.0
     }
   ],
@@ -250,10 +266,10 @@
       "cliente": "CSN (ARCOS)",
       "produto": "PETCOKE",
       "prog": 11,
-      "carr": 2,
-      "falta": 9,
-      "tn_prev": 486.74,
-      "tn_carr": 96.94,
+      "carr": 3,
+      "falta": 8,
+      "tn_prev": 485.2,
+      "tn_carr": 144.4,
       "transportadoras": [
         {
           "nome": "MR LOG (SC)",
@@ -268,10 +284,10 @@
           "nome": "CANEVER (SC)",
           "cnpj": "42029409000180",
           "prog": 8,
-          "carr": 0,
-          "falta": 8,
-          "tn_prev": 341.8,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 7,
+          "tn_prev": 340.26,
+          "tn_carr": 47.46
         }
       ]
     },
@@ -300,21 +316,12 @@
       "lote": "BRASKEM - TÉRMICO MV TI DAWN - PILHA 94",
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
-      "prog": 9,
+      "prog": 8,
       "carr": 6,
-      "falta": 3,
-      "tn_prev": 388.0,
+      "falta": 2,
+      "tn_prev": 340.0,
       "tn_carr": 248.96,
       "transportadoras": [
-        {
-          "nome": "SIDEROPOLIS (SC)",
-          "cnpj": "11720812000128",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 48.0,
-          "tn_carr": 0.0
-        },
         {
           "nome": "MR LOG (SC)",
           "cnpj": "58324544000199",
@@ -350,6 +357,27 @@
           "falta": 1,
           "tn_prev": 86.0,
           "tn_carr": 47.01
+        }
+      ]
+    },
+    {
+      "lote": "CSN (P. LEOPOLDO) - PETCOKE - ST OLGA - PILHA 61",
+      "cliente": "CSN (P. LEOPOLDO)",
+      "produto": "PETCOKE",
+      "prog": 5,
+      "carr": 0,
+      "falta": 5,
+      "tn_prev": 230.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 5,
+          "carr": 0,
+          "falta": 5,
+          "tn_prev": 230.0,
+          "tn_carr": 0.0
         }
       ]
     },
@@ -396,6 +424,48 @@
       ]
     },
     {
+      "lote": "CSN (CTG) - PETCOKE - ST OLGA - PILHA 61",
+      "cliente": "CSN (CTG)",
+      "produto": "PETCOKE",
+      "prog": 3,
+      "carr": 0,
+      "falta": 3,
+      "tn_prev": 120.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "IRAVANTE (RJ)",
+          "cnpj": "28582543000345",
+          "prog": 3,
+          "carr": 0,
+          "falta": 3,
+          "tn_prev": 120.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "*ITAMBÉ - GESSO - MAGIC CELESTE - PILHA 19",
+      "cliente": "*ITAMBÉ",
+      "produto": "GESSO",
+      "prog": 3,
+      "carr": 1,
+      "falta": 2,
+      "tn_prev": 113.28,
+      "tn_carr": 37.28,
+      "transportadoras": [
+        {
+          "nome": "PAULISTA TRANSP. (SC)",
+          "cnpj": "80776784000264",
+          "prog": 3,
+          "carr": 1,
+          "falta": 2,
+          "tn_prev": 113.28,
+          "tn_carr": 37.28
+        }
+      ]
+    },
+    {
       "lote": "CARBOBRAS - ANTRACITO PHOENICIAN - PILHA 93",
       "cliente": "CARBOBRAS",
       "produto": "Antracito Phoenician",
@@ -417,23 +487,23 @@
       ]
     },
     {
-      "lote": "*ITAMBÉ - GESSO - MAGIC CELESTE - PILHA 19",
-      "cliente": "*ITAMBÉ",
-      "produto": "GESSO",
+      "lote": "CSN (MOC) - PETCOKE - ST OLGA - PILHA 61",
+      "cliente": "CSN (MOC)",
+      "produto": "PETCOKE",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 76.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 87.44,
+      "tn_carr": 39.44,
       "transportadoras": [
         {
-          "nome": "PAULISTA TRANSP. (SC)",
-          "cnpj": "80776784000264",
+          "nome": "RODOSAFRA (RJ)",
+          "cnpj": "26549889000669",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 76.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 87.44,
+          "tn_carr": 39.44
         }
       ]
     },
@@ -442,19 +512,19 @@
       "cliente": "NASSAU",
       "produto": "GESSO",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 64.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 65.95,
+      "tn_carr": 33.95,
       "transportadoras": [
         {
           "nome": "RANGEL (RJ)",
           "cnpj": "47836361000136",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 64.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 65.95,
+          "tn_carr": 33.95
         }
       ]
     },
@@ -501,27 +571,6 @@
       ]
     },
     {
-      "lote": "BELOCAL SJL PETCOKE - OLGA - PILHA 61",
-      "cliente": "BELOCAL SJL PETCOKE",
-      "produto": "Olga",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 48.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 48.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
       "lote": "DESCARGA - COQUE METALURGICO - CSN V. RED",
       "cliente": "DESCARGA",
       "produto": "COQUE",
@@ -564,9 +613,9 @@
       ]
     },
     {
-      "lote": "CSN (MOC) - PETCOKE - ST OLGA - PILHA 61",
-      "cliente": "CSN (MOC)",
-      "produto": "PETCOKE",
+      "lote": "CIM LIZ- CARVÃO LILA MUNDRA- PILHA 47- SUBCONTRATAÇÃO",
+      "cliente": "CIM LIZ",
+      "produto": "CARVÃO",
       "prog": 1,
       "carr": 0,
       "falta": 1,
@@ -574,8 +623,8 @@
       "tn_carr": 0.0,
       "transportadoras": [
         {
-          "nome": "RODOSAFRA (RJ)",
-          "cnpj": "26549889000669",
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
           "prog": 1,
           "carr": 0,
           "falta": 1,
@@ -589,19 +638,19 @@
       "cliente": "*DESCARGA",
       "produto": "COQUE",
       "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 36.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": -35.21,
+      "tn_carr": -35.21,
       "transportadoras": [
         {
           "nome": "EXP. ROTA LIVRE (RJ)",
           "cnpj": "26240904000269",
           "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 36.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": -35.21,
+          "tn_carr": -35.21
         }
       ]
     }
