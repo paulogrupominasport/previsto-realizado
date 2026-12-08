@@ -1,22 +1,22 @@
 {
   "data_relatorio": "08/12/2026",
-  "gerado_em": "2026-12-08T14:00:09",
-  "atualizado_em": "2026-12-08T17:05:27",
+  "gerado_em": "2026-12-08T15:00:07",
+  "atualizado_em": "2026-12-08T18:05:28",
   "totais": {
-    "prog": 79,
-    "carr": 28,
-    "falta": 51,
-    "tn_prev": 3279.37,
-    "tn_carr": 1180.8
+    "prog": 84,
+    "carr": 39,
+    "falta": 45,
+    "tn_prev": 3491.29,
+    "tn_carr": 1656.2
   },
   "por_cliente": [
     {
       "cliente": "CSN (BARROSO)",
       "prog": 17,
-      "carr": 1,
-      "falta": 16,
-      "tn_prev": 701.51,
-      "tn_carr": 39.51
+      "carr": 6,
+      "falta": 11,
+      "tn_prev": 706.03,
+      "tn_carr": 263.03
     },
     {
       "cliente": "CSN VR",
@@ -37,10 +37,10 @@
     {
       "cliente": "DESCARGA MINÉRIO",
       "prog": 8,
-      "carr": 4,
-      "falta": 4,
-      "tn_prev": 318.41,
-      "tn_carr": 157.66
+      "carr": 7,
+      "falta": 1,
+      "tn_prev": 318.46,
+      "tn_carr": 279.19
     },
     {
       "cliente": "BELOCAL SJL PETCOKE",
@@ -57,6 +57,22 @@
       "falta": 1,
       "tn_prev": 197.48,
       "tn_carr": 159.48
+    },
+    {
+      "cliente": "CSN (MOC)",
+      "prog": 5,
+      "carr": 1,
+      "falta": 4,
+      "tn_prev": 190.43,
+      "tn_carr": 36.43
+    },
+    {
+      "cliente": "BELOCAL MTZ",
+      "prog": 4,
+      "carr": 2,
+      "falta": 2,
+      "tn_prev": 186.9,
+      "tn_carr": 92.9
     },
     {
       "cliente": "LS METAIS",
@@ -99,22 +115,6 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "BELOCAL MTZ",
-      "prog": 2,
-      "carr": 1,
-      "falta": 1,
-      "tn_prev": 93.32,
-      "tn_carr": 46.32
-    },
-    {
-      "cliente": "CSN (MOC)",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 76.0,
-      "tn_carr": 0.0
-    },
-    {
       "cliente": "CSN (CTG)",
       "prog": 2,
       "carr": 1,
@@ -133,10 +133,10 @@
     {
       "cliente": "PETRORECONCAVO",
       "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 48.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 47.34,
+      "tn_carr": 47.34
     },
     {
       "cliente": "LOTE TESTE CANTERIPOLIS",
@@ -158,11 +158,11 @@
   "por_produto": [
     {
       "produto": "PETCOKE",
-      "prog": 26,
-      "carr": 3,
-      "falta": 23,
-      "tn_prev": 1054.51,
-      "tn_carr": 120.51
+      "prog": 31,
+      "carr": 10,
+      "falta": 21,
+      "tn_prev": 1267.04,
+      "tn_carr": 427.04
     },
     {
       "produto": "GESSO",
@@ -183,10 +183,10 @@
     {
       "produto": "Trindade",
       "prog": 8,
-      "carr": 4,
-      "falta": 4,
-      "tn_prev": 318.41,
-      "tn_carr": 157.66
+      "carr": 7,
+      "falta": 1,
+      "tn_prev": 318.46,
+      "tn_carr": 279.19
     },
     {
       "produto": "Olga",
@@ -231,10 +231,10 @@
     {
       "produto": "PETRÓLEO",
       "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 48.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 47.34,
+      "tn_carr": 47.34
     },
     {
       "produto": "OUTROS",
@@ -259,28 +259,28 @@
       "cliente": "CSN (BARROSO)",
       "produto": "PETCOKE",
       "prog": 17,
-      "carr": 1,
-      "falta": 16,
-      "tn_prev": 701.51,
-      "tn_carr": 39.51,
+      "carr": 6,
+      "falta": 11,
+      "tn_prev": 706.03,
+      "tn_carr": 263.03,
       "transportadoras": [
         {
           "nome": "RODOSAFRA (RJ)",
           "cnpj": "26549889000669",
           "prog": 13,
-          "carr": 0,
-          "falta": 13,
-          "tn_prev": 551.0,
-          "tn_carr": 0.0
+          "carr": 4,
+          "falta": 9,
+          "tn_prev": 552.74,
+          "tn_carr": 183.74
         },
         {
           "nome": "D GRANEL (RJ)",
           "cnpj": "22447684000883",
           "prog": 4,
-          "carr": 1,
-          "falta": 3,
-          "tn_prev": 150.51,
-          "tn_carr": 39.51
+          "carr": 2,
+          "falta": 2,
+          "tn_prev": 153.29,
+          "tn_carr": 79.29
         }
       ]
     },
@@ -319,19 +319,19 @@
       "cliente": "DESCARGA MINÉRIO",
       "produto": "Trindade",
       "prog": 8,
-      "carr": 4,
-      "falta": 4,
-      "tn_prev": 318.41,
-      "tn_carr": 157.66,
+      "carr": 7,
+      "falta": 1,
+      "tn_prev": 318.46,
+      "tn_carr": 279.19,
       "transportadoras": [
         {
           "nome": "MRX TRANSPORTES LTDA ME",
           "cnpj": "26586645000141",
           "prog": 8,
-          "carr": 4,
-          "falta": 4,
-          "tn_prev": 318.41,
-          "tn_carr": 157.66
+          "carr": 7,
+          "falta": 1,
+          "tn_prev": 318.46,
+          "tn_carr": 279.19
         }
       ]
     },
@@ -413,6 +413,57 @@
           "falta": 1,
           "tn_prev": 197.48,
           "tn_carr": 159.48
+        }
+      ]
+    },
+    {
+      "lote": "CSN (MOC) - PETCOKE - ST OLGA - PILHA 61",
+      "cliente": "CSN (MOC)",
+      "produto": "PETCOKE",
+      "prog": 5,
+      "carr": 1,
+      "falta": 4,
+      "tn_prev": 190.43,
+      "tn_carr": 36.43,
+      "transportadoras": [
+        {
+          "nome": "RODOSAFRA (RJ)",
+          "cnpj": "26549889000669",
+          "prog": 3,
+          "carr": 1,
+          "falta": 2,
+          "tn_prev": 122.43,
+          "tn_carr": 36.43
+        },
+        {
+          "nome": "D GRANEL (RJ)",
+          "cnpj": "22447684000883",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 68.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "BELOCAL MTZ - PETCOKE - OLGA - PILHA 61",
+      "cliente": "BELOCAL MTZ",
+      "produto": "PETCOKE",
+      "prog": 4,
+      "carr": 2,
+      "falta": 2,
+      "tn_prev": 186.9,
+      "tn_carr": 92.9,
+      "transportadoras": [
+        {
+          "nome": "LENARGE (RJ)",
+          "cnpj": "02870124000315",
+          "prog": 4,
+          "carr": 2,
+          "falta": 2,
+          "tn_prev": 186.9,
+          "tn_carr": 92.9
         }
       ]
     },
@@ -522,48 +573,6 @@
       ]
     },
     {
-      "lote": "BELOCAL MTZ - PETCOKE - OLGA - PILHA 61",
-      "cliente": "BELOCAL MTZ",
-      "produto": "PETCOKE",
-      "prog": 2,
-      "carr": 1,
-      "falta": 1,
-      "tn_prev": 93.32,
-      "tn_carr": 46.32,
-      "transportadoras": [
-        {
-          "nome": "LENARGE (RJ)",
-          "cnpj": "02870124000315",
-          "prog": 2,
-          "carr": 1,
-          "falta": 1,
-          "tn_prev": 93.32,
-          "tn_carr": 46.32
-        }
-      ]
-    },
-    {
-      "lote": "CSN (MOC) - PETCOKE - ST OLGA - PILHA 61",
-      "cliente": "CSN (MOC)",
-      "produto": "PETCOKE",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 76.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "RODOSAFRA (RJ)",
-          "cnpj": "26549889000669",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 76.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
       "lote": "CSN (CTG) - PETCOKE - ST OLGA - PILHA 61",
       "cliente": "CSN (CTG)",
       "produto": "PETCOKE",
@@ -631,19 +640,19 @@
       "cliente": "PETRORECONCAVO",
       "produto": "PETRÓLEO",
       "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 48.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 47.337,
+      "tn_carr": 47.337,
       "transportadoras": [
         {
           "nome": "MINAS TRADING (RN)",
           "cnpj": "05456420001091",
           "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 48.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 47.337,
+          "tn_carr": 47.337
         }
       ]
     },
