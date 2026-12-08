@@ -1,12 +1,12 @@
 {
   "data_relatorio": "08/12/2026",
-  "gerado_em": "2026-12-08T13:24:00",
-  "atualizado_em": "2026-12-08T16:25:25",
+  "gerado_em": "2026-12-08T14:00:09",
+  "atualizado_em": "2026-12-08T17:05:27",
   "totais": {
-    "prog": 77,
+    "prog": 79,
     "carr": 28,
-    "falta": 49,
-    "tn_prev": 3205.37,
+    "falta": 51,
+    "tn_prev": 3279.37,
     "tn_carr": 1180.8
   },
   "por_cliente": [
@@ -28,10 +28,10 @@
     },
     {
       "cliente": "BRASKEM",
-      "prog": 8,
+      "prog": 9,
       "carr": 7,
-      "falta": 1,
-      "tn_prev": 324.39,
+      "falta": 2,
+      "tn_prev": 360.39,
       "tn_carr": 292.01
     },
     {
@@ -107,6 +107,14 @@
       "tn_carr": 46.32
     },
     {
+      "cliente": "CSN (MOC)",
+      "prog": 2,
+      "carr": 0,
+      "falta": 2,
+      "tn_prev": 76.0,
+      "tn_carr": 0.0
+    },
+    {
       "cliente": "CSN (CTG)",
       "prog": 2,
       "carr": 1,
@@ -131,14 +139,6 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "CSN (MOC)",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 38.0,
-      "tn_carr": 0.0
-    },
-    {
       "cliente": "LOTE TESTE CANTERIPOLIS",
       "prog": 1,
       "carr": 0,
@@ -158,10 +158,10 @@
   "por_produto": [
     {
       "produto": "PETCOKE",
-      "prog": 25,
+      "prog": 26,
       "carr": 3,
-      "falta": 22,
-      "tn_prev": 1016.51,
+      "falta": 23,
+      "tn_prev": 1054.51,
       "tn_carr": 120.51
     },
     {
@@ -174,10 +174,10 @@
     },
     {
       "produto": "TÉRMICO",
-      "prog": 8,
+      "prog": 9,
       "carr": 7,
-      "falta": 1,
-      "tn_prev": 324.39,
+      "falta": 2,
+      "tn_prev": 360.39,
       "tn_carr": 292.01
     },
     {
@@ -336,34 +336,13 @@
       ]
     },
     {
-      "lote": "BELOCAL SJL PETCOKE - OLGA - PILHA 61",
-      "cliente": "BELOCAL SJL PETCOKE",
-      "produto": "Olga",
-      "prog": 6,
-      "carr": 0,
-      "falta": 6,
-      "tn_prev": 285.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "LENARGE (RJ)",
-          "cnpj": "02870124000315",
-          "prog": 6,
-          "carr": 0,
-          "falta": 6,
-          "tn_prev": 285.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
       "lote": "BRASKEM - TÉRMICO MV TI DAWN - PILHA 94",
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
-      "prog": 6,
+      "prog": 7,
       "carr": 6,
-      "falta": 0,
-      "tn_prev": 259.39,
+      "falta": 1,
+      "tn_prev": 295.39,
       "tn_carr": 262.45,
       "transportadoras": [
         {
@@ -383,6 +362,36 @@
           "falta": 0,
           "tn_prev": 189.39,
           "tn_carr": 190.25
+        },
+        {
+          "nome": "CANEVER (SC)",
+          "cnpj": "42029409000180",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 36.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "BELOCAL SJL PETCOKE - OLGA - PILHA 61",
+      "cliente": "BELOCAL SJL PETCOKE",
+      "produto": "Olga",
+      "prog": 6,
+      "carr": 0,
+      "falta": 6,
+      "tn_prev": 285.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "LENARGE (RJ)",
+          "cnpj": "02870124000315",
+          "prog": 6,
+          "carr": 0,
+          "falta": 6,
+          "tn_prev": 285.0,
+          "tn_carr": 0.0
         }
       ]
     },
@@ -534,6 +543,27 @@
       ]
     },
     {
+      "lote": "CSN (MOC) - PETCOKE - ST OLGA - PILHA 61",
+      "cliente": "CSN (MOC)",
+      "produto": "PETCOKE",
+      "prog": 2,
+      "carr": 0,
+      "falta": 2,
+      "tn_prev": 76.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "RODOSAFRA (RJ)",
+          "cnpj": "26549889000669",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 76.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
       "lote": "CSN (CTG) - PETCOKE - ST OLGA - PILHA 61",
       "cliente": "CSN (CTG)",
       "produto": "PETCOKE",
@@ -613,27 +643,6 @@
           "carr": 0,
           "falta": 1,
           "tn_prev": 48.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "CSN (MOC) - PETCOKE - ST OLGA - PILHA 61",
-      "cliente": "CSN (MOC)",
-      "produto": "PETCOKE",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 38.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "RODOSAFRA (RJ)",
-          "cnpj": "26549889000669",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 38.0,
           "tn_carr": 0.0
         }
       ]
