@@ -8595,26 +8595,26 @@
     }
   },
   "2026-12-08": {
-    "gerado_em": "2026-12-08T08:00:08",
-    "atualizado_em": "2026-12-08T11:05:24",
+    "gerado_em": "2026-12-08T09:00:24",
+    "atualizado_em": "2026-12-08T12:05:28",
     "totais": {
-      "prog": 39,
-      "carr": 0,
-      "falta": 39,
-      "tn_prev": 1637.05,
-      "tn_carr": 0.0
+      "prog": 47,
+      "carr": 1,
+      "falta": 46,
+      "tn_prev": 1927.37,
+      "tn_carr": 38.66
     },
     "por_cliente": {
+      "BRASKEM": {
+        "prog": 10,
+        "carr": 0,
+        "tn_prev": 392.0,
+        "tn_carr": 0.0
+      },
       "CSN (ARCOS)": {
         "prog": 8,
         "carr": 0,
         "tn_prev": 386.0,
-        "tn_carr": 0.0
-      },
-      "BRASKEM": {
-        "prog": 9,
-        "carr": 0,
-        "tn_prev": 362.0,
         "tn_carr": 0.0
       },
       "DESCARGA MINÉRIO": {
@@ -8629,10 +8629,22 @@
         "tn_prev": 190.0,
         "tn_carr": 0.0
       },
+      "LS METAIS": {
+        "prog": 3,
+        "carr": 0,
+        "tn_prev": 114.0,
+        "tn_carr": 0.0
+      },
+      "TRINDADE MINERAÇÃO": {
+        "prog": 3,
+        "carr": 0,
+        "tn_prev": 114.0,
+        "tn_carr": 0.0
+      },
       "CSN VR": {
         "prog": 2,
         "carr": 0,
-        "tn_prev": 100.0,
+        "tn_prev": 98.0,
         "tn_carr": 0.0
       },
       "PETRORECONCAVO": {
@@ -8643,14 +8655,20 @@
       },
       "CSN ARCOS": {
         "prog": 2,
-        "carr": 0,
-        "tn_prev": 76.0,
-        "tn_carr": 0.0
+        "carr": 1,
+        "tn_prev": 76.66,
+        "tn_carr": 38.66
       },
-      "TRINDADE MINERAÇÃO": {
+      "NASSAU": {
         "prog": 2,
         "carr": 0,
-        "tn_prev": 76.0,
+        "tn_prev": 64.0,
+        "tn_carr": 0.0
+      },
+      "DESCARGA": {
+        "prog": 1,
+        "carr": 0,
+        "tn_prev": 45.66,
         "tn_carr": 0.0
       },
       "CSN (BARROSO)": {
@@ -8674,9 +8692,9 @@
         "tn_carr": 0.0
       },
       "TÉRMICO": {
-        "prog": 9,
+        "prog": 10,
         "carr": 0,
-        "tn_prev": 362.0,
+        "tn_prev": 392.0,
         "tn_carr": 0.0
       },
       "Trindade": {
@@ -8685,16 +8703,28 @@
         "tn_prev": 279.05,
         "tn_carr": 0.0
       },
+      "GESSO": {
+        "prog": 6,
+        "carr": 1,
+        "tn_prev": 238.66,
+        "tn_carr": 38.66
+      },
       "CARVÃO": {
         "prog": 5,
         "carr": 0,
         "tn_prev": 190.0,
         "tn_carr": 0.0
       },
-      "GESSO": {
-        "prog": 4,
+      "Antracito": {
+        "prog": 3,
         "carr": 0,
-        "tn_prev": 176.0,
+        "tn_prev": 114.0,
+        "tn_carr": 0.0
+      },
+      "Sinter Feed": {
+        "prog": 3,
+        "carr": 0,
+        "tn_prev": 114.0,
         "tn_carr": 0.0
       },
       "PETRÓLEO": {
@@ -8703,10 +8733,10 @@
         "tn_prev": 98.0,
         "tn_carr": 0.0
       },
-      "Sinter Feed": {
-        "prog": 2,
+      "COQUE": {
+        "prog": 1,
         "carr": 0,
-        "tn_prev": 76.0,
+        "tn_prev": 45.66,
         "tn_carr": 0.0
       }
     }
