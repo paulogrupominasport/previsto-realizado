@@ -8595,21 +8595,27 @@
     }
   },
   "2026-12-08": {
-    "gerado_em": "2026-12-08T10:00:15",
-    "atualizado_em": "2026-12-08T13:05:26",
+    "gerado_em": "2026-12-08T11:00:15",
+    "atualizado_em": "2026-12-08T14:05:30",
     "totais": {
-      "prog": 58,
-      "carr": 6,
-      "falta": 52,
-      "tn_prev": 2455.84,
-      "tn_carr": 231.88
+      "prog": 78,
+      "carr": 19,
+      "falta": 59,
+      "tn_prev": 3267.08,
+      "tn_carr": 805.86
     },
     "por_cliente": {
+      "CSN (BARROSO)": {
+        "prog": 17,
+        "carr": 0,
+        "tn_prev": 700.0,
+        "tn_carr": 0.0
+      },
       "CSN VR": {
         "prog": 9,
-        "carr": 0,
-        "tn_prev": 446.0,
-        "tn_carr": 0.0
+        "carr": 3,
+        "tn_prev": 448.84,
+        "tn_carr": 152.84
       },
       "CSN (ARCOS)": {
         "prog": 8,
@@ -8619,21 +8625,33 @@
       },
       "BRASKEM": {
         "prog": 9,
-        "carr": 0,
-        "tn_prev": 362.0,
-        "tn_carr": 0.0
+        "carr": 6,
+        "tn_prev": 363.39,
+        "tn_carr": 262.45
       },
       "DESCARGA MINÉRIO": {
         "prog": 7,
-        "carr": 2,
-        "tn_prev": 279.08,
-        "tn_carr": 79.56
+        "carr": 3,
+        "tn_prev": 279.15,
+        "tn_carr": 119.31
       },
       "CIM LIZ": {
+        "prog": 5,
+        "carr": 2,
+        "tn_prev": 193.43,
+        "tn_carr": 79.43
+      },
+      "CSN (P. LEOPOLDO)": {
         "prog": 5,
         "carr": 0,
         "tn_prev": 190.0,
         "tn_carr": 0.0
+      },
+      "LS METAIS": {
+        "prog": 3,
+        "carr": 1,
+        "tn_prev": 115.51,
+        "tn_carr": 39.51
       },
       "TRINDADE MINERAÇÃO": {
         "prog": 3,
@@ -8641,23 +8659,11 @@
         "tn_prev": 115.28,
         "tn_carr": 39.28
       },
-      "LS METAIS": {
-        "prog": 3,
-        "carr": 0,
-        "tn_prev": 114.0,
-        "tn_carr": 0.0
-      },
       "CSN ARCOS": {
         "prog": 3,
         "carr": 2,
         "tn_prev": 113.36,
         "tn_carr": 78.36
-      },
-      "PETRORECONCAVO": {
-        "prog": 2,
-        "carr": 0,
-        "tn_prev": 98.0,
-        "tn_carr": 0.0
       },
       "BELOCAL MTZ": {
         "prog": 2,
@@ -8677,10 +8683,10 @@
         "tn_prev": 64.0,
         "tn_carr": 0.0
       },
-      "CSN (BARROSO)": {
+      "PETRORECONCAVO": {
         "prog": 1,
         "carr": 0,
-        "tn_prev": 38.0,
+        "tn_prev": 48.0,
         "tn_carr": 0.0
       },
       "CSN (CTG)": {
@@ -8697,35 +8703,41 @@
       }
     },
     "por_produto": {
+      "PETCOKE": {
+        "prog": 33,
+        "carr": 1,
+        "tn_prev": 1405.68,
+        "tn_carr": 34.68
+      },
       "GESSO": {
         "prog": 14,
-        "carr": 2,
-        "tn_prev": 623.36,
-        "tn_carr": 78.36
-      },
-      "PETCOKE": {
-        "prog": 12,
-        "carr": 1,
-        "tn_prev": 553.68,
-        "tn_carr": 34.68
+        "carr": 5,
+        "tn_prev": 626.2,
+        "tn_carr": 231.2
       },
       "TÉRMICO": {
         "prog": 9,
-        "carr": 0,
-        "tn_prev": 362.0,
-        "tn_carr": 0.0
+        "carr": 6,
+        "tn_prev": 363.39,
+        "tn_carr": 262.45
       },
       "Trindade": {
         "prog": 7,
-        "carr": 2,
-        "tn_prev": 279.08,
-        "tn_carr": 79.56
+        "carr": 3,
+        "tn_prev": 279.15,
+        "tn_carr": 119.31
       },
       "CARVÃO": {
         "prog": 5,
-        "carr": 0,
-        "tn_prev": 190.0,
-        "tn_carr": 0.0
+        "carr": 2,
+        "tn_prev": 193.43,
+        "tn_carr": 79.43
+      },
+      "Antracito": {
+        "prog": 3,
+        "carr": 1,
+        "tn_prev": 115.51,
+        "tn_carr": 39.51
       },
       "Sinter Feed": {
         "prog": 3,
@@ -8733,22 +8745,16 @@
         "tn_prev": 115.28,
         "tn_carr": 39.28
       },
-      "Antracito": {
-        "prog": 3,
-        "carr": 0,
-        "tn_prev": 114.0,
-        "tn_carr": 0.0
-      },
-      "PETRÓLEO": {
-        "prog": 2,
-        "carr": 0,
-        "tn_prev": 98.0,
-        "tn_carr": 0.0
-      },
       "COQUE": {
         "prog": 2,
         "carr": 0,
         "tn_prev": 93.44,
+        "tn_carr": 0.0
+      },
+      "PETRÓLEO": {
+        "prog": 1,
+        "carr": 0,
+        "tn_prev": 48.0,
         "tn_carr": 0.0
       },
       "Premium Hvb": {
