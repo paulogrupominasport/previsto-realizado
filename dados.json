@@ -1,13 +1,13 @@
 {
   "data_relatorio": "11/12/2026",
-  "gerado_em": "2026-12-11T07:00:08",
-  "atualizado_em": "2026-12-11T10:05:26",
+  "gerado_em": "2026-12-11T08:00:14",
+  "atualizado_em": "2026-12-11T11:05:24",
   "totais": {
-    "prog": 78,
-    "carr": 0,
-    "falta": 78,
-    "tn_prev": 2935.4,
-    "tn_carr": 0.0
+    "prog": 76,
+    "carr": 2,
+    "falta": 74,
+    "tn_prev": 2898.69,
+    "tn_carr": 77.29
   },
   "por_cliente": [
     {
@@ -20,18 +20,10 @@
     },
     {
       "cliente": "ITAMBÉ",
-      "prog": 10,
+      "prog": 11,
       "carr": 0,
-      "falta": 10,
-      "tn_prev": 371.0,
-      "tn_carr": 0.0
-    },
-    {
-      "cliente": "BRASKEM",
-      "prog": 8,
-      "carr": 0,
-      "falta": 8,
-      "tn_prev": 307.0,
+      "falta": 11,
+      "tn_prev": 423.0,
       "tn_carr": 0.0
     },
     {
@@ -40,6 +32,14 @@
       "carr": 0,
       "falta": 6,
       "tn_prev": 244.0,
+      "tn_carr": 0.0
+    },
+    {
+      "cliente": "BRASKEM",
+      "prog": 5,
+      "carr": 0,
+      "falta": 5,
+      "tn_prev": 217.0,
       "tn_carr": 0.0
     },
     {
@@ -61,10 +61,10 @@
     {
       "cliente": "*ITAMBÉ",
       "prog": 5,
-      "carr": 0,
-      "falta": 5,
-      "tn_prev": 186.0,
-      "tn_carr": 0.0
+      "carr": 2,
+      "falta": 3,
+      "tn_prev": 187.29,
+      "tn_carr": 77.29
     },
     {
       "cliente": "CARBOBRAS",
@@ -142,26 +142,26 @@
     },
     {
       "produto": "COQUE",
-      "prog": 14,
+      "prog": 15,
       "carr": 0,
-      "falta": 14,
-      "tn_prev": 528.52,
-      "tn_carr": 0.0
-    },
-    {
-      "produto": "TÉRMICO",
-      "prog": 8,
-      "carr": 0,
-      "falta": 8,
-      "tn_prev": 307.0,
+      "falta": 15,
+      "tn_prev": 580.52,
       "tn_carr": 0.0
     },
     {
       "produto": "GESSO",
       "prog": 7,
+      "carr": 2,
+      "falta": 5,
+      "tn_prev": 283.29,
+      "tn_carr": 77.29
+    },
+    {
+      "produto": "TÉRMICO",
+      "prog": 5,
       "carr": 0,
-      "falta": 7,
-      "tn_prev": 282.0,
+      "falta": 5,
+      "tn_prev": 217.0,
       "tn_carr": 0.0
     },
     {
@@ -232,10 +232,10 @@
       "lote": "ITAMBÉ - COQUE VERDE -MV CONCARAN - PILHA 22",
       "cliente": "ITAMBÉ",
       "produto": "COQUE",
-      "prog": 10,
+      "prog": 11,
       "carr": 0,
-      "falta": 10,
-      "tn_prev": 371.0,
+      "falta": 11,
+      "tn_prev": 423.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
@@ -244,16 +244,16 @@
           "prog": 5,
           "carr": 0,
           "falta": 5,
-          "tn_prev": 183.0,
+          "tn_prev": 187.0,
           "tn_carr": 0.0
         },
         {
           "nome": "TRANSP. BONTORIN (SC)",
           "cnpj": "81429755000299",
-          "prog": 4,
+          "prog": 5,
           "carr": 0,
-          "falta": 4,
-          "tn_prev": 150.0,
+          "falta": 5,
+          "tn_prev": 198.0,
           "tn_carr": 0.0
         },
         {
@@ -401,19 +401,19 @@
       "cliente": "*ITAMBÉ",
       "produto": "GESSO",
       "prog": 5,
-      "carr": 0,
-      "falta": 5,
-      "tn_prev": 186.0,
-      "tn_carr": 0.0,
+      "carr": 2,
+      "falta": 3,
+      "tn_prev": 187.29,
+      "tn_carr": 77.29,
       "transportadoras": [
         {
           "nome": "PAULISTA TRANSP. (SC)",
           "cnpj": "80776784000264",
           "prog": 5,
-          "carr": 0,
-          "falta": 5,
-          "tn_prev": 186.0,
-          "tn_carr": 0.0
+          "carr": 2,
+          "falta": 3,
+          "tn_prev": 187.29,
+          "tn_carr": 77.29
         }
       ]
     },
@@ -587,27 +587,6 @@
           "carr": 0,
           "falta": 2,
           "tn_prev": 94.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "BRASKEM - TÉRMICO MV ATLAS S - PILHA 95",
-      "cliente": "BRASKEM",
-      "produto": "TÉRMICO",
-      "prog": 3,
-      "carr": 0,
-      "falta": 3,
-      "tn_prev": 90.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "ICOOLTRAN (SC)",
-          "cnpj": "23839841000192",
-          "prog": 3,
-          "carr": 0,
-          "falta": 3,
-          "tn_prev": 90.0,
           "tn_carr": 0.0
         }
       ]
