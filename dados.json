@@ -1,12 +1,12 @@
 {
   "data_relatorio": "12/12/2026",
-  "gerado_em": "2026-12-12T17:00:06",
-  "atualizado_em": "2026-12-12T20:05:24",
+  "gerado_em": "2026-12-12T18:00:17",
+  "atualizado_em": "2026-12-12T21:05:23",
   "totais": {
-    "prog": 99,
+    "prog": 98,
     "carr": 90,
-    "falta": 9,
-    "tn_prev": 3939.3,
+    "falta": 8,
+    "tn_prev": 3889.3,
     "tn_carr": 3594.3
   },
   "por_cliente": [
@@ -123,14 +123,6 @@
       "tn_carr": 111.16
     },
     {
-      "cliente": "PETRORECONCAVO",
-      "prog": 2,
-      "carr": 1,
-      "falta": 1,
-      "tn_prev": 97.05,
-      "tn_carr": 47.05
-    },
-    {
       "cliente": "DESCARGA MINÉRIO",
       "prog": 2,
       "carr": 2,
@@ -145,6 +137,14 @@
       "falta": 0,
       "tn_prev": 76.4,
       "tn_carr": 76.4
+    },
+    {
+      "cliente": "PETRORECONCAVO",
+      "prog": 1,
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 47.05,
+      "tn_carr": 47.05
     },
     {
       "cliente": "DESCARGA",
@@ -213,20 +213,20 @@
       "tn_carr": 80.42
     },
     {
-      "produto": "PETRÓLEO",
-      "prog": 2,
-      "carr": 1,
-      "falta": 1,
-      "tn_prev": 97.05,
-      "tn_carr": 47.05
-    },
-    {
       "produto": "Trindade",
       "prog": 2,
       "carr": 2,
       "falta": 0,
       "tn_prev": 78.04,
       "tn_carr": 78.04
+    },
+    {
+      "produto": "PETRÓLEO",
+      "prog": 1,
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 47.05,
+      "tn_carr": 47.05
     },
     {
       "produto": "Olga",
@@ -632,27 +632,6 @@
       ]
     },
     {
-      "lote": "PETRORECONCAVO - PETROLEO - GUAMARE",
-      "cliente": "PETRORECONCAVO",
-      "produto": "PETRÓLEO",
-      "prog": 2,
-      "carr": 1,
-      "falta": 1,
-      "tn_prev": 97.046,
-      "tn_carr": 47.046,
-      "transportadoras": [
-        {
-          "nome": "MINAS TRADING (RN)",
-          "cnpj": "05456420001091",
-          "prog": 2,
-          "carr": 1,
-          "falta": 1,
-          "tn_prev": 97.046,
-          "tn_carr": 47.046
-        }
-      ]
-    },
-    {
       "lote": "DESCARGA MINÉRIO - TRINDADE - SINTER FEED - PILHA 18",
       "cliente": "DESCARGA MINÉRIO",
       "produto": "Trindade",
@@ -700,6 +679,27 @@
           "falta": 0,
           "tn_prev": 37.94,
           "tn_carr": 37.94
+        }
+      ]
+    },
+    {
+      "lote": "PETRORECONCAVO - PETROLEO - GUAMARE",
+      "cliente": "PETRORECONCAVO",
+      "produto": "PETRÓLEO",
+      "prog": 1,
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 47.046,
+      "tn_carr": 47.046,
+      "transportadoras": [
+        {
+          "nome": "MINAS TRADING (RN)",
+          "cnpj": "05456420001091",
+          "prog": 1,
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 47.046,
+          "tn_carr": 47.046
         }
       ]
     },
