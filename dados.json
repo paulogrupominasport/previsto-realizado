@@ -1,29 +1,21 @@
 {
   "data_relatorio": "12/12/2026",
-  "gerado_em": "2026-12-12T07:00:12",
-  "atualizado_em": "2026-12-12T10:05:21",
+  "gerado_em": "2026-12-12T08:00:18",
+  "atualizado_em": "2026-12-12T11:05:23",
   "totais": {
-    "prog": 79,
-    "carr": 0,
+    "prog": 80,
+    "carr": 1,
     "falta": 79,
-    "tn_prev": 3139.07,
-    "tn_carr": 0.0
+    "tn_prev": 3130.55,
+    "tn_carr": 39.48
   },
   "por_cliente": [
     {
       "cliente": "ITAMBÉ",
-      "prog": 16,
+      "prog": 17,
       "carr": 0,
-      "falta": 16,
-      "tn_prev": 598.0,
-      "tn_carr": 0.0
-    },
-    {
-      "cliente": "CSN ARCOS",
-      "prog": 11,
-      "carr": 0,
-      "falta": 11,
-      "tn_prev": 450.0,
+      "falta": 17,
+      "tn_prev": 636.0,
       "tn_carr": 0.0
     },
     {
@@ -48,6 +40,22 @@
       "carr": 0,
       "falta": 6,
       "tn_prev": 290.0,
+      "tn_carr": 0.0
+    },
+    {
+      "cliente": "CSN ARCOS",
+      "prog": 6,
+      "carr": 0,
+      "falta": 6,
+      "tn_prev": 231.0,
+      "tn_carr": 0.0
+    },
+    {
+      "cliente": "NASSAU",
+      "prog": 5,
+      "carr": 0,
+      "falta": 5,
+      "tn_prev": 171.0,
       "tn_carr": 0.0
     },
     {
@@ -131,19 +139,19 @@
       "tn_carr": 0.0
     },
     {
+      "cliente": "TRINDADE MINERAÇÃO",
+      "prog": 1,
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 39.48,
+      "tn_carr": 39.48
+    },
+    {
       "cliente": "DESCARGA MINÉRIO",
       "prog": 1,
       "carr": 0,
       "falta": 1,
       "tn_prev": 38.77,
-      "tn_carr": 0.0
-    },
-    {
-      "cliente": "BELOCAL SJL",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 38.0,
       "tn_carr": 0.0
     },
     {
@@ -161,7 +169,7 @@
       "prog": 27,
       "carr": 0,
       "falta": 27,
-      "tn_prev": 1067.0,
+      "tn_prev": 1019.0,
       "tn_carr": 0.0
     },
     {
@@ -213,6 +221,14 @@
       "tn_carr": 0.0
     },
     {
+      "produto": "Sinter Feed",
+      "prog": 1,
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 39.48,
+      "tn_carr": 39.48
+    },
+    {
       "produto": "Trindade",
       "prog": 1,
       "carr": 0,
@@ -226,10 +242,10 @@
       "lote": "ITAMBÉ - COQUE VERDE -MV CONCARAN - PILHA 22",
       "cliente": "ITAMBÉ",
       "produto": "COQUE",
-      "prog": 16,
+      "prog": 17,
       "carr": 0,
-      "falta": 16,
-      "tn_prev": 598.0,
+      "falta": 17,
+      "tn_prev": 636.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
@@ -244,40 +260,10 @@
         {
           "nome": "H.R. TRANSP. (SC)",
           "cnpj": "79838694000190",
-          "prog": 9,
-          "carr": 0,
-          "falta": 9,
-          "tn_prev": 339.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "CSN ARCOS - GESSO - LAWIN ARROW - PILHA 53- PEDIDO NOVEMBRO",
-      "cliente": "CSN ARCOS",
-      "produto": "GESSO",
-      "prog": 11,
-      "carr": 0,
-      "falta": 11,
-      "tn_prev": 450.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "D GRANEL (RJ)",
-          "cnpj": "22447684000883",
           "prog": 10,
           "carr": 0,
           "falta": 10,
-          "tn_prev": 402.0,
-          "tn_carr": 0.0
-        },
-        {
-          "nome": "AR MACEDO (RJ)",
-          "cnpj": "08443139000383",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 48.0,
+          "tn_prev": 377.0,
           "tn_carr": 0.0
         }
       ]
@@ -377,6 +363,57 @@
           "carr": 0,
           "falta": 3,
           "tn_prev": 146.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "CSN ARCOS - GESSO - LAWIN ARROW - PILHA 53- PEDIDO NOVEMBRO",
+      "cliente": "CSN ARCOS",
+      "produto": "GESSO",
+      "prog": 6,
+      "carr": 0,
+      "falta": 6,
+      "tn_prev": 231.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "D GRANEL (RJ)",
+          "cnpj": "22447684000883",
+          "prog": 5,
+          "carr": 0,
+          "falta": 5,
+          "tn_prev": 183.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "AR MACEDO (RJ)",
+          "cnpj": "08443139000383",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 48.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "NASSAU - GESSO - LAWIN ARROW - PILHA 53",
+      "cliente": "NASSAU",
+      "produto": "GESSO",
+      "prog": 5,
+      "carr": 0,
+      "falta": 5,
+      "tn_prev": 171.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "RANGEL (RJ)",
+          "cnpj": "47836361000136",
+          "prog": 5,
+          "carr": 0,
+          "falta": 5,
+          "tn_prev": 171.0,
           "tn_carr": 0.0
         }
       ]
@@ -601,6 +638,27 @@
       ]
     },
     {
+      "lote": "TRINDADE MINERAÇÃO - SINTER FEED - BARAO COCAIS/MG",
+      "cliente": "TRINDADE MINERAÇÃO",
+      "produto": "Sinter Feed",
+      "prog": 1,
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 39.48,
+      "tn_carr": 39.48,
+      "transportadoras": [
+        {
+          "nome": "MRX TRANSP. (MG)",
+          "cnpj": "26586645000141",
+          "prog": 1,
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 39.48,
+          "tn_carr": 39.48
+        }
+      ]
+    },
+    {
       "lote": "DESCARGA MINÉRIO - TRINDADE - SINTER FEED - PILHA 18",
       "cliente": "DESCARGA MINÉRIO",
       "produto": "Trindade",
@@ -617,27 +675,6 @@
           "carr": 0,
           "falta": 1,
           "tn_prev": 38.77,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "BELOCAL SJL- COQUE VERDE - EXP DIRETA ST OLGA",
-      "cliente": "BELOCAL SJL",
-      "produto": "COQUE",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 38.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 38.0,
           "tn_carr": 0.0
         }
       ]
