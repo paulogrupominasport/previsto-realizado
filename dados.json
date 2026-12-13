@@ -1,15 +1,23 @@
 {
   "data_relatorio": "13/12/2026",
-  "gerado_em": "2026-12-13T09:00:16",
-  "atualizado_em": "2026-12-13T12:05:22",
+  "gerado_em": "2026-12-13T10:00:10",
+  "atualizado_em": "2026-12-13T13:05:24",
   "totais": {
-    "prog": 36,
+    "prog": 43,
     "carr": 5,
-    "falta": 31,
-    "tn_prev": 1511.49,
+    "falta": 38,
+    "tn_prev": 1787.49,
     "tn_carr": 218.73
   },
   "por_cliente": [
+    {
+      "cliente": "CSN (BARROSO)",
+      "prog": 9,
+      "carr": 0,
+      "falta": 9,
+      "tn_prev": 400.0,
+      "tn_carr": 0.0
+    },
     {
       "cliente": "CSN VR",
       "prog": 7,
@@ -19,11 +27,11 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "CSN (BARROSO)",
-      "prog": 6,
+      "cliente": "CSN (MOC)",
+      "prog": 7,
       "carr": 0,
-      "falta": 6,
-      "tn_prev": 266.0,
+      "falta": 7,
+      "tn_prev": 251.0,
       "tn_carr": 0.0
     },
     {
@@ -40,14 +48,6 @@
       "carr": 0,
       "falta": 3,
       "tn_prev": 112.0,
-      "tn_carr": 0.0
-    },
-    {
-      "cliente": "CSN (MOC)",
-      "prog": 3,
-      "carr": 0,
-      "falta": 3,
-      "tn_prev": 109.0,
       "tn_carr": 0.0
     },
     {
@@ -107,7 +107,7 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "BELOCAL SJL",
+      "cliente": "BELOCAL SJL PETCOKE",
       "prog": 1,
       "carr": 0,
       "falta": 1,
@@ -118,10 +118,10 @@
   "por_produto": [
     {
       "produto": "PETCOKE",
-      "prog": 15,
+      "prog": 22,
       "carr": 0,
-      "falta": 15,
-      "tn_prev": 592.0,
+      "falta": 22,
+      "tn_prev": 868.0,
       "tn_carr": 0.0
     },
     {
@@ -141,14 +141,6 @@
       "tn_carr": 0.0
     },
     {
-      "produto": "COQUE",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 80.6,
-      "tn_carr": 0.0
-    },
-    {
       "produto": "Antracito",
       "prog": 2,
       "carr": 0,
@@ -165,15 +157,61 @@
       "tn_carr": 0.0
     },
     {
+      "produto": "COQUE",
+      "prog": 1,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 45.6,
+      "tn_carr": 0.0
+    },
+    {
       "produto": "CARVÃO",
       "prog": 1,
       "carr": 0,
       "falta": 1,
       "tn_prev": 38.0,
       "tn_carr": 0.0
+    },
+    {
+      "produto": "Olga",
+      "prog": 1,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 35.0,
+      "tn_carr": 0.0
     }
   ],
   "lotes": [
+    {
+      "lote": "CSN (BARROSO) - PETCOKE - ST OLGA - PILHA 61 - LOTE NOVO",
+      "cliente": "CSN (BARROSO)",
+      "produto": "PETCOKE",
+      "prog": 9,
+      "carr": 0,
+      "falta": 9,
+      "tn_prev": 400.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "RODOSAFRA (RJ)",
+          "cnpj": "26549889000669",
+          "prog": 6,
+          "carr": 0,
+          "falta": 6,
+          "tn_prev": 266.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "D GRANEL (RJ)",
+          "cnpj": "22447684000883",
+          "prog": 3,
+          "carr": 0,
+          "falta": 3,
+          "tn_prev": 134.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
     {
       "lote": "CSN VR - GESSO - LAWIN ARROW - PILHA 53- PEDIDO NOVEMBRO",
       "cliente": "CSN VR",
@@ -205,22 +243,22 @@
       ]
     },
     {
-      "lote": "CSN (BARROSO) - PETCOKE - ST OLGA - PILHA 61 - LOTE NOVO",
-      "cliente": "CSN (BARROSO)",
+      "lote": "CSN (MOC) - PETCOKE - ST OLGA - PILHA 61",
+      "cliente": "CSN (MOC)",
       "produto": "PETCOKE",
-      "prog": 6,
+      "prog": 7,
       "carr": 0,
-      "falta": 6,
-      "tn_prev": 266.0,
+      "falta": 7,
+      "tn_prev": 251.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
-          "nome": "RODOSAFRA (RJ)",
-          "cnpj": "26549889000669",
-          "prog": 6,
+          "nome": "D GRANEL (RJ)",
+          "cnpj": "22447684000883",
+          "prog": 7,
           "carr": 0,
-          "falta": 6,
-          "tn_prev": 266.0,
+          "falta": 7,
+          "tn_prev": 251.0,
           "tn_carr": 0.0
         }
       ]
@@ -263,27 +301,6 @@
           "carr": 0,
           "falta": 3,
           "tn_prev": 112.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "CSN (MOC) - PETCOKE - ST OLGA - PILHA 61",
-      "cliente": "CSN (MOC)",
-      "produto": "PETCOKE",
-      "prog": 3,
-      "carr": 0,
-      "falta": 3,
-      "tn_prev": 109.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "D GRANEL (RJ)",
-          "cnpj": "22447684000883",
-          "prog": 3,
-          "carr": 0,
-          "falta": 3,
-          "tn_prev": 109.0,
           "tn_carr": 0.0
         }
       ]
@@ -445,9 +462,9 @@
       ]
     },
     {
-      "lote": "BELOCAL SJL- COQUE VERDE - EXP DIRETA ST OLGA",
-      "cliente": "BELOCAL SJL",
-      "produto": "COQUE",
+      "lote": "BELOCAL SJL PETCOKE - OLGA - PILHA 61",
+      "cliente": "BELOCAL SJL PETCOKE",
+      "produto": "Olga",
       "prog": 1,
       "carr": 0,
       "falta": 1,
