@@ -1,13 +1,13 @@
 {
   "data_relatorio": "13/12/2026",
-  "gerado_em": "2026-12-13T16:00:18",
-  "atualizado_em": "2026-12-13T19:05:30",
+  "gerado_em": "2026-12-13T16:09:17",
+  "atualizado_em": "2026-12-13T19:10:23",
   "totais": {
     "prog": 44,
-    "carr": 33,
-    "falta": 11,
-    "tn_prev": 1836.23,
-    "tn_carr": 1361.23
+    "carr": 34,
+    "falta": 10,
+    "tn_prev": 1837.53,
+    "tn_carr": 1397.53
   },
   "por_cliente": [
     {
@@ -99,20 +99,20 @@
       "tn_carr": 38.75
     },
     {
+      "cliente": "BELOCAL SJL PETCOKE",
+      "prog": 1,
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 36.3,
+      "tn_carr": 36.3
+    },
+    {
       "cliente": "BELOCAL MTZ",
       "prog": 1,
       "carr": 1,
       "falta": 0,
       "tn_prev": 35.9,
       "tn_carr": 35.9
-    },
-    {
-      "cliente": "BELOCAL SJL PETCOKE",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 35.0,
-      "tn_carr": 0.0
     }
   ],
   "por_produto": [
@@ -175,10 +175,10 @@
     {
       "produto": "Olga",
       "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 35.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 36.3,
+      "tn_carr": 36.3
     }
   ],
   "lotes": [
@@ -441,6 +441,27 @@
       ]
     },
     {
+      "lote": "BELOCAL SJL PETCOKE - OLGA - PILHA 61",
+      "cliente": "BELOCAL SJL PETCOKE",
+      "produto": "Olga",
+      "prog": 1,
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 36.3,
+      "tn_carr": 36.3,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 1,
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 36.3,
+          "tn_carr": 36.3
+        }
+      ]
+    },
+    {
       "lote": "BELOCAL MTZ - PETCOKE - OLGA - PILHA 61",
       "cliente": "BELOCAL MTZ",
       "produto": "PETCOKE",
@@ -458,27 +479,6 @@
           "falta": 0,
           "tn_prev": 35.9,
           "tn_carr": 35.9
-        }
-      ]
-    },
-    {
-      "lote": "BELOCAL SJL PETCOKE - OLGA - PILHA 61",
-      "cliente": "BELOCAL SJL PETCOKE",
-      "produto": "Olga",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 35.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 35.0,
-          "tn_carr": 0.0
         }
       ]
     }
