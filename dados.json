@@ -1,38 +1,30 @@
 {
   "data_relatorio": "13/12/2026",
-  "gerado_em": "2026-12-13T10:00:10",
-  "atualizado_em": "2026-12-13T13:05:24",
+  "gerado_em": "2026-12-13T11:00:21",
+  "atualizado_em": "2026-12-13T14:05:22",
   "totais": {
     "prog": 43,
-    "carr": 5,
-    "falta": 38,
-    "tn_prev": 1787.49,
-    "tn_carr": 218.73
+    "carr": 8,
+    "falta": 35,
+    "tn_prev": 1780.58,
+    "tn_carr": 358.82
   },
   "por_cliente": [
     {
       "cliente": "CSN (BARROSO)",
-      "prog": 9,
+      "prog": 10,
       "carr": 0,
-      "falta": 9,
-      "tn_prev": 400.0,
+      "falta": 10,
+      "tn_prev": 438.0,
       "tn_carr": 0.0
     },
     {
       "cliente": "CSN VR",
       "prog": 7,
-      "carr": 0,
-      "falta": 7,
-      "tn_prev": 334.0,
-      "tn_carr": 0.0
-    },
-    {
-      "cliente": "CSN (MOC)",
-      "prog": 7,
-      "carr": 0,
-      "falta": 7,
-      "tn_prev": 251.0,
-      "tn_carr": 0.0
+      "carr": 3,
+      "falta": 4,
+      "tn_prev": 324.09,
+      "tn_carr": 140.09
     },
     {
       "cliente": "CSN ARCOS",
@@ -41,6 +33,14 @@
       "falta": 0,
       "tn_prev": 218.73,
       "tn_carr": 218.73
+    },
+    {
+      "cliente": "CSN (MOC)",
+      "prog": 6,
+      "carr": 0,
+      "falta": 6,
+      "tn_prev": 216.0,
+      "tn_carr": 0.0
     },
     {
       "cliente": "CSN (P. LEOPOLDO)",
@@ -121,16 +121,16 @@
       "prog": 22,
       "carr": 0,
       "falta": 22,
-      "tn_prev": 868.0,
+      "tn_prev": 871.0,
       "tn_carr": 0.0
     },
     {
       "produto": "GESSO",
       "prog": 12,
-      "carr": 5,
-      "falta": 7,
-      "tn_prev": 552.73,
-      "tn_carr": 218.73
+      "carr": 8,
+      "falta": 4,
+      "tn_prev": 542.82,
+      "tn_carr": 358.82
     },
     {
       "produto": "PETRÓLEO",
@@ -186,10 +186,10 @@
       "lote": "CSN (BARROSO) - PETCOKE - ST OLGA - PILHA 61 - LOTE NOVO",
       "cliente": "CSN (BARROSO)",
       "produto": "PETCOKE",
-      "prog": 9,
+      "prog": 10,
       "carr": 0,
-      "falta": 9,
-      "tn_prev": 400.0,
+      "falta": 10,
+      "tn_prev": 438.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
@@ -204,10 +204,10 @@
         {
           "nome": "D GRANEL (RJ)",
           "cnpj": "22447684000883",
-          "prog": 3,
+          "prog": 4,
           "carr": 0,
-          "falta": 3,
-          "tn_prev": 134.0,
+          "falta": 4,
+          "tn_prev": 172.0,
           "tn_carr": 0.0
         }
       ]
@@ -217,10 +217,10 @@
       "cliente": "CSN VR",
       "produto": "GESSO",
       "prog": 7,
-      "carr": 0,
-      "falta": 7,
-      "tn_prev": 334.0,
-      "tn_carr": 0.0,
+      "carr": 3,
+      "falta": 4,
+      "tn_prev": 324.09,
+      "tn_carr": 140.09,
       "transportadoras": [
         {
           "nome": "RODEIRO (RJ)",
@@ -235,31 +235,10 @@
           "nome": "EXP. ROTA LIVRE (RJ)",
           "cnpj": "26240904000269",
           "prog": 5,
-          "carr": 0,
-          "falta": 5,
-          "tn_prev": 238.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "CSN (MOC) - PETCOKE - ST OLGA - PILHA 61",
-      "cliente": "CSN (MOC)",
-      "produto": "PETCOKE",
-      "prog": 7,
-      "carr": 0,
-      "falta": 7,
-      "tn_prev": 251.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "D GRANEL (RJ)",
-          "cnpj": "22447684000883",
-          "prog": 7,
-          "carr": 0,
-          "falta": 7,
-          "tn_prev": 251.0,
-          "tn_carr": 0.0
+          "carr": 3,
+          "falta": 2,
+          "tn_prev": 228.09,
+          "tn_carr": 140.09
         }
       ]
     },
@@ -281,6 +260,27 @@
           "falta": 0,
           "tn_prev": 218.73,
           "tn_carr": 218.73
+        }
+      ]
+    },
+    {
+      "lote": "CSN (MOC) - PETCOKE - ST OLGA - PILHA 61",
+      "cliente": "CSN (MOC)",
+      "produto": "PETCOKE",
+      "prog": 6,
+      "carr": 0,
+      "falta": 6,
+      "tn_prev": 216.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "D GRANEL (RJ)",
+          "cnpj": "22447684000883",
+          "prog": 6,
+          "carr": 0,
+          "falta": 6,
+          "tn_prev": 216.0,
+          "tn_carr": 0.0
         }
       ]
     },
