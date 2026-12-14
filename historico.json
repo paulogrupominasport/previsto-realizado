@@ -9147,32 +9147,38 @@
     }
   },
   "2026-12-14": {
-    "gerado_em": "2026-12-14T08:00:07",
-    "atualizado_em": "2026-12-14T11:05:28",
+    "gerado_em": "2026-12-14T09:00:17",
+    "atualizado_em": "2026-12-14T12:05:27",
     "totais": {
-      "prog": 40,
-      "carr": 0,
-      "falta": 40,
-      "tn_prev": 1717.78,
-      "tn_carr": 0.0
+      "prog": 60,
+      "carr": 4,
+      "falta": 56,
+      "tn_prev": 2498.78,
+      "tn_carr": 142.86
     },
     "por_cliente": {
+      "ITAMBÉ": {
+        "prog": 18,
+        "carr": 0,
+        "tn_prev": 700.0,
+        "tn_carr": 0.0
+      },
       "CSN V. RED": {
         "prog": 10,
         "carr": 0,
         "tn_prev": 442.0,
         "tn_carr": 0.0
       },
+      "BRASKEM": {
+        "prog": 9,
+        "carr": 4,
+        "tn_prev": 351.0,
+        "tn_carr": 142.86
+      },
       "CSN (BARROSO)": {
         "prog": 6,
         "carr": 0,
         "tn_prev": 288.0,
-        "tn_carr": 0.0
-      },
-      "BRASKEM": {
-        "prog": 7,
-        "carr": 0,
-        "tn_prev": 265.0,
         "tn_carr": 0.0
       },
       "CSN VR": {
@@ -9199,12 +9205,6 @@
         "tn_prev": 96.0,
         "tn_carr": 0.0
       },
-      "ITAMBÉ": {
-        "prog": 2,
-        "carr": 0,
-        "tn_prev": 74.0,
-        "tn_carr": 0.0
-      },
       "CSN ARCOS": {
         "prog": 1,
         "carr": 0,
@@ -9229,31 +9229,43 @@
         "tn_prev": 38.0,
         "tn_carr": 0.0
       },
+      "CIM LIZ": {
+        "prog": 1,
+        "carr": 0,
+        "tn_prev": 36.0,
+        "tn_carr": 0.0
+      },
       "*ITAMBÉ": {
         "prog": 1,
         "carr": 0,
         "tn_prev": 36.0,
         "tn_carr": 0.0
+      },
+      "CSN (CTG)": {
+        "prog": 1,
+        "carr": 0,
+        "tn_prev": 33.0,
+        "tn_carr": 0.0
       }
     },
     "por_produto": {
       "COQUE": {
-        "prog": 13,
+        "prog": 29,
         "carr": 0,
-        "tn_prev": 554.0,
+        "tn_prev": 1180.0,
         "tn_carr": 0.0
       },
       "PETCOKE": {
-        "prog": 10,
+        "prog": 11,
         "carr": 0,
-        "tn_prev": 460.0,
+        "tn_prev": 493.0,
         "tn_carr": 0.0
       },
       "TÉRMICO": {
-        "prog": 7,
-        "carr": 0,
-        "tn_prev": 265.0,
-        "tn_carr": 0.0
+        "prog": 9,
+        "carr": 4,
+        "tn_prev": 351.0,
+        "tn_carr": 142.86
       },
       "GESSO": {
         "prog": 5,
@@ -9271,6 +9283,12 @@
         "prog": 2,
         "carr": 0,
         "tn_prev": 100.0,
+        "tn_carr": 0.0
+      },
+      "CARVÃO": {
+        "prog": 1,
+        "carr": 0,
+        "tn_prev": 36.0,
         "tn_carr": 0.0
       }
     }
