@@ -1,12 +1,12 @@
 {
   "data_relatorio": "14/12/2026",
-  "gerado_em": "2026-12-14T07:00:10",
-  "atualizado_em": "2026-12-14T10:05:31",
+  "gerado_em": "2026-12-14T08:00:07",
+  "atualizado_em": "2026-12-14T11:05:28",
   "totais": {
-    "prog": 38,
+    "prog": 40,
     "carr": 0,
-    "falta": 38,
-    "tn_prev": 1628.78,
+    "falta": 40,
+    "tn_prev": 1717.78,
     "tn_carr": 0.0
   },
   "por_cliente": [
@@ -19,14 +19,6 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "BRASKEM",
-      "prog": 8,
-      "carr": 0,
-      "falta": 8,
-      "tn_prev": 300.0,
-      "tn_carr": 0.0
-    },
-    {
       "cliente": "CSN (BARROSO)",
       "prog": 6,
       "carr": 0,
@@ -35,19 +27,27 @@
       "tn_carr": 0.0
     },
     {
+      "cliente": "BRASKEM",
+      "prog": 7,
+      "carr": 0,
+      "falta": 7,
+      "tn_prev": 265.0,
+      "tn_carr": 0.0
+    },
+    {
+      "cliente": "CSN VR",
+      "prog": 3,
+      "carr": 0,
+      "falta": 3,
+      "tn_prev": 150.0,
+      "tn_carr": 0.0
+    },
+    {
       "cliente": "DESCARGA MINÉRIO",
       "prog": 3,
       "carr": 0,
       "falta": 3,
       "tn_prev": 104.78,
-      "tn_carr": 0.0
-    },
-    {
-      "cliente": "CSN VR",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 100.0,
       "tn_carr": 0.0
     },
     {
@@ -64,6 +64,14 @@
       "carr": 0,
       "falta": 2,
       "tn_prev": 96.0,
+      "tn_carr": 0.0
+    },
+    {
+      "cliente": "ITAMBÉ",
+      "prog": 2,
+      "carr": 0,
+      "falta": 2,
+      "tn_prev": 74.0,
       "tn_carr": 0.0
     },
     {
@@ -110,10 +118,10 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 11,
+      "prog": 13,
       "carr": 0,
-      "falta": 11,
-      "tn_prev": 480.0,
+      "falta": 13,
+      "tn_prev": 554.0,
       "tn_carr": 0.0
     },
     {
@@ -126,18 +134,18 @@
     },
     {
       "produto": "TÉRMICO",
-      "prog": 8,
+      "prog": 7,
       "carr": 0,
-      "falta": 8,
-      "tn_prev": 300.0,
+      "falta": 7,
+      "tn_prev": 265.0,
       "tn_carr": 0.0
     },
     {
       "produto": "GESSO",
-      "prog": 4,
+      "prog": 5,
       "carr": 0,
-      "falta": 4,
-      "tn_prev": 184.0,
+      "falta": 5,
+      "tn_prev": 234.0,
       "tn_carr": 0.0
     },
     {
@@ -213,19 +221,19 @@
       "lote": "BRASKEM - TÉRMICO MV TI DAWN - PILHA 94",
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
-      "prog": 6,
+      "prog": 5,
       "carr": 0,
-      "falta": 6,
-      "tn_prev": 224.0,
+      "falta": 5,
+      "tn_prev": 189.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
           "nome": "ROTA 101 (SC)",
           "cnpj": "21269148000287",
-          "prog": 4,
+          "prog": 3,
           "carr": 0,
-          "falta": 4,
-          "tn_prev": 140.0,
+          "falta": 3,
+          "tn_prev": 105.0,
           "tn_carr": 0.0
         },
         {
@@ -249,6 +257,27 @@
       ]
     },
     {
+      "lote": "CSN VR - GESSO - LAWIN ARROW - PILHA 53- PEDIDO NOVEMBRO",
+      "cliente": "CSN VR",
+      "produto": "GESSO",
+      "prog": 3,
+      "carr": 0,
+      "falta": 3,
+      "tn_prev": 150.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "EXP. ROTA LIVRE (RJ)",
+          "cnpj": "26240904000269",
+          "prog": 3,
+          "carr": 0,
+          "falta": 3,
+          "tn_prev": 150.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
       "lote": "DESCARGA MINÉRIO - TRINDADE - SINTER FEED - PILHA 18",
       "cliente": "DESCARGA MINÉRIO",
       "produto": "Trindade",
@@ -265,27 +294,6 @@
           "carr": 0,
           "falta": 3,
           "tn_prev": 104.78,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "CSN VR - GESSO - LAWIN ARROW - PILHA 53- PEDIDO NOVEMBRO",
-      "cliente": "CSN VR",
-      "produto": "GESSO",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 100.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "EXP. ROTA LIVRE (RJ)",
-          "cnpj": "26240904000269",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 100.0,
           "tn_carr": 0.0
         }
       ]
@@ -349,6 +357,27 @@
           "carr": 0,
           "falta": 2,
           "tn_prev": 76.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "ITAMBÉ - COQUE VERDE -MV CONCARAN - PILHA 22",
+      "cliente": "ITAMBÉ",
+      "produto": "COQUE",
+      "prog": 2,
+      "carr": 0,
+      "falta": 2,
+      "tn_prev": 74.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "H.R. TRANSP. (SC)",
+          "cnpj": "79838694000190",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 74.0,
           "tn_carr": 0.0
         }
       ]
