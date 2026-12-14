@@ -1,22 +1,22 @@
 {
   "data_relatorio": "14/12/2026",
-  "gerado_em": "2026-12-14T19:00:17",
-  "atualizado_em": "2026-12-14T22:05:31",
+  "gerado_em": "2026-12-14T20:00:09",
+  "atualizado_em": "2026-12-14T23:05:23",
   "totais": {
-    "prog": 103,
-    "carr": 79,
-    "falta": 24,
-    "tn_prev": 4108.75,
-    "tn_carr": 3120.14
+    "prog": 100,
+    "carr": 81,
+    "falta": 19,
+    "tn_prev": 3998.25,
+    "tn_carr": 3193.64
   },
   "por_cliente": [
     {
       "cliente": "ITAMBÉ",
-      "prog": 26,
-      "carr": 22,
-      "falta": 4,
-      "tn_prev": 994.76,
-      "tn_carr": 846.76
+      "prog": 24,
+      "carr": 23,
+      "falta": 1,
+      "tn_prev": 922.93,
+      "tn_carr": 884.93
     },
     {
       "cliente": "TRINDADE MINERAÇÃO",
@@ -53,10 +53,10 @@
     {
       "cliente": "SUPREMO",
       "prog": 7,
-      "carr": 6,
-      "falta": 1,
-      "tn_prev": 269.3,
-      "tn_carr": 231.3
+      "carr": 7,
+      "falta": 0,
+      "tn_prev": 266.63,
+      "tn_carr": 266.63
     },
     {
       "cliente": "CSN (MOC)",
@@ -65,14 +65,6 @@
       "falta": 0,
       "tn_prev": 173.42,
       "tn_carr": 173.42
-    },
-    {
-      "cliente": "*ITAMBÉ",
-      "prog": 4,
-      "carr": 3,
-      "falta": 1,
-      "tn_prev": 149.94,
-      "tn_carr": 113.94
     },
     {
       "cliente": "CSN VR",
@@ -89,6 +81,14 @@
       "falta": 2,
       "tn_prev": 119.52,
       "tn_carr": 39.52
+    },
+    {
+      "cliente": "*ITAMBÉ",
+      "prog": 3,
+      "carr": 3,
+      "falta": 0,
+      "tn_prev": 113.94,
+      "tn_carr": 113.94
     },
     {
       "cliente": "DESCARGA MINÉRIO",
@@ -150,11 +150,11 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 43,
-      "carr": 35,
-      "falta": 8,
-      "tn_prev": 1692.92,
-      "tn_carr": 1390.92
+      "prog": 41,
+      "carr": 37,
+      "falta": 4,
+      "tn_prev": 1618.42,
+      "tn_carr": 1464.42
     },
     {
       "produto": "PETCOKE",
@@ -182,10 +182,10 @@
     },
     {
       "produto": "GESSO",
-      "prog": 8,
+      "prog": 7,
       "carr": 6,
-      "falta": 2,
-      "tn_prev": 333.97,
+      "falta": 1,
+      "tn_prev": 297.97,
       "tn_carr": 249.97
     },
     {
@@ -218,11 +218,11 @@
       "lote": "ITAMBÉ - COQUE VERDE -MV CONCARAN - PILHA 22",
       "cliente": "ITAMBÉ",
       "produto": "COQUE",
-      "prog": 26,
-      "carr": 22,
-      "falta": 4,
-      "tn_prev": 994.76,
-      "tn_carr": 846.76,
+      "prog": 24,
+      "carr": 23,
+      "falta": 1,
+      "tn_prev": 922.93,
+      "tn_carr": 884.93,
       "transportadoras": [
         {
           "nome": "TRANSP. TELLES (SC)",
@@ -246,18 +246,18 @@
           "nome": "ICOOLTRAN (SC)",
           "cnpj": "23839841000192",
           "prog": 4,
-          "carr": 3,
-          "falta": 1,
-          "tn_prev": 146.48,
-          "tn_carr": 108.48
+          "carr": 4,
+          "falta": 0,
+          "tn_prev": 146.65,
+          "tn_carr": 146.65
         },
         {
           "nome": "H.R. TRANSP. (SC)",
           "cnpj": "79838694000190",
-          "prog": 12,
+          "prog": 10,
           "carr": 10,
-          "falta": 2,
-          "tn_prev": 438.9,
+          "falta": 0,
+          "tn_prev": 366.9,
           "tn_carr": 366.9
         }
       ]
@@ -366,10 +366,10 @@
       "cliente": "SUPREMO",
       "produto": "COQUE",
       "prog": 7,
-      "carr": 6,
-      "falta": 1,
-      "tn_prev": 269.3,
-      "tn_carr": 231.3,
+      "carr": 7,
+      "falta": 0,
+      "tn_prev": 266.63,
+      "tn_carr": 266.63,
       "transportadoras": [
         {
           "nome": "PARAISO TRANSP. DE FERTILIZANTES",
@@ -393,10 +393,10 @@
           "nome": "ICOOLTRAN (SC)",
           "cnpj": "23839841000192",
           "prog": 3,
-          "carr": 2,
-          "falta": 1,
-          "tn_prev": 116.29,
-          "tn_carr": 78.29
+          "carr": 3,
+          "falta": 0,
+          "tn_prev": 113.62,
+          "tn_carr": 113.62
         },
         {
           "nome": "GWM LOGISTICA INTEGRADA LTDA",
@@ -488,27 +488,6 @@
       ]
     },
     {
-      "lote": "*ITAMBÉ - GESSO - MAGIC CELESTE - PILHA 19",
-      "cliente": "*ITAMBÉ",
-      "produto": "GESSO",
-      "prog": 4,
-      "carr": 3,
-      "falta": 1,
-      "tn_prev": 149.94,
-      "tn_carr": 113.94,
-      "transportadoras": [
-        {
-          "nome": "PAULISTA TRANSP. (SC)",
-          "cnpj": "80776784000264",
-          "prog": 4,
-          "carr": 3,
-          "falta": 1,
-          "tn_prev": 149.94,
-          "tn_carr": 113.94
-        }
-      ]
-    },
-    {
       "lote": "CSN VR - GESSO - LAWIN ARROW - PILHA 53- PEDIDO NOVEMBRO",
       "cliente": "CSN VR",
       "produto": "GESSO",
@@ -586,6 +565,27 @@
           "falta": 0,
           "tn_prev": 76.0,
           "tn_carr": 75.39
+        }
+      ]
+    },
+    {
+      "lote": "*ITAMBÉ - GESSO - MAGIC CELESTE - PILHA 19",
+      "cliente": "*ITAMBÉ",
+      "produto": "GESSO",
+      "prog": 3,
+      "carr": 3,
+      "falta": 0,
+      "tn_prev": 113.94,
+      "tn_carr": 113.94,
+      "transportadoras": [
+        {
+          "nome": "PAULISTA TRANSP. (SC)",
+          "cnpj": "80776784000264",
+          "prog": 3,
+          "carr": 3,
+          "falta": 0,
+          "tn_prev": 113.94,
+          "tn_carr": 113.94
         }
       ]
     },
