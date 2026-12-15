@@ -1,22 +1,22 @@
 {
   "data_relatorio": "15/12/2026",
-  "gerado_em": "2026-12-15T12:00:13",
-  "atualizado_em": "2026-12-15T15:05:27",
+  "gerado_em": "2026-12-15T12:15:18",
+  "atualizado_em": "2026-12-15T15:25:26",
   "totais": {
-    "prog": 104,
-    "carr": 35,
-    "falta": 69,
-    "tn_prev": 4145.67,
-    "tn_carr": 1394.43
+    "prog": 100,
+    "carr": 38,
+    "falta": 62,
+    "tn_prev": 3994.3,
+    "tn_carr": 1510.06
   },
   "por_cliente": [
     {
       "cliente": "ITAMBÉ",
       "prog": 24,
-      "carr": 11,
-      "falta": 13,
-      "tn_prev": 908.32,
-      "tn_carr": 419.32
+      "carr": 12,
+      "falta": 12,
+      "tn_prev": 907.57,
+      "tn_carr": 456.57
     },
     {
       "cliente": "CSN (MOC)",
@@ -29,10 +29,10 @@
     {
       "cliente": "CIM LIZ",
       "prog": 10,
-      "carr": 3,
-      "falta": 7,
-      "tn_prev": 403.29,
-      "tn_carr": 137.29
+      "carr": 4,
+      "falta": 6,
+      "tn_prev": 404.7,
+      "tn_carr": 176.7
     },
     {
       "cliente": "CSN (BARROSO)",
@@ -59,28 +59,20 @@
       "tn_carr": 34.93
     },
     {
+      "cliente": "SUPREMO",
+      "prog": 5,
+      "carr": 3,
+      "falta": 2,
+      "tn_prev": 186.79,
+      "tn_carr": 114.79
+    },
+    {
       "cliente": "*ITAMBÉ",
       "prog": 5,
       "carr": 3,
       "falta": 2,
       "tn_prev": 184.48,
       "tn_carr": 110.48
-    },
-    {
-      "cliente": "SUPREMO",
-      "prog": 5,
-      "carr": 2,
-      "falta": 3,
-      "tn_prev": 183.82,
-      "tn_carr": 75.82
-    },
-    {
-      "cliente": "LS METAIS",
-      "prog": 4,
-      "carr": 0,
-      "falta": 4,
-      "tn_prev": 155.0,
-      "tn_carr": 0.0
     },
     {
       "cliente": "TRINDADE MINERAÇÃO",
@@ -159,10 +151,10 @@
     {
       "produto": "COQUE",
       "prog": 38,
-      "carr": 14,
-      "falta": 24,
-      "tn_prev": 1442.91,
-      "tn_carr": 530.07
+      "carr": 16,
+      "falta": 22,
+      "tn_prev": 1445.13,
+      "tn_carr": 606.29
     },
     {
       "produto": "PETCOKE",
@@ -175,10 +167,10 @@
     {
       "produto": "CARVÃO",
       "prog": 10,
-      "carr": 3,
-      "falta": 7,
-      "tn_prev": 403.29,
-      "tn_carr": 137.29
+      "carr": 4,
+      "falta": 6,
+      "tn_prev": 404.7,
+      "tn_carr": 176.7
     },
     {
       "produto": "GESSO",
@@ -195,14 +187,6 @@
       "falta": 5,
       "tn_prev": 318.43,
       "tn_carr": 119.44
-    },
-    {
-      "produto": "Antracito",
-      "prog": 4,
-      "carr": 0,
-      "falta": 4,
-      "tn_prev": 155.0,
-      "tn_carr": 0.0
     },
     {
       "produto": "Sinter Feed",
@@ -235,10 +219,10 @@
       "cliente": "ITAMBÉ",
       "produto": "COQUE",
       "prog": 24,
-      "carr": 11,
-      "falta": 13,
-      "tn_prev": 908.32,
-      "tn_carr": 419.32,
+      "carr": 12,
+      "falta": 12,
+      "tn_prev": 907.57,
+      "tn_carr": 456.57,
       "transportadoras": [
         {
           "nome": "TRANSP. TELLES (SC)",
@@ -262,10 +246,10 @@
           "nome": "ICOOLTRAN (SC)",
           "cnpj": "23839841000192",
           "prog": 4,
-          "carr": 1,
-          "falta": 3,
-          "tn_prev": 150.12,
-          "tn_carr": 38.12
+          "carr": 2,
+          "falta": 2,
+          "tn_prev": 149.37,
+          "tn_carr": 75.37
         },
         {
           "nome": "H.R. TRANSP. (SC)",
@@ -349,10 +333,10 @@
       "cliente": "CIM LIZ",
       "produto": "CARVÃO",
       "prog": 10,
-      "carr": 3,
-      "falta": 7,
-      "tn_prev": 403.29,
-      "tn_carr": 137.29,
+      "carr": 4,
+      "falta": 6,
+      "tn_prev": 404.7,
+      "tn_carr": 176.7,
       "transportadoras": [
         {
           "nome": "RODEIRO (RJ)",
@@ -367,10 +351,10 @@
           "nome": "MRX TRANSP. (RJ)",
           "cnpj": "26586645000222",
           "prog": 8,
-          "carr": 1,
-          "falta": 7,
-          "tn_prev": 306.1,
-          "tn_carr": 40.1
+          "carr": 2,
+          "falta": 6,
+          "tn_prev": 307.51,
+          "tn_carr": 79.51
         }
       ]
     },
@@ -474,6 +458,36 @@
       ]
     },
     {
+      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
+      "cliente": "SUPREMO",
+      "produto": "COQUE",
+      "prog": 5,
+      "carr": 3,
+      "falta": 2,
+      "tn_prev": 186.79,
+      "tn_carr": 114.79,
+      "transportadoras": [
+        {
+          "nome": "PARAISO TRANSP. DE FERTILIZANTES",
+          "cnpj": "15058185000162",
+          "prog": 2,
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 75.82,
+          "tn_carr": 75.82
+        },
+        {
+          "nome": "ICOOLTRAN (SC)",
+          "cnpj": "23839841000192",
+          "prog": 3,
+          "carr": 1,
+          "falta": 2,
+          "tn_prev": 110.97,
+          "tn_carr": 38.97
+        }
+      ]
+    },
+    {
       "lote": "*ITAMBÉ - GESSO - MAGIC CELESTE - PILHA 19",
       "cliente": "*ITAMBÉ",
       "produto": "GESSO",
@@ -491,57 +505,6 @@
           "falta": 2,
           "tn_prev": 184.48,
           "tn_carr": 110.48
-        }
-      ]
-    },
-    {
-      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
-      "cliente": "SUPREMO",
-      "produto": "COQUE",
-      "prog": 5,
-      "carr": 2,
-      "falta": 3,
-      "tn_prev": 183.82,
-      "tn_carr": 75.82,
-      "transportadoras": [
-        {
-          "nome": "PARAISO TRANSP. DE FERTILIZANTES",
-          "cnpj": "15058185000162",
-          "prog": 2,
-          "carr": 2,
-          "falta": 0,
-          "tn_prev": 75.82,
-          "tn_carr": 75.82
-        },
-        {
-          "nome": "ICOOLTRAN (SC)",
-          "cnpj": "23839841000192",
-          "prog": 3,
-          "carr": 0,
-          "falta": 3,
-          "tn_prev": 108.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "LS METAIS - ANTRACITO - PHOENICIAN- PILHA 52",
-      "cliente": "LS METAIS",
-      "produto": "Antracito",
-      "prog": 4,
-      "carr": 0,
-      "falta": 4,
-      "tn_prev": 155.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "WSV TRANSPORTES (RJ)",
-          "cnpj": "13349563000301",
-          "prog": 4,
-          "carr": 0,
-          "falta": 4,
-          "tn_prev": 155.0,
-          "tn_carr": 0.0
         }
       ]
     },
