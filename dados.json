@@ -1,22 +1,22 @@
 {
   "data_relatorio": "15/12/2026",
-  "gerado_em": "2026-12-15T14:00:09",
-  "atualizado_em": "2026-12-15T17:05:29",
+  "gerado_em": "2026-12-15T15:00:19",
+  "atualizado_em": "2026-12-15T18:05:35",
   "totais": {
     "prog": 103,
-    "carr": 43,
-    "falta": 60,
-    "tn_prev": 4107.73,
-    "tn_carr": 1694.49
+    "carr": 53,
+    "falta": 50,
+    "tn_prev": 4154.7,
+    "tn_carr": 2090.96
   },
   "por_cliente": [
     {
       "cliente": "ITAMBÉ",
       "prog": 26,
-      "carr": 14,
-      "falta": 12,
-      "tn_prev": 978.95,
-      "tn_carr": 529.95
+      "carr": 19,
+      "falta": 7,
+      "tn_prev": 977.1,
+      "tn_carr": 721.1
     },
     {
       "cliente": "CSN (MOC)",
@@ -37,10 +37,18 @@
     {
       "cliente": "CSN (BARROSO)",
       "prog": 9,
-      "carr": 5,
-      "falta": 4,
-      "tn_prev": 358.63,
-      "tn_carr": 212.63
+      "carr": 8,
+      "falta": 1,
+      "tn_prev": 362.58,
+      "tn_carr": 326.58
+    },
+    {
+      "cliente": "DESCARGA",
+      "prog": 8,
+      "carr": 3,
+      "falta": 5,
+      "tn_prev": 358.64,
+      "tn_carr": 126.3
     },
     {
       "cliente": "DESCARGA MINÉRIO",
@@ -49,14 +57,6 @@
       "falta": 5,
       "tn_prev": 318.43,
       "tn_carr": 119.44
-    },
-    {
-      "cliente": "DESCARGA",
-      "prog": 8,
-      "carr": 1,
-      "falta": 7,
-      "tn_prev": 313.77,
-      "tn_carr": 34.93
     },
     {
       "cliente": "SUPREMO",
@@ -151,18 +151,18 @@
     {
       "produto": "COQUE",
       "prog": 40,
-      "carr": 20,
-      "falta": 20,
-      "tn_prev": 1516.71,
-      "tn_carr": 751.87
+      "carr": 27,
+      "falta": 13,
+      "tn_prev": 1559.73,
+      "tn_carr": 1034.39
     },
     {
       "produto": "PETCOKE",
       "prog": 26,
-      "carr": 9,
-      "falta": 17,
-      "tn_prev": 1117.6,
-      "tn_carr": 389.6
+      "carr": 12,
+      "falta": 14,
+      "tn_prev": 1121.55,
+      "tn_carr": 503.55
     },
     {
       "produto": "CARVÃO",
@@ -219,28 +219,28 @@
       "cliente": "ITAMBÉ",
       "produto": "COQUE",
       "prog": 26,
-      "carr": 14,
-      "falta": 12,
-      "tn_prev": 978.95,
-      "tn_carr": 529.95,
+      "carr": 19,
+      "falta": 7,
+      "tn_prev": 977.1,
+      "tn_carr": 721.1,
       "transportadoras": [
         {
           "nome": "TRANSP. TELLES (SC)",
           "cnpj": "78266228000115",
           "prog": 6,
-          "carr": 2,
-          "falta": 4,
-          "tn_prev": 220.4,
-          "tn_carr": 75.4
+          "carr": 3,
+          "falta": 3,
+          "tn_prev": 220.82,
+          "tn_carr": 110.82
         },
         {
           "nome": "TRANSP. BONTORIN (SC)",
           "cnpj": "81429755000299",
           "prog": 2,
-          "carr": 1,
-          "falta": 1,
-          "tn_prev": 86.6,
-          "tn_carr": 48.6
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 86.45,
+          "tn_carr": 86.45
         },
         {
           "nome": "ICOOLTRAN (SC)",
@@ -255,10 +255,10 @@
           "nome": "H.R. TRANSP. (SC)",
           "cnpj": "79838694000190",
           "prog": 14,
-          "carr": 9,
-          "falta": 5,
-          "tn_prev": 522.58,
-          "tn_carr": 330.58
+          "carr": 12,
+          "falta": 2,
+          "tn_prev": 520.46,
+          "tn_carr": 448.46
         }
       ]
     },
@@ -363,19 +363,19 @@
       "cliente": "CSN (BARROSO)",
       "produto": "PETCOKE",
       "prog": 9,
-      "carr": 5,
-      "falta": 4,
-      "tn_prev": 358.63,
-      "tn_carr": 212.63,
+      "carr": 8,
+      "falta": 1,
+      "tn_prev": 362.58,
+      "tn_carr": 326.58,
       "transportadoras": [
         {
           "nome": "RODOSAFRA (RJ)",
           "cnpj": "26549889000669",
           "prog": 4,
-          "carr": 1,
-          "falta": 3,
-          "tn_prev": 150.48,
-          "tn_carr": 38.48
+          "carr": 3,
+          "falta": 1,
+          "tn_prev": 153.7,
+          "tn_carr": 117.7
         },
         {
           "nome": "JOMAD (RJ)",
@@ -390,10 +390,10 @@
           "nome": "D GRANEL (RJ)",
           "cnpj": "22447684000883",
           "prog": 2,
-          "carr": 1,
-          "falta": 1,
-          "tn_prev": 73.95,
-          "tn_carr": 39.95
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 74.68,
+          "tn_carr": 74.68
         },
         {
           "nome": "AR MACEDO (RJ)",
@@ -403,6 +403,36 @@
           "falta": 0,
           "tn_prev": 99.79,
           "tn_carr": 99.79
+        }
+      ]
+    },
+    {
+      "lote": "DESCARGA - COQUE METALURGICO - CSN V. RED",
+      "cliente": "DESCARGA",
+      "produto": "COQUE",
+      "prog": 8,
+      "carr": 3,
+      "falta": 5,
+      "tn_prev": 358.64,
+      "tn_carr": 126.3,
+      "transportadoras": [
+        {
+          "nome": "EXPRESSO ROTA LIVRE LTDA - RJ-Filial",
+          "cnpj": "26240904000269",
+          "prog": 1,
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 34.93,
+          "tn_carr": 34.93
+        },
+        {
+          "nome": "EMPREENDIMENTOS RODEIRO S.A.",
+          "cnpj": "26178616000302",
+          "prog": 7,
+          "carr": 2,
+          "falta": 5,
+          "tn_prev": 323.71,
+          "tn_carr": 91.37
         }
       ]
     },
@@ -424,36 +454,6 @@
           "falta": 5,
           "tn_prev": 318.43,
           "tn_carr": 119.44
-        }
-      ]
-    },
-    {
-      "lote": "DESCARGA - COQUE METALURGICO - CSN V. RED",
-      "cliente": "DESCARGA",
-      "produto": "COQUE",
-      "prog": 8,
-      "carr": 1,
-      "falta": 7,
-      "tn_prev": 313.77,
-      "tn_carr": 34.93,
-      "transportadoras": [
-        {
-          "nome": "EXPRESSO ROTA LIVRE LTDA - RJ-Filial",
-          "cnpj": "26240904000269",
-          "prog": 1,
-          "carr": 1,
-          "falta": 0,
-          "tn_prev": 34.93,
-          "tn_carr": 34.93
-        },
-        {
-          "nome": "EMPREENDIMENTOS RODEIRO S.A.",
-          "cnpj": "26178616000302",
-          "prog": 7,
-          "carr": 0,
-          "falta": 7,
-          "tn_prev": 278.84,
-          "tn_carr": 0.0
         }
       ]
     },
