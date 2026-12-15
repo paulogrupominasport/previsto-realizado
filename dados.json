@@ -1,29 +1,29 @@
 {
   "data_relatorio": "15/12/2026",
-  "gerado_em": "2026-12-15T13:00:09",
-  "atualizado_em": "2026-12-15T16:05:27",
+  "gerado_em": "2026-12-15T14:00:09",
+  "atualizado_em": "2026-12-15T17:05:29",
   "totais": {
-    "prog": 100,
-    "carr": 39,
-    "falta": 61,
-    "tn_prev": 3995.15,
-    "tn_carr": 1548.91
+    "prog": 103,
+    "carr": 43,
+    "falta": 60,
+    "tn_prev": 4107.73,
+    "tn_carr": 1694.49
   },
   "por_cliente": [
     {
       "cliente": "ITAMBÉ",
-      "prog": 24,
-      "carr": 12,
+      "prog": 26,
+      "carr": 14,
       "falta": 12,
-      "tn_prev": 907.57,
-      "tn_carr": 456.57
+      "tn_prev": 978.95,
+      "tn_carr": 529.95
     },
     {
       "cliente": "CSN (MOC)",
       "prog": 12,
       "carr": 2,
       "falta": 10,
-      "tn_prev": 550.95,
+      "tn_prev": 551.95,
       "tn_carr": 87.95
     },
     {
@@ -61,10 +61,10 @@
     {
       "cliente": "SUPREMO",
       "prog": 5,
-      "carr": 3,
-      "falta": 2,
-      "tn_prev": 186.79,
-      "tn_carr": 114.79
+      "carr": 5,
+      "falta": 0,
+      "tn_prev": 186.99,
+      "tn_carr": 186.99
     },
     {
       "cliente": "*ITAMBÉ",
@@ -75,19 +75,19 @@
       "tn_carr": 110.48
     },
     {
+      "cliente": "CSN VR",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 161.0,
+      "tn_carr": 0.0
+    },
+    {
       "cliente": "TRINDADE MINERAÇÃO",
       "prog": 4,
       "carr": 0,
       "falta": 4,
       "tn_prev": 152.0,
-      "tn_carr": 0.0
-    },
-    {
-      "cliente": "CSN VR",
-      "prog": 3,
-      "carr": 0,
-      "falta": 3,
-      "tn_prev": 121.0,
       "tn_carr": 0.0
     },
     {
@@ -150,18 +150,18 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 38,
-      "carr": 16,
-      "falta": 22,
-      "tn_prev": 1445.13,
-      "tn_carr": 606.29
+      "prog": 40,
+      "carr": 20,
+      "falta": 20,
+      "tn_prev": 1516.71,
+      "tn_carr": 751.87
     },
     {
       "produto": "PETCOKE",
       "prog": 26,
       "carr": 9,
       "falta": 17,
-      "tn_prev": 1116.6,
+      "tn_prev": 1117.6,
       "tn_carr": 389.6
     },
     {
@@ -174,10 +174,10 @@
     },
     {
       "produto": "GESSO",
-      "prog": 9,
+      "prog": 10,
       "carr": 3,
-      "falta": 6,
-      "tn_prev": 353.48,
+      "falta": 7,
+      "tn_prev": 393.48,
       "tn_carr": 110.48
     },
     {
@@ -218,11 +218,11 @@
       "lote": "ITAMBÉ - COQUE VERDE -MV CONCARAN - PILHA 22",
       "cliente": "ITAMBÉ",
       "produto": "COQUE",
-      "prog": 24,
-      "carr": 12,
+      "prog": 26,
+      "carr": 14,
       "falta": 12,
-      "tn_prev": 907.57,
-      "tn_carr": 456.57,
+      "tn_prev": 978.95,
+      "tn_carr": 529.95,
       "transportadoras": [
         {
           "nome": "TRANSP. TELLES (SC)",
@@ -254,11 +254,11 @@
         {
           "nome": "H.R. TRANSP. (SC)",
           "cnpj": "79838694000190",
-          "prog": 12,
-          "carr": 7,
+          "prog": 14,
+          "carr": 9,
           "falta": 5,
-          "tn_prev": 451.2,
-          "tn_carr": 257.2
+          "tn_prev": 522.58,
+          "tn_carr": 330.58
         }
       ]
     },
@@ -269,7 +269,7 @@
       "prog": 12,
       "carr": 2,
       "falta": 10,
-      "tn_prev": 550.95,
+      "tn_prev": 551.95,
       "tn_carr": 87.95,
       "transportadoras": [
         {
@@ -323,7 +323,7 @@
           "prog": 1,
           "carr": 0,
           "falta": 1,
-          "tn_prev": 47.0,
+          "tn_prev": 48.0,
           "tn_carr": 0.0
         }
       ]
@@ -462,10 +462,10 @@
       "cliente": "SUPREMO",
       "produto": "COQUE",
       "prog": 5,
-      "carr": 3,
-      "falta": 2,
-      "tn_prev": 186.79,
-      "tn_carr": 114.79,
+      "carr": 5,
+      "falta": 0,
+      "tn_prev": 186.99,
+      "tn_carr": 186.99,
       "transportadoras": [
         {
           "nome": "PARAISO TRANSP. DE FERTILIZANTES",
@@ -480,10 +480,10 @@
           "nome": "ICOOLTRAN (SC)",
           "cnpj": "23839841000192",
           "prog": 3,
-          "carr": 1,
-          "falta": 2,
-          "tn_prev": 110.97,
-          "tn_carr": 38.97
+          "carr": 3,
+          "falta": 0,
+          "tn_prev": 111.17,
+          "tn_carr": 111.17
         }
       ]
     },
@@ -509,6 +509,36 @@
       ]
     },
     {
+      "lote": "CSN VR - GESSO - LAWIN ARROW - PILHA 53- PEDIDO NOVEMBRO",
+      "cliente": "CSN VR",
+      "produto": "GESSO",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 161.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 48.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "EXP. ROTA LIVRE (RJ)",
+          "cnpj": "26240904000269",
+          "prog": 3,
+          "carr": 0,
+          "falta": 3,
+          "tn_prev": 113.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
       "lote": "TRINDADE MINERAÇÃO - SINTER FEED - BARAO COCAIS/MG",
       "cliente": "TRINDADE MINERAÇÃO",
       "produto": "Sinter Feed",
@@ -525,36 +555,6 @@
           "carr": 0,
           "falta": 4,
           "tn_prev": 152.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "CSN VR - GESSO - LAWIN ARROW - PILHA 53- PEDIDO NOVEMBRO",
-      "cliente": "CSN VR",
-      "produto": "GESSO",
-      "prog": 3,
-      "carr": 0,
-      "falta": 3,
-      "tn_prev": 121.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 48.0,
-          "tn_carr": 0.0
-        },
-        {
-          "nome": "EXP. ROTA LIVRE (RJ)",
-          "cnpj": "26240904000269",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 73.0,
           "tn_carr": 0.0
         }
       ]
