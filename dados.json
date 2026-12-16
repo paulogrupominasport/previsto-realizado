@@ -1,22 +1,22 @@
 {
   "data_relatorio": "16/12/2026",
-  "gerado_em": "2026-12-16T10:38:43",
-  "atualizado_em": "2026-12-16T13:40:24",
+  "gerado_em": "2026-12-16T10:47:25",
+  "atualizado_em": "2026-12-16T13:50:25",
   "totais": {
-    "prog": 98,
-    "carr": 34,
-    "falta": 64,
-    "tn_prev": 3891.34,
-    "tn_carr": 1316.57
+    "prog": 96,
+    "carr": 37,
+    "falta": 59,
+    "tn_prev": 3799.69,
+    "tn_carr": 1430.92
   },
   "por_cliente": [
     {
       "cliente": "ITAMBÉ",
-      "prog": 19,
-      "carr": 6,
+      "prog": 20,
+      "carr": 7,
       "falta": 13,
-      "tn_prev": 718.39,
-      "tn_carr": 218.39
+      "tn_prev": 757.63,
+      "tn_carr": 257.63
     },
     {
       "cliente": "CIM. LIZ",
@@ -35,14 +35,6 @@
       "tn_carr": 217.77
     },
     {
-      "cliente": "CIM LIZ",
-      "prog": 7,
-      "carr": 3,
-      "falta": 4,
-      "tn_prev": 310.32,
-      "tn_carr": 118.32
-    },
-    {
       "cliente": "*ITAMBÉ",
       "prog": 8,
       "carr": 4,
@@ -53,18 +45,10 @@
     {
       "cliente": "SUPREMO",
       "prog": 7,
-      "carr": 1,
-      "falta": 6,
-      "tn_prev": 266.3,
-      "tn_carr": 39.3
-    },
-    {
-      "cliente": "CSN (BARROSO)",
-      "prog": 7,
-      "carr": 2,
-      "falta": 5,
-      "tn_prev": 255.57,
-      "tn_carr": 73.57
+      "carr": 3,
+      "falta": 4,
+      "tn_prev": 265.41,
+      "tn_carr": 114.41
     },
     {
       "cliente": "CSN VR",
@@ -81,6 +65,22 @@
       "falta": 3,
       "tn_prev": 222.92,
       "tn_carr": 88.92
+    },
+    {
+      "cliente": "CSN (BARROSO)",
+      "prog": 6,
+      "carr": 2,
+      "falta": 4,
+      "tn_prev": 221.57,
+      "tn_carr": 73.57
+    },
+    {
+      "cliente": "CIM LIZ",
+      "prog": 5,
+      "carr": 3,
+      "falta": 2,
+      "tn_prev": 214.32,
+      "tn_carr": 118.32
     },
     {
       "cliente": "CSN (ARCOS)",
@@ -142,18 +142,18 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 39,
-      "carr": 12,
-      "falta": 27,
-      "tn_prev": 1519.38,
-      "tn_carr": 477.84
+      "prog": 40,
+      "carr": 15,
+      "falta": 25,
+      "tn_prev": 1557.73,
+      "tn_carr": 592.19
     },
     {
       "produto": "PETCOKE",
-      "prog": 20,
+      "prog": 19,
       "carr": 5,
-      "falta": 15,
-      "tn_prev": 802.4,
+      "falta": 14,
+      "tn_prev": 768.4,
       "tn_carr": 197.4
     },
     {
@@ -174,10 +174,10 @@
     },
     {
       "produto": "CARVÃO",
-      "prog": 7,
+      "prog": 5,
       "carr": 3,
-      "falta": 4,
-      "tn_prev": 310.32,
+      "falta": 2,
+      "tn_prev": 214.32,
       "tn_carr": 118.32
     },
     {
@@ -210,11 +210,11 @@
       "lote": "ITAMBÉ - COQUE VERDE -MV CONCARAN - PILHA 22",
       "cliente": "ITAMBÉ",
       "produto": "COQUE",
-      "prog": 19,
-      "carr": 6,
+      "prog": 20,
+      "carr": 7,
       "falta": 13,
-      "tn_prev": 718.39,
-      "tn_carr": 218.39,
+      "tn_prev": 757.63,
+      "tn_carr": 257.63,
       "transportadoras": [
         {
           "nome": "TRANSP. TELLES (SC)",
@@ -228,20 +228,20 @@
         {
           "nome": "ICOOLTRAN (SC)",
           "cnpj": "23839841000192",
-          "prog": 4,
+          "prog": 5,
           "carr": 0,
-          "falta": 4,
-          "tn_prev": 152.0,
+          "falta": 5,
+          "tn_prev": 190.0,
           "tn_carr": 0.0
         },
         {
           "nome": "H.R. TRANSP. (SC)",
           "cnpj": "79838694000190",
           "prog": 13,
-          "carr": 5,
-          "falta": 8,
-          "tn_prev": 495.74,
-          "tn_carr": 185.74
+          "carr": 6,
+          "falta": 7,
+          "tn_prev": 496.98,
+          "tn_carr": 224.98
         }
       ]
     },
@@ -272,36 +272,6 @@
           "falta": 4,
           "tn_prev": 202.33,
           "tn_carr": 48.33
-        }
-      ]
-    },
-    {
-      "lote": "CIM LIZ- CARVÃO LILA MUNDRA- PILHA 47- SUBCONTRATAÇÃO",
-      "cliente": "CIM LIZ",
-      "produto": "CARVÃO",
-      "prog": 7,
-      "carr": 3,
-      "falta": 4,
-      "tn_prev": 310.32,
-      "tn_carr": 118.32,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 4,
-          "carr": 0,
-          "falta": 4,
-          "tn_prev": 192.0,
-          "tn_carr": 0.0
-        },
-        {
-          "nome": "MRX TRANSP. (RJ)",
-          "cnpj": "26586645000222",
-          "prog": 3,
-          "carr": 3,
-          "falta": 0,
-          "tn_prev": 118.32,
-          "tn_carr": 118.32
         }
       ]
     },
@@ -388,19 +358,19 @@
       "cliente": "SUPREMO",
       "produto": "COQUE",
       "prog": 7,
-      "carr": 1,
-      "falta": 6,
-      "tn_prev": 266.3,
-      "tn_carr": 39.3,
+      "carr": 3,
+      "falta": 4,
+      "tn_prev": 265.41,
+      "tn_carr": 114.41,
       "transportadoras": [
         {
           "nome": "PARAISO TRANSP. DE FERTILIZANTES",
           "cnpj": "15058185000162",
           "prog": 2,
-          "carr": 1,
-          "falta": 1,
-          "tn_prev": 77.3,
-          "tn_carr": 39.3
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 77.89,
+          "tn_carr": 77.89
         },
         {
           "nome": "PAGANI (SC)",
@@ -415,10 +385,10 @@
           "nome": "ICOOLTRAN (SC)",
           "cnpj": "23839841000192",
           "prog": 3,
-          "carr": 0,
-          "falta": 3,
-          "tn_prev": 114.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 2,
+          "tn_prev": 112.52,
+          "tn_carr": 36.52
         },
         {
           "nome": "GWM LOGISTICA INTEGRADA LTDA",
@@ -428,27 +398,6 @@
           "falta": 1,
           "tn_prev": 38.0,
           "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "CSN (BARROSO) - PETCOKE - ST OLGA - PILHA 61 - LOTE NOVO",
-      "cliente": "CSN (BARROSO)",
-      "produto": "PETCOKE",
-      "prog": 7,
-      "carr": 2,
-      "falta": 5,
-      "tn_prev": 255.57,
-      "tn_carr": 73.57,
-      "transportadoras": [
-        {
-          "nome": "D GRANEL (RJ)",
-          "cnpj": "22447684000883",
-          "prog": 7,
-          "carr": 2,
-          "falta": 5,
-          "tn_prev": 255.57,
-          "tn_carr": 73.57
         }
       ]
     },
@@ -518,6 +467,57 @@
           "falta": 2,
           "tn_prev": 135.6,
           "tn_carr": 49.6
+        }
+      ]
+    },
+    {
+      "lote": "CSN (BARROSO) - PETCOKE - ST OLGA - PILHA 61 - LOTE NOVO",
+      "cliente": "CSN (BARROSO)",
+      "produto": "PETCOKE",
+      "prog": 6,
+      "carr": 2,
+      "falta": 4,
+      "tn_prev": 221.57,
+      "tn_carr": 73.57,
+      "transportadoras": [
+        {
+          "nome": "D GRANEL (RJ)",
+          "cnpj": "22447684000883",
+          "prog": 6,
+          "carr": 2,
+          "falta": 4,
+          "tn_prev": 221.57,
+          "tn_carr": 73.57
+        }
+      ]
+    },
+    {
+      "lote": "CIM LIZ- CARVÃO LILA MUNDRA- PILHA 47- SUBCONTRATAÇÃO",
+      "cliente": "CIM LIZ",
+      "produto": "CARVÃO",
+      "prog": 5,
+      "carr": 3,
+      "falta": 2,
+      "tn_prev": 214.32,
+      "tn_carr": 118.32,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 96.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "MRX TRANSP. (RJ)",
+          "cnpj": "26586645000222",
+          "prog": 3,
+          "carr": 3,
+          "falta": 0,
+          "tn_prev": 118.32,
+          "tn_carr": 118.32
         }
       ]
     },
