@@ -1,13 +1,13 @@
 {
   "data_relatorio": "17/12/2026",
-  "gerado_em": "2026-12-17T14:00:09",
-  "atualizado_em": "2026-12-17T17:05:36",
+  "gerado_em": "2026-12-17T15:00:21",
+  "atualizado_em": "2026-12-17T18:05:34",
   "totais": {
-    "prog": 61,
-    "carr": 27,
-    "falta": 34,
-    "tn_prev": 2375.68,
-    "tn_carr": 1015.69
+    "prog": 68,
+    "carr": 32,
+    "falta": 36,
+    "tn_prev": 2680.35,
+    "tn_carr": 1256.36
   },
   "por_cliente": [
     {
@@ -17,6 +17,22 @@
       "falta": 8,
       "tn_prev": 572.7,
       "tn_carr": 268.7
+    },
+    {
+      "cliente": "CIM. LIZ",
+      "prog": 13,
+      "carr": 4,
+      "falta": 9,
+      "tn_prev": 496.92,
+      "tn_carr": 170.92
+    },
+    {
+      "cliente": "BRASKEM",
+      "prog": 7,
+      "carr": 3,
+      "falta": 4,
+      "tn_prev": 296.0,
+      "tn_carr": 120.87
     },
     {
       "cliente": "ITAMBÉ",
@@ -35,28 +51,12 @@
       "tn_carr": 161.28
     },
     {
-      "cliente": "CIM. LIZ",
-      "prog": 7,
-      "carr": 2,
-      "falta": 5,
-      "tn_prev": 263.18,
-      "tn_carr": 73.18
-    },
-    {
-      "cliente": "BRASKEM",
-      "prog": 6,
-      "carr": 3,
-      "falta": 3,
-      "tn_prev": 248.0,
-      "tn_carr": 120.87
-    },
-    {
       "cliente": "CIM LIZ",
       "prog": 5,
-      "carr": 1,
-      "falta": 4,
-      "tn_prev": 198.46,
-      "tn_carr": 45.46
+      "carr": 4,
+      "falta": 1,
+      "tn_prev": 221.39,
+      "tn_carr": 188.39
     },
     {
       "cliente": "CSN V. RED",
@@ -126,11 +126,11 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 29,
-      "carr": 13,
-      "falta": 16,
-      "tn_prev": 1139.6,
-      "tn_carr": 487.84
+      "prog": 35,
+      "carr": 15,
+      "falta": 20,
+      "tn_prev": 1373.34,
+      "tn_carr": 585.58
     },
     {
       "produto": "Sinter Feed",
@@ -142,19 +142,19 @@
     },
     {
       "produto": "TÉRMICO",
-      "prog": 6,
+      "prog": 7,
       "carr": 3,
-      "falta": 3,
-      "tn_prev": 248.0,
+      "falta": 4,
+      "tn_prev": 296.0,
       "tn_carr": 120.87
     },
     {
       "produto": "CARVÃO",
       "prog": 5,
-      "carr": 1,
-      "falta": 4,
-      "tn_prev": 198.46,
-      "tn_carr": 45.46
+      "carr": 4,
+      "falta": 1,
+      "tn_prev": 221.39,
+      "tn_carr": 188.39
     },
     {
       "produto": "GESSO",
@@ -225,6 +225,45 @@
           "falta": 8,
           "tn_prev": 501.1,
           "tn_carr": 197.1
+        }
+      ]
+    },
+    {
+      "lote": "CIM. LIZ - COQUE MTE- OLGA - PILHA 61- SUBCONTRATAÇÃO",
+      "cliente": "CIM. LIZ",
+      "produto": "COQUE",
+      "prog": 13,
+      "carr": 4,
+      "falta": 9,
+      "tn_prev": 496.92,
+      "tn_carr": 170.92,
+      "transportadoras": [
+        {
+          "nome": "RODOSAFRA (RJ)",
+          "cnpj": "26549889000669",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 48.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 7,
+          "carr": 4,
+          "falta": 3,
+          "tn_prev": 278.92,
+          "tn_carr": 170.92
+        },
+        {
+          "nome": "D GRANEL (RJ)",
+          "cnpj": "22447684000883",
+          "prog": 5,
+          "carr": 0,
+          "falta": 5,
+          "tn_prev": 170.0,
+          "tn_carr": 0.0
         }
       ]
     },
@@ -307,44 +346,62 @@
       ]
     },
     {
-      "lote": "CIM. LIZ - COQUE MTE- OLGA - PILHA 61- SUBCONTRATAÇÃO",
-      "cliente": "CIM. LIZ",
-      "produto": "COQUE",
-      "prog": 7,
-      "carr": 2,
-      "falta": 5,
-      "tn_prev": 263.18,
-      "tn_carr": 73.18,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 7,
-          "carr": 2,
-          "falta": 5,
-          "tn_prev": 263.18,
-          "tn_carr": 73.18
-        }
-      ]
-    },
-    {
       "lote": "CIM LIZ- CARVÃO LILA MUNDRA- PILHA 47- SUBCONTRATAÇÃO",
       "cliente": "CIM LIZ",
       "produto": "CARVÃO",
       "prog": 5,
-      "carr": 1,
-      "falta": 4,
-      "tn_prev": 198.46,
-      "tn_carr": 45.46,
+      "carr": 4,
+      "falta": 1,
+      "tn_prev": 221.39,
+      "tn_carr": 188.39,
       "transportadoras": [
         {
           "nome": "RODEIRO (RJ)",
           "cnpj": "26178616000302",
           "prog": 5,
+          "carr": 4,
+          "falta": 1,
+          "tn_prev": 221.39,
+          "tn_carr": 188.39
+        }
+      ]
+    },
+    {
+      "lote": "BRASKEM - TÉRMICO MV TI DAWN - PILHA 94",
+      "cliente": "BRASKEM",
+      "produto": "TÉRMICO",
+      "prog": 5,
+      "carr": 1,
+      "falta": 4,
+      "tn_prev": 220.0,
+      "tn_carr": 45.69,
+      "transportadoras": [
+        {
+          "nome": "MR LOG (SC)",
+          "cnpj": "58324544000199",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 38.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "LUAN DE SOUZA BONFANTE (SC)",
+          "cnpj": "21430615000128",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 48.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "CANEVER (SC)",
+          "cnpj": "42029409000180",
+          "prog": 3,
           "carr": 1,
-          "falta": 4,
-          "tn_prev": 198.46,
-          "tn_carr": 45.46
+          "falta": 2,
+          "tn_prev": 134.0,
+          "tn_carr": 45.69
         }
       ]
     },
@@ -375,36 +432,6 @@
           "falta": 1,
           "tn_prev": 38.0,
           "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "BRASKEM - TÉRMICO MV TI DAWN - PILHA 94",
-      "cliente": "BRASKEM",
-      "produto": "TÉRMICO",
-      "prog": 4,
-      "carr": 1,
-      "falta": 3,
-      "tn_prev": 172.0,
-      "tn_carr": 45.69,
-      "transportadoras": [
-        {
-          "nome": "MR LOG (SC)",
-          "cnpj": "58324544000199",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 38.0,
-          "tn_carr": 0.0
-        },
-        {
-          "nome": "CANEVER (SC)",
-          "cnpj": "42029409000180",
-          "prog": 3,
-          "carr": 1,
-          "falta": 2,
-          "tn_prev": 134.0,
-          "tn_carr": 45.69
         }
       ]
     },
