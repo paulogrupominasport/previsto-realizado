@@ -1,13 +1,13 @@
 {
   "data_relatorio": "17/12/2026",
-  "gerado_em": "2026-12-17T07:00:14",
-  "atualizado_em": "2026-12-17T10:05:33",
+  "gerado_em": "2026-12-17T08:00:07",
+  "atualizado_em": "2026-12-17T11:05:24",
   "totais": {
-    "prog": 39,
-    "carr": 0,
+    "prog": 40,
+    "carr": 1,
     "falta": 39,
-    "tn_prev": 1591.86,
-    "tn_carr": 0.0
+    "tn_prev": 1632.98,
+    "tn_carr": 36.12
   },
   "por_cliente": [
     {
@@ -52,11 +52,11 @@
     },
     {
       "cliente": "SUPREMO",
-      "prog": 2,
-      "carr": 0,
+      "prog": 3,
+      "carr": 1,
       "falta": 2,
-      "tn_prev": 75.0,
-      "tn_carr": 0.0
+      "tn_prev": 116.12,
+      "tn_carr": 36.12
     },
     {
       "cliente": "*ITAMBÉ",
@@ -126,11 +126,11 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 21,
-      "carr": 0,
+      "prog": 22,
+      "carr": 1,
       "falta": 21,
-      "tn_prev": 853.76,
-      "tn_carr": 0.0
+      "tn_prev": 894.88,
+      "tn_carr": 36.12
     },
     {
       "produto": "TÉRMICO",
@@ -333,6 +333,36 @@
       ]
     },
     {
+      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
+      "cliente": "SUPREMO",
+      "produto": "COQUE",
+      "prog": 3,
+      "carr": 1,
+      "falta": 2,
+      "tn_prev": 116.12,
+      "tn_carr": 36.12,
+      "transportadoras": [
+        {
+          "nome": "PARAISO TRANSP. DE FERTILIZANTES",
+          "cnpj": "15058185000162",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 80.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "PAGANI (SC)",
+          "cnpj": "26291836000186",
+          "prog": 1,
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 36.12,
+          "tn_carr": 36.12
+        }
+      ]
+    },
+    {
       "lote": "BRASKEM - TÉRMICO MV ATLAS S - PILHA 95",
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
@@ -349,36 +379,6 @@
           "carr": 0,
           "falta": 3,
           "tn_prev": 114.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
-      "cliente": "SUPREMO",
-      "produto": "COQUE",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 75.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "PARAISO TRANSP. DE FERTILIZANTES",
-          "cnpj": "15058185000162",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 38.0,
-          "tn_carr": 0.0
-        },
-        {
-          "nome": "PAGANI (SC)",
-          "cnpj": "26291836000186",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 37.0,
           "tn_carr": 0.0
         }
       ]
