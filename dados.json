@@ -1,13 +1,13 @@
 {
   "data_relatorio": "18/12/2026",
-  "gerado_em": "2026-12-18T07:02:17",
-  "atualizado_em": "2026-12-18T10:05:27",
+  "gerado_em": "2026-12-18T08:00:08",
+  "atualizado_em": "2026-12-18T11:05:31",
   "totais": {
-    "prog": 37,
-    "carr": 1,
-    "falta": 36,
-    "tn_prev": 1530.07,
-    "tn_carr": 47.14
+    "prog": 39,
+    "carr": 5,
+    "falta": 34,
+    "tn_prev": 1590.81,
+    "tn_carr": 193.88
   },
   "por_cliente": [
     {
@@ -27,20 +27,28 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "CIM. LIZ",
-      "prog": 6,
-      "carr": 0,
-      "falta": 6,
-      "tn_prev": 242.0,
-      "tn_carr": 0.0
-    },
-    {
       "cliente": "CSN V. RED",
       "prog": 4,
       "carr": 1,
       "falta": 3,
       "tn_prev": 191.14,
       "tn_carr": 47.14
+    },
+    {
+      "cliente": "CIM. LIZ",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 156.0,
+      "tn_carr": 0.0
+    },
+    {
+      "cliente": "TRINDADE MINERAÇÃO",
+      "prog": 4,
+      "carr": 4,
+      "falta": 0,
+      "tn_prev": 146.74,
+      "tn_carr": 146.74
     },
     {
       "cliente": "ITAMBÉ",
@@ -78,10 +86,10 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 15,
+      "prog": 13,
       "carr": 1,
-      "falta": 14,
-      "tn_prev": 617.0,
+      "falta": 12,
+      "tn_prev": 531.0,
       "tn_carr": 47.14
     },
     {
@@ -99,6 +107,14 @@
       "falta": 10,
       "tn_prev": 388.07,
       "tn_carr": 0.0
+    },
+    {
+      "produto": "Sinter Feed",
+      "prog": 4,
+      "carr": 4,
+      "falta": 0,
+      "tn_prev": 146.74,
+      "tn_carr": 146.74
     },
     {
       "produto": "PETRÓLEO",
@@ -189,36 +205,6 @@
       ]
     },
     {
-      "lote": "CIM. LIZ - COQUE MTE- OLGA - PILHA 61- SUBCONTRATAÇÃO",
-      "cliente": "CIM. LIZ",
-      "produto": "COQUE",
-      "prog": 6,
-      "carr": 0,
-      "falta": 6,
-      "tn_prev": 242.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 96.0,
-          "tn_carr": 0.0
-        },
-        {
-          "nome": "D GRANEL (RJ)",
-          "cnpj": "22447684000883",
-          "prog": 4,
-          "carr": 0,
-          "falta": 4,
-          "tn_prev": 146.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
       "lote": "CSN V. RED- COQUE METALURGICO - MINAS PORT",
       "cliente": "CSN V. RED",
       "produto": "COQUE",
@@ -236,6 +222,66 @@
           "falta": 3,
           "tn_prev": 191.14,
           "tn_carr": 47.14
+        }
+      ]
+    },
+    {
+      "lote": "CIM. LIZ - COQUE MTE- OLGA - PILHA 61- SUBCONTRATAÇÃO",
+      "cliente": "CIM. LIZ",
+      "produto": "COQUE",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 156.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 48.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "D GRANEL (RJ)",
+          "cnpj": "22447684000883",
+          "prog": 3,
+          "carr": 0,
+          "falta": 3,
+          "tn_prev": 108.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "TRINDADE MINERAÇÃO - SINTER FEED - BARAO COCAIS/MG",
+      "cliente": "TRINDADE MINERAÇÃO",
+      "produto": "Sinter Feed",
+      "prog": 4,
+      "carr": 4,
+      "falta": 0,
+      "tn_prev": 146.74,
+      "tn_carr": 146.74,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (MG)",
+          "cnpj": "26178616000140",
+          "prog": 3,
+          "carr": 3,
+          "falta": 0,
+          "tn_prev": 108.15,
+          "tn_carr": 108.15
+        },
+        {
+          "nome": "MRX TRANSP. (MG)",
+          "cnpj": "26586645000141",
+          "prog": 1,
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 38.59,
+          "tn_carr": 38.59
         }
       ]
     },
