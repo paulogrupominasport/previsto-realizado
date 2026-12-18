@@ -1,13 +1,13 @@
 {
   "data_relatorio": "18/12/2026",
-  "gerado_em": "2026-12-18T18:00:14",
-  "atualizado_em": "2026-12-18T21:05:29",
+  "gerado_em": "2026-12-18T19:00:16",
+  "atualizado_em": "2026-12-18T22:05:29",
   "totais": {
-    "prog": 66,
-    "carr": 62,
-    "falta": 4,
-    "tn_prev": 49843.91,
-    "tn_carr": 49797.46
+    "prog": 65,
+    "carr": 63,
+    "falta": 2,
+    "tn_prev": 49843.05,
+    "tn_carr": 49844.18
   },
   "por_cliente": [
     {
@@ -76,11 +76,11 @@
     },
     {
       "cliente": "DESCARGA",
-      "prog": 4,
-      "carr": 2,
-      "falta": 2,
-      "tn_prev": 130.04,
-      "tn_carr": 82.46
+      "prog": 3,
+      "carr": 3,
+      "falta": 0,
+      "tn_prev": 129.18,
+      "tn_carr": 129.18
     },
     {
       "cliente": "CAL CRUZEIRO (CÓRREGO FUNDO)",
@@ -110,11 +110,11 @@
     },
     {
       "produto": "COQUE",
-      "prog": 30,
-      "carr": 26,
-      "falta": 4,
-      "tn_prev": 1204.48,
-      "tn_carr": 1066.9
+      "prog": 29,
+      "carr": 27,
+      "falta": 2,
+      "tn_prev": 1203.62,
+      "tn_carr": 1113.62
     },
     {
       "produto": "Trindade",
@@ -403,11 +403,11 @@
       "lote": "DESCARGA - COQUE METALURGICO - CSN V. RED",
       "cliente": "DESCARGA",
       "produto": "COQUE",
-      "prog": 4,
-      "carr": 2,
-      "falta": 2,
-      "tn_prev": 130.04,
-      "tn_carr": 82.46,
+      "prog": 3,
+      "carr": 3,
+      "falta": 0,
+      "tn_prev": 129.18,
+      "tn_carr": 129.18,
       "transportadoras": [
         {
           "nome": "EXPRESSO ROTA LIVRE LTDA - RJ-Filial",
@@ -419,22 +419,13 @@
           "tn_carr": 35.6
         },
         {
-          "nome": "EMPREENDIMENTOS RODEIRO S/A",
-          "cnpj": "26178616000302",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 0.0,
-          "tn_carr": 0.0
-        },
-        {
           "nome": "EMPREENDIMENTOS RODEIRO S.A.",
           "cnpj": "26178616000302",
           "prog": 2,
-          "carr": 1,
-          "falta": 1,
-          "tn_prev": 94.44,
-          "tn_carr": 46.86
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 93.58,
+          "tn_carr": 93.58
         }
       ]
     },
