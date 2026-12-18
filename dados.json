@@ -1,13 +1,13 @@
 {
   "data_relatorio": "18/12/2026",
-  "gerado_em": "2026-12-18T13:00:23",
-  "atualizado_em": "2026-12-18T16:05:43",
+  "gerado_em": "2026-12-18T14:00:16",
+  "atualizado_em": "2026-12-18T17:05:47",
   "totais": {
-    "prog": 61,
-    "carr": 38,
-    "falta": 23,
-    "tn_prev": 2431.86,
-    "tn_carr": 1490.26
+    "prog": 60,
+    "carr": 41,
+    "falta": 19,
+    "tn_prev": 2383.12,
+    "tn_carr": 1609.03
   },
   "por_cliente": [
     {
@@ -21,17 +21,17 @@
     {
       "cliente": "DESCARGA MINÉRIO",
       "prog": 12,
-      "carr": 9,
-      "falta": 3,
-      "tn_prev": 464.04,
-      "tn_carr": 352.11
+      "carr": 10,
+      "falta": 2,
+      "tn_prev": 464.18,
+      "tn_carr": 388.76
     },
     {
       "cliente": "BRASKEM",
-      "prog": 10,
+      "prog": 9,
       "carr": 5,
-      "falta": 5,
-      "tn_prev": 396.0,
+      "falta": 4,
+      "tn_prev": 348.0,
       "tn_carr": 205.93
     },
     {
@@ -53,10 +53,10 @@
     {
       "cliente": "CSN V. RED",
       "prog": 4,
-      "carr": 1,
-      "falta": 3,
-      "tn_prev": 191.14,
-      "tn_carr": 47.14
+      "carr": 2,
+      "falta": 2,
+      "tn_prev": 190.12,
+      "tn_carr": 94.12
     },
     {
       "cliente": "DESCARGA",
@@ -93,35 +93,35 @@
     {
       "cliente": "CAL CRUZEIRO (CÓRREGO FUNDO)",
       "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 35.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 35.14,
+      "tn_carr": 35.14
     }
   ],
   "por_produto": [
     {
       "produto": "COQUE",
       "prog": 25,
-      "carr": 15,
-      "falta": 10,
-      "tn_prev": 1015.31,
-      "tn_carr": 589.71
+      "carr": 17,
+      "falta": 8,
+      "tn_prev": 1014.43,
+      "tn_carr": 671.83
     },
     {
       "produto": "Trindade",
       "prog": 12,
-      "carr": 9,
-      "falta": 3,
-      "tn_prev": 464.04,
-      "tn_carr": 352.11
+      "carr": 10,
+      "falta": 2,
+      "tn_prev": 464.18,
+      "tn_carr": 388.76
     },
     {
       "produto": "TÉRMICO",
-      "prog": 10,
+      "prog": 9,
       "carr": 5,
-      "falta": 5,
-      "tn_prev": 396.0,
+      "falta": 4,
+      "tn_prev": 348.0,
       "tn_carr": 205.93
     },
     {
@@ -194,10 +194,10 @@
       "cliente": "DESCARGA MINÉRIO",
       "produto": "Trindade",
       "prog": 12,
-      "carr": 9,
-      "falta": 3,
-      "tn_prev": 464.04,
-      "tn_carr": 352.11,
+      "carr": 10,
+      "falta": 2,
+      "tn_prev": 464.18,
+      "tn_carr": 388.76,
       "transportadoras": [
         {
           "nome": "MRX TRANSPORTES LTDA ME",
@@ -212,10 +212,10 @@
           "nome": "EMPREENDIMENTOS RODEIRO S/A",
           "cnpj": "26178616000140",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 71.6,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 71.74,
+          "tn_carr": 36.65
         }
       ]
     },
@@ -223,10 +223,10 @@
       "lote": "BRASKEM - TÉRMICO MV TI DAWN - PILHA 94",
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
-      "prog": 8,
+      "prog": 7,
       "carr": 4,
-      "falta": 4,
-      "tn_prev": 310.0,
+      "falta": 3,
+      "tn_prev": 262.0,
       "tn_carr": 167.51,
       "transportadoras": [
         {
@@ -259,10 +259,10 @@
         {
           "nome": "ATR MINHOCAO",
           "cnpj": "66866968000103",
-          "prog": 2,
+          "prog": 1,
           "carr": 1,
-          "falta": 1,
-          "tn_prev": 48.0,
+          "falta": 0,
+          "tn_prev": 0.0,
           "tn_carr": 37.62
         }
       ]
@@ -323,19 +323,19 @@
       "cliente": "CSN V. RED",
       "produto": "COQUE",
       "prog": 4,
-      "carr": 1,
-      "falta": 3,
-      "tn_prev": 191.14,
-      "tn_carr": 47.14,
+      "carr": 2,
+      "falta": 2,
+      "tn_prev": 190.12,
+      "tn_carr": 94.12,
       "transportadoras": [
         {
           "nome": "RODEIRO (RJ)",
           "cnpj": "26178616000302",
           "prog": 4,
-          "carr": 1,
-          "falta": 3,
-          "tn_prev": 191.14,
-          "tn_carr": 47.14
+          "carr": 2,
+          "falta": 2,
+          "tn_prev": 190.12,
+          "tn_carr": 94.12
         }
       ]
     },
@@ -476,19 +476,19 @@
       "cliente": "CAL CRUZEIRO (CÓRREGO FUNDO)",
       "produto": "COQUE",
       "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 35.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 35.14,
+      "tn_carr": 35.14,
       "transportadoras": [
         {
           "nome": "RODEIRO (RJ)",
           "cnpj": "26178616000302",
           "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 35.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 35.14,
+          "tn_carr": 35.14
         }
       ]
     }
