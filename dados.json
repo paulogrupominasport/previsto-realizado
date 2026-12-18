@@ -1,15 +1,23 @@
 {
   "data_relatorio": "18/12/2026",
-  "gerado_em": "2026-12-18T15:00:13",
-  "atualizado_em": "2026-12-18T18:05:27",
+  "gerado_em": "2026-12-18T15:51:27",
+  "atualizado_em": "2026-12-18T18:55:31",
   "totais": {
     "prog": 61,
-    "carr": 46,
-    "falta": 15,
-    "tn_prev": 2436.26,
-    "tn_carr": 1811.59
+    "carr": 51,
+    "falta": 10,
+    "tn_prev": 49721.21,
+    "tn_carr": 49336.97
   },
   "por_cliente": [
+    {
+      "cliente": "PETRORECONCAVO",
+      "prog": 2,
+      "carr": 2,
+      "falta": 0,
+      "tn_prev": 47385.25,
+      "tn_carr": 47385.25
+    },
     {
       "cliente": "CIM. LIZ",
       "prog": 12,
@@ -28,18 +36,18 @@
     },
     {
       "cliente": "BRASKEM",
-      "prog": 9,
-      "carr": 5,
-      "falta": 4,
-      "tn_prev": 348.0,
-      "tn_carr": 205.93
+      "prog": 10,
+      "carr": 7,
+      "falta": 3,
+      "tn_prev": 386.0,
+      "tn_carr": 299.2
     },
     {
       "cliente": "TRINDADE MINERAÇÃO",
-      "prog": 7,
+      "prog": 6,
       "carr": 4,
-      "falta": 3,
-      "tn_prev": 260.74,
+      "falta": 2,
+      "tn_prev": 222.74,
       "tn_carr": 146.74
     },
     {
@@ -69,18 +77,10 @@
     {
       "cliente": "DESCARGA",
       "prog": 3,
-      "carr": 0,
-      "falta": 3,
-      "tn_prev": 130.6,
-      "tn_carr": 0.0
-    },
-    {
-      "cliente": "PETRORECONCAVO",
-      "prog": 2,
-      "carr": 0,
+      "carr": 1,
       "falta": 2,
-      "tn_prev": 100.0,
-      "tn_carr": 0.0
+      "tn_prev": 130.3,
+      "tn_carr": 46.86
     },
     {
       "cliente": "ITAMBÉ",
@@ -101,12 +101,20 @@
   ],
   "por_produto": [
     {
+      "produto": "PETRÓLEO",
+      "prog": 2,
+      "carr": 2,
+      "falta": 0,
+      "tn_prev": 47385.25,
+      "tn_carr": 47385.25
+    },
+    {
       "produto": "COQUE",
       "prog": 26,
-      "carr": 20,
-      "falta": 6,
-      "tn_prev": 1067.86,
-      "tn_carr": 799.26
+      "carr": 21,
+      "falta": 5,
+      "tn_prev": 1067.56,
+      "tn_carr": 846.12
     },
     {
       "produto": "Trindade",
@@ -118,18 +126,18 @@
     },
     {
       "produto": "TÉRMICO",
-      "prog": 9,
-      "carr": 5,
-      "falta": 4,
-      "tn_prev": 348.0,
-      "tn_carr": 205.93
+      "prog": 10,
+      "carr": 7,
+      "falta": 3,
+      "tn_prev": 386.0,
+      "tn_carr": 299.2
     },
     {
       "produto": "Sinter Feed",
-      "prog": 7,
+      "prog": 6,
       "carr": 4,
-      "falta": 3,
-      "tn_prev": 260.74,
+      "falta": 2,
+      "tn_prev": 222.74,
       "tn_carr": 146.74
     },
     {
@@ -139,17 +147,30 @@
       "falta": 0,
       "tn_prev": 195.77,
       "tn_carr": 195.77
-    },
-    {
-      "produto": "PETRÓLEO",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 100.0,
-      "tn_carr": 0.0
     }
   ],
   "lotes": [
+    {
+      "lote": "PETRORECONCAVO - PETROLEO - GUAMARE",
+      "cliente": "PETRORECONCAVO",
+      "produto": "PETRÓLEO",
+      "prog": 2,
+      "carr": 2,
+      "falta": 0,
+      "tn_prev": 47385.251,
+      "tn_carr": 47385.251,
+      "transportadoras": [
+        {
+          "nome": "MINAS TRADING (RN)",
+          "cnpj": "05456420001091",
+          "prog": 2,
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 47385.251,
+          "tn_carr": 47385.251
+        }
+      ]
+    },
     {
       "lote": "CIM. LIZ - COQUE MTE- OLGA - PILHA 61- SUBCONTRATAÇÃO",
       "cliente": "CIM. LIZ",
@@ -223,11 +244,11 @@
       "lote": "BRASKEM - TÉRMICO MV TI DAWN - PILHA 94",
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
-      "prog": 7,
-      "carr": 4,
-      "falta": 3,
-      "tn_prev": 262.0,
-      "tn_carr": 167.51,
+      "prog": 8,
+      "carr": 6,
+      "falta": 2,
+      "tn_prev": 300.0,
+      "tn_carr": 260.78,
       "transportadoras": [
         {
           "nome": "MR LOG (SC)",
@@ -242,10 +263,10 @@
           "nome": "FRATELLI (SC)",
           "cnpj": "10989401000170",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
+          "carr": 2,
+          "falta": 0,
           "tn_prev": 94.0,
-          "tn_carr": 0.0
+          "tn_carr": 93.27
         },
         {
           "nome": "CANEVER (SC)",
@@ -259,10 +280,10 @@
         {
           "nome": "ATR MINHOCAO",
           "cnpj": "66866968000103",
-          "prog": 1,
+          "prog": 2,
           "carr": 1,
-          "falta": 0,
-          "tn_prev": 0.0,
+          "falta": 1,
+          "tn_prev": 38.0,
           "tn_carr": 37.62
         }
       ]
@@ -271,10 +292,10 @@
       "lote": "TRINDADE MINERAÇÃO - SINTER FEED - BARAO COCAIS/MG",
       "cliente": "TRINDADE MINERAÇÃO",
       "produto": "Sinter Feed",
-      "prog": 7,
+      "prog": 6,
       "carr": 4,
-      "falta": 3,
-      "tn_prev": 260.74,
+      "falta": 2,
+      "tn_prev": 222.74,
       "tn_carr": 146.74,
       "transportadoras": [
         {
@@ -289,10 +310,10 @@
         {
           "nome": "MRX TRANSP. (MG)",
           "cnpj": "26586645000141",
-          "prog": 4,
+          "prog": 3,
           "carr": 1,
-          "falta": 3,
-          "tn_prev": 152.59,
+          "falta": 2,
+          "tn_prev": 114.59,
           "tn_carr": 38.59
         }
       ]
@@ -383,10 +404,10 @@
       "cliente": "DESCARGA",
       "produto": "COQUE",
       "prog": 3,
-      "carr": 0,
-      "falta": 3,
-      "tn_prev": 130.6,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 2,
+      "tn_prev": 130.3,
+      "tn_carr": 46.86,
       "transportadoras": [
         {
           "nome": "EXPRESSO ROTA LIVRE LTDA - RJ-Filial",
@@ -401,31 +422,10 @@
           "nome": "EMPREENDIMENTOS RODEIRO S.A.",
           "cnpj": "26178616000302",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 94.74,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "PETRORECONCAVO - PETROLEO - GUAMARE",
-      "cliente": "PETRORECONCAVO",
-      "produto": "PETRÓLEO",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 100.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "MINAS TRADING (RN)",
-          "cnpj": "05456420001091",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 100.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 94.44,
+          "tn_carr": 46.86
         }
       ]
     },

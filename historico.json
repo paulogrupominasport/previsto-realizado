@@ -9231,16 +9231,22 @@
     }
   },
   "2026-12-18": {
-    "gerado_em": "2026-12-18T15:00:13",
-    "atualizado_em": "2026-12-18T18:05:27",
+    "gerado_em": "2026-12-18T15:51:27",
+    "atualizado_em": "2026-12-18T18:55:31",
     "totais": {
       "prog": 61,
-      "carr": 46,
-      "falta": 15,
-      "tn_prev": 2436.26,
-      "tn_carr": 1811.59
+      "carr": 51,
+      "falta": 10,
+      "tn_prev": 49721.21,
+      "tn_carr": 49336.97
     },
     "por_cliente": {
+      "PETRORECONCAVO": {
+        "prog": 2,
+        "carr": 2,
+        "tn_prev": 47385.25,
+        "tn_carr": 47385.25
+      },
       "CIM. LIZ": {
         "prog": 12,
         "carr": 12,
@@ -9254,15 +9260,15 @@
         "tn_carr": 463.89
       },
       "BRASKEM": {
-        "prog": 9,
-        "carr": 5,
-        "tn_prev": 348.0,
-        "tn_carr": 205.93
+        "prog": 10,
+        "carr": 7,
+        "tn_prev": 386.0,
+        "tn_carr": 299.2
       },
       "TRINDADE MINERAÇÃO": {
-        "prog": 7,
+        "prog": 6,
         "carr": 4,
-        "tn_prev": 260.74,
+        "tn_prev": 222.74,
         "tn_carr": 146.74
       },
       "CIM LIZ": {
@@ -9285,15 +9291,9 @@
       },
       "DESCARGA": {
         "prog": 3,
-        "carr": 0,
-        "tn_prev": 130.6,
-        "tn_carr": 0.0
-      },
-      "PETRORECONCAVO": {
-        "prog": 2,
-        "carr": 0,
-        "tn_prev": 100.0,
-        "tn_carr": 0.0
+        "carr": 1,
+        "tn_prev": 130.3,
+        "tn_carr": 46.86
       },
       "ITAMBÉ": {
         "prog": 2,
@@ -9309,11 +9309,17 @@
       }
     },
     "por_produto": {
+      "PETRÓLEO": {
+        "prog": 2,
+        "carr": 2,
+        "tn_prev": 47385.25,
+        "tn_carr": 47385.25
+      },
       "COQUE": {
         "prog": 26,
-        "carr": 20,
-        "tn_prev": 1067.86,
-        "tn_carr": 799.26
+        "carr": 21,
+        "tn_prev": 1067.56,
+        "tn_carr": 846.12
       },
       "Trindade": {
         "prog": 12,
@@ -9322,15 +9328,15 @@
         "tn_carr": 463.89
       },
       "TÉRMICO": {
-        "prog": 9,
-        "carr": 5,
-        "tn_prev": 348.0,
-        "tn_carr": 205.93
+        "prog": 10,
+        "carr": 7,
+        "tn_prev": 386.0,
+        "tn_carr": 299.2
       },
       "Sinter Feed": {
-        "prog": 7,
+        "prog": 6,
         "carr": 4,
-        "tn_prev": 260.74,
+        "tn_prev": 222.74,
         "tn_carr": 146.74
       },
       "CARVÃO": {
@@ -9338,12 +9344,6 @@
         "carr": 5,
         "tn_prev": 195.77,
         "tn_carr": 195.77
-      },
-      "PETRÓLEO": {
-        "prog": 2,
-        "carr": 0,
-        "tn_prev": 100.0,
-        "tn_carr": 0.0
       }
     }
   }
