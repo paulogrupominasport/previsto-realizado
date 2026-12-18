@@ -1,13 +1,13 @@
 {
   "data_relatorio": "18/12/2026",
-  "gerado_em": "2026-12-18T17:00:17",
-  "atualizado_em": "2026-12-18T20:05:32",
+  "gerado_em": "2026-12-18T18:00:14",
+  "atualizado_em": "2026-12-18T21:05:29",
   "totais": {
-    "prog": 63,
-    "carr": 57,
-    "falta": 6,
-    "tn_prev": 49754.73,
-    "tn_carr": 49564.58
+    "prog": 66,
+    "carr": 62,
+    "falta": 4,
+    "tn_prev": 49843.91,
+    "tn_carr": 49797.46
   },
   "por_cliente": [
     {
@@ -37,10 +37,18 @@
     {
       "cliente": "BRASKEM",
       "prog": 10,
-      "carr": 9,
-      "falta": 1,
+      "carr": 10,
+      "falta": 0,
       "tn_prev": 339.0,
-      "tn_carr": 382.43
+      "tn_carr": 430.13
+    },
+    {
+      "cliente": "CSN V. RED",
+      "prog": 6,
+      "carr": 6,
+      "falta": 0,
+      "tn_prev": 279.3,
+      "tn_carr": 279.3
     },
     {
       "cliente": "TRINDADE MINERAÇÃO",
@@ -59,14 +67,6 @@
       "tn_carr": 195.77
     },
     {
-      "cliente": "CSN V. RED",
-      "prog": 4,
-      "carr": 2,
-      "falta": 2,
-      "tn_prev": 190.12,
-      "tn_carr": 94.12
-    },
-    {
       "cliente": "SUPREMO",
       "prog": 4,
       "carr": 3,
@@ -76,9 +76,9 @@
     },
     {
       "cliente": "DESCARGA",
-      "prog": 3,
+      "prog": 4,
       "carr": 2,
-      "falta": 1,
+      "falta": 2,
       "tn_prev": 130.04,
       "tn_carr": 82.46
     },
@@ -110,11 +110,11 @@
     },
     {
       "produto": "COQUE",
-      "prog": 27,
-      "carr": 22,
-      "falta": 5,
-      "tn_prev": 1115.3,
-      "tn_carr": 881.72
+      "prog": 30,
+      "carr": 26,
+      "falta": 4,
+      "tn_prev": 1204.48,
+      "tn_carr": 1066.9
     },
     {
       "produto": "Trindade",
@@ -127,10 +127,10 @@
     {
       "produto": "TÉRMICO",
       "prog": 10,
-      "carr": 9,
-      "falta": 1,
+      "carr": 10,
+      "falta": 0,
       "tn_prev": 339.0,
-      "tn_carr": 382.43
+      "tn_carr": 430.13
     },
     {
       "produto": "Sinter Feed",
@@ -241,6 +241,27 @@
       ]
     },
     {
+      "lote": "CSN V. RED- COQUE METALURGICO - MINAS PORT",
+      "cliente": "CSN V. RED",
+      "produto": "COQUE",
+      "prog": 6,
+      "carr": 6,
+      "falta": 0,
+      "tn_prev": 279.3,
+      "tn_carr": 279.3,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 6,
+          "carr": 6,
+          "falta": 0,
+          "tn_prev": 279.3,
+          "tn_carr": 279.3
+        }
+      ]
+    },
+    {
       "lote": "TRINDADE MINERAÇÃO - SINTER FEED - BARAO COCAIS/MG",
       "cliente": "TRINDADE MINERAÇÃO",
       "produto": "Sinter Feed",
@@ -275,10 +296,10 @@
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
       "prog": 8,
-      "carr": 7,
-      "falta": 1,
+      "carr": 8,
+      "falta": 0,
       "tn_prev": 253.0,
-      "tn_carr": 297.81,
+      "tn_carr": 345.51,
       "transportadoras": [
         {
           "nome": "MR LOG (SC)",
@@ -311,10 +332,10 @@
           "nome": "ATR MINHOCAO",
           "cnpj": "66866968000103",
           "prog": 2,
-          "carr": 1,
-          "falta": 1,
+          "carr": 2,
+          "falta": 0,
           "tn_prev": 38.0,
-          "tn_carr": 37.62
+          "tn_carr": 85.32
         }
       ]
     },
@@ -336,27 +357,6 @@
           "falta": 0,
           "tn_prev": 195.77,
           "tn_carr": 195.77
-        }
-      ]
-    },
-    {
-      "lote": "CSN V. RED- COQUE METALURGICO - MINAS PORT",
-      "cliente": "CSN V. RED",
-      "produto": "COQUE",
-      "prog": 4,
-      "carr": 2,
-      "falta": 2,
-      "tn_prev": 190.12,
-      "tn_carr": 94.12,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 4,
-          "carr": 2,
-          "falta": 2,
-          "tn_prev": 190.12,
-          "tn_carr": 94.12
         }
       ]
     },
@@ -403,9 +403,9 @@
       "lote": "DESCARGA - COQUE METALURGICO - CSN V. RED",
       "cliente": "DESCARGA",
       "produto": "COQUE",
-      "prog": 3,
+      "prog": 4,
       "carr": 2,
-      "falta": 1,
+      "falta": 2,
       "tn_prev": 130.04,
       "tn_carr": 82.46,
       "transportadoras": [
@@ -417,6 +417,15 @@
           "falta": 0,
           "tn_prev": 35.6,
           "tn_carr": 35.6
+        },
+        {
+          "nome": "EMPREENDIMENTOS RODEIRO S/A",
+          "cnpj": "26178616000302",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 0.0,
+          "tn_carr": 0.0
         },
         {
           "nome": "EMPREENDIMENTOS RODEIRO S.A.",
