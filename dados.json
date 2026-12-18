@@ -1,13 +1,13 @@
 {
   "data_relatorio": "18/12/2026",
-  "gerado_em": "2026-12-18T16:00:19",
-  "atualizado_em": "2026-12-18T19:05:27",
+  "gerado_em": "2026-12-18T17:00:17",
+  "atualizado_em": "2026-12-18T20:05:32",
   "totais": {
-    "prog": 61,
-    "carr": 51,
-    "falta": 10,
-    "tn_prev": 49721.21,
-    "tn_carr": 49336.97
+    "prog": 63,
+    "carr": 57,
+    "falta": 6,
+    "tn_prev": 49754.73,
+    "tn_carr": 49564.58
   },
   "por_cliente": [
     {
@@ -37,18 +37,18 @@
     {
       "cliente": "BRASKEM",
       "prog": 10,
-      "carr": 7,
-      "falta": 3,
-      "tn_prev": 386.0,
-      "tn_carr": 299.2
+      "carr": 9,
+      "falta": 1,
+      "tn_prev": 339.0,
+      "tn_carr": 382.43
     },
     {
       "cliente": "TRINDADE MINERAÇÃO",
-      "prog": 6,
-      "carr": 4,
-      "falta": 2,
-      "tn_prev": 222.74,
-      "tn_carr": 146.74
+      "prog": 7,
+      "carr": 7,
+      "falta": 0,
+      "tn_prev": 255.52,
+      "tn_carr": 255.52
     },
     {
       "cliente": "CIM LIZ",
@@ -77,10 +77,18 @@
     {
       "cliente": "DESCARGA",
       "prog": 3,
+      "carr": 2,
+      "falta": 1,
+      "tn_prev": 130.04,
+      "tn_carr": 82.46
+    },
+    {
+      "cliente": "CAL CRUZEIRO (CÓRREGO FUNDO)",
+      "prog": 2,
       "carr": 1,
-      "falta": 2,
-      "tn_prev": 130.3,
-      "tn_carr": 46.86
+      "falta": 1,
+      "tn_prev": 83.14,
+      "tn_carr": 35.14
     },
     {
       "cliente": "ITAMBÉ",
@@ -89,14 +97,6 @@
       "falta": 0,
       "tn_prev": 72.58,
       "tn_carr": 72.58
-    },
-    {
-      "cliente": "CAL CRUZEIRO (CÓRREGO FUNDO)",
-      "prog": 1,
-      "carr": 1,
-      "falta": 0,
-      "tn_prev": 35.14,
-      "tn_carr": 35.14
     }
   ],
   "por_produto": [
@@ -110,11 +110,11 @@
     },
     {
       "produto": "COQUE",
-      "prog": 26,
-      "carr": 21,
+      "prog": 27,
+      "carr": 22,
       "falta": 5,
-      "tn_prev": 1067.56,
-      "tn_carr": 846.12
+      "tn_prev": 1115.3,
+      "tn_carr": 881.72
     },
     {
       "produto": "Trindade",
@@ -127,18 +127,18 @@
     {
       "produto": "TÉRMICO",
       "prog": 10,
-      "carr": 7,
-      "falta": 3,
-      "tn_prev": 386.0,
-      "tn_carr": 299.2
+      "carr": 9,
+      "falta": 1,
+      "tn_prev": 339.0,
+      "tn_carr": 382.43
     },
     {
       "produto": "Sinter Feed",
-      "prog": 6,
-      "carr": 4,
-      "falta": 2,
-      "tn_prev": 222.74,
-      "tn_carr": 146.74
+      "prog": 7,
+      "carr": 7,
+      "falta": 0,
+      "tn_prev": 255.52,
+      "tn_carr": 255.52
     },
     {
       "produto": "CARVÃO",
@@ -241,23 +241,53 @@
       ]
     },
     {
+      "lote": "TRINDADE MINERAÇÃO - SINTER FEED - BARAO COCAIS/MG",
+      "cliente": "TRINDADE MINERAÇÃO",
+      "produto": "Sinter Feed",
+      "prog": 7,
+      "carr": 7,
+      "falta": 0,
+      "tn_prev": 255.52,
+      "tn_carr": 255.52,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (MG)",
+          "cnpj": "26178616000140",
+          "prog": 4,
+          "carr": 4,
+          "falta": 0,
+          "tn_prev": 141.37,
+          "tn_carr": 141.37
+        },
+        {
+          "nome": "MRX TRANSP. (MG)",
+          "cnpj": "26586645000141",
+          "prog": 3,
+          "carr": 3,
+          "falta": 0,
+          "tn_prev": 114.15,
+          "tn_carr": 114.15
+        }
+      ]
+    },
+    {
       "lote": "BRASKEM - TÉRMICO MV TI DAWN - PILHA 94",
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
       "prog": 8,
-      "carr": 6,
-      "falta": 2,
-      "tn_prev": 300.0,
-      "tn_carr": 260.78,
+      "carr": 7,
+      "falta": 1,
+      "tn_prev": 253.0,
+      "tn_carr": 297.81,
       "transportadoras": [
         {
           "nome": "MR LOG (SC)",
           "cnpj": "58324544000199",
           "prog": 2,
-          "carr": 1,
-          "falta": 1,
+          "carr": 2,
+          "falta": 0,
           "tn_prev": 72.0,
-          "tn_carr": 36.46
+          "tn_carr": 73.49
         },
         {
           "nome": "FRATELLI (SC)",
@@ -265,7 +295,7 @@
           "prog": 2,
           "carr": 2,
           "falta": 0,
-          "tn_prev": 94.0,
+          "tn_prev": 47.0,
           "tn_carr": 93.27
         },
         {
@@ -285,36 +315,6 @@
           "falta": 1,
           "tn_prev": 38.0,
           "tn_carr": 37.62
-        }
-      ]
-    },
-    {
-      "lote": "TRINDADE MINERAÇÃO - SINTER FEED - BARAO COCAIS/MG",
-      "cliente": "TRINDADE MINERAÇÃO",
-      "produto": "Sinter Feed",
-      "prog": 6,
-      "carr": 4,
-      "falta": 2,
-      "tn_prev": 222.74,
-      "tn_carr": 146.74,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (MG)",
-          "cnpj": "26178616000140",
-          "prog": 3,
-          "carr": 3,
-          "falta": 0,
-          "tn_prev": 108.15,
-          "tn_carr": 108.15
-        },
-        {
-          "nome": "MRX TRANSP. (MG)",
-          "cnpj": "26586645000141",
-          "prog": 3,
-          "carr": 1,
-          "falta": 2,
-          "tn_prev": 114.59,
-          "tn_carr": 38.59
         }
       ]
     },
@@ -404,19 +404,19 @@
       "cliente": "DESCARGA",
       "produto": "COQUE",
       "prog": 3,
-      "carr": 1,
-      "falta": 2,
-      "tn_prev": 130.3,
-      "tn_carr": 46.86,
+      "carr": 2,
+      "falta": 1,
+      "tn_prev": 130.04,
+      "tn_carr": 82.46,
       "transportadoras": [
         {
           "nome": "EXPRESSO ROTA LIVRE LTDA - RJ-Filial",
           "cnpj": "26240904000269",
           "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 35.86,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 35.6,
+          "tn_carr": 35.6
         },
         {
           "nome": "EMPREENDIMENTOS RODEIRO S.A.",
@@ -434,19 +434,40 @@
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
       "prog": 2,
-      "carr": 1,
-      "falta": 1,
+      "carr": 2,
+      "falta": 0,
       "tn_prev": 86.0,
-      "tn_carr": 38.42,
+      "tn_carr": 84.62,
       "transportadoras": [
         {
           "nome": "ICOOLTRAN (SC)",
           "cnpj": "23839841000192",
           "prog": 2,
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 86.0,
+          "tn_carr": 84.62
+        }
+      ]
+    },
+    {
+      "lote": "CAL CRUZEIRO (CÓRREGO FUNDO) - COQUE VERDE - ST OLGA- PILHA 61",
+      "cliente": "CAL CRUZEIRO (CÓRREGO FUNDO)",
+      "produto": "COQUE",
+      "prog": 2,
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 83.14,
+      "tn_carr": 35.14,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 2,
           "carr": 1,
           "falta": 1,
-          "tn_prev": 86.0,
-          "tn_carr": 38.42
+          "tn_prev": 83.14,
+          "tn_carr": 35.14
         }
       ]
     },
@@ -468,27 +489,6 @@
           "falta": 0,
           "tn_prev": 72.58,
           "tn_carr": 72.58
-        }
-      ]
-    },
-    {
-      "lote": "CAL CRUZEIRO (CÓRREGO FUNDO) - COQUE VERDE - ST OLGA- PILHA 61",
-      "cliente": "CAL CRUZEIRO (CÓRREGO FUNDO)",
-      "produto": "COQUE",
-      "prog": 1,
-      "carr": 1,
-      "falta": 0,
-      "tn_prev": 35.14,
-      "tn_carr": 35.14,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 1,
-          "carr": 1,
-          "falta": 0,
-          "tn_prev": 35.14,
-          "tn_carr": 35.14
         }
       ]
     }
