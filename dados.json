@@ -1,30 +1,30 @@
 {
   "data_relatorio": "18/12/2026",
-  "gerado_em": "2026-12-18T14:00:16",
-  "atualizado_em": "2026-12-18T17:05:47",
+  "gerado_em": "2026-12-18T15:00:13",
+  "atualizado_em": "2026-12-18T18:05:27",
   "totais": {
-    "prog": 60,
-    "carr": 41,
-    "falta": 19,
-    "tn_prev": 2383.12,
-    "tn_carr": 1609.03
+    "prog": 61,
+    "carr": 46,
+    "falta": 15,
+    "tn_prev": 2436.26,
+    "tn_carr": 1811.59
   },
   "por_cliente": [
     {
       "cliente": "CIM. LIZ",
       "prog": 12,
-      "carr": 9,
-      "falta": 3,
-      "tn_prev": 470.83,
-      "tn_carr": 354.83
+      "carr": 12,
+      "falta": 0,
+      "tn_prev": 482.26,
+      "tn_carr": 482.26
     },
     {
       "cliente": "DESCARGA MINÉRIO",
       "prog": 12,
-      "carr": 10,
-      "falta": 2,
-      "tn_prev": 464.18,
-      "tn_carr": 388.76
+      "carr": 12,
+      "falta": 0,
+      "tn_prev": 463.89,
+      "tn_carr": 463.89
     },
     {
       "cliente": "BRASKEM",
@@ -59,20 +59,20 @@
       "tn_carr": 94.12
     },
     {
+      "cliente": "SUPREMO",
+      "prog": 4,
+      "carr": 3,
+      "falta": 1,
+      "tn_prev": 157.16,
+      "tn_carr": 115.16
+    },
+    {
       "cliente": "DESCARGA",
       "prog": 3,
       "carr": 0,
       "falta": 3,
       "tn_prev": 130.6,
       "tn_carr": 0.0
-    },
-    {
-      "cliente": "SUPREMO",
-      "prog": 3,
-      "carr": 3,
-      "falta": 0,
-      "tn_prev": 115.16,
-      "tn_carr": 115.16
     },
     {
       "cliente": "PETRORECONCAVO",
@@ -102,19 +102,19 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 25,
-      "carr": 17,
-      "falta": 8,
-      "tn_prev": 1014.43,
-      "tn_carr": 671.83
+      "prog": 26,
+      "carr": 20,
+      "falta": 6,
+      "tn_prev": 1067.86,
+      "tn_carr": 799.26
     },
     {
       "produto": "Trindade",
       "prog": 12,
-      "carr": 10,
-      "falta": 2,
-      "tn_prev": 464.18,
-      "tn_carr": 388.76
+      "carr": 12,
+      "falta": 0,
+      "tn_prev": 463.89,
+      "tn_carr": 463.89
     },
     {
       "produto": "TÉRMICO",
@@ -155,28 +155,28 @@
       "cliente": "CIM. LIZ",
       "produto": "COQUE",
       "prog": 12,
-      "carr": 9,
-      "falta": 3,
-      "tn_prev": 470.83,
-      "tn_carr": 354.83,
+      "carr": 12,
+      "falta": 0,
+      "tn_prev": 482.26,
+      "tn_carr": 482.26,
       "transportadoras": [
         {
           "nome": "RODEIRO (RJ)",
           "cnpj": "26178616000302",
           "prog": 2,
-          "carr": 1,
-          "falta": 1,
-          "tn_prev": 88.39,
-          "tn_carr": 48.39
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 96.67,
+          "tn_carr": 96.67
         },
         {
           "nome": "MRX TRANSP. (RJ)",
           "cnpj": "26586645000222",
           "prog": 6,
-          "carr": 4,
-          "falta": 2,
-          "tn_prev": 233.61,
-          "tn_carr": 157.61
+          "carr": 6,
+          "falta": 0,
+          "tn_prev": 236.76,
+          "tn_carr": 236.76
         },
         {
           "nome": "D GRANEL (RJ)",
@@ -194,28 +194,28 @@
       "cliente": "DESCARGA MINÉRIO",
       "produto": "Trindade",
       "prog": 12,
-      "carr": 10,
-      "falta": 2,
-      "tn_prev": 464.18,
-      "tn_carr": 388.76,
+      "carr": 12,
+      "falta": 0,
+      "tn_prev": 463.89,
+      "tn_carr": 463.89,
       "transportadoras": [
         {
           "nome": "MRX TRANSPORTES LTDA ME",
           "cnpj": "26586645000141",
           "prog": 10,
-          "carr": 9,
-          "falta": 1,
-          "tn_prev": 392.44,
-          "tn_carr": 352.11
+          "carr": 10,
+          "falta": 0,
+          "tn_prev": 392.42,
+          "tn_carr": 392.42
         },
         {
           "nome": "EMPREENDIMENTOS RODEIRO S/A",
           "cnpj": "26178616000140",
           "prog": 2,
-          "carr": 1,
-          "falta": 1,
-          "tn_prev": 71.74,
-          "tn_carr": 36.65
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 71.47,
+          "tn_carr": 71.47
         }
       ]
     },
@@ -340,6 +340,45 @@
       ]
     },
     {
+      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
+      "cliente": "SUPREMO",
+      "produto": "COQUE",
+      "prog": 4,
+      "carr": 3,
+      "falta": 1,
+      "tn_prev": 157.16,
+      "tn_carr": 115.16,
+      "transportadoras": [
+        {
+          "nome": "PARAISO TRANSP. DE FERTILIZANTES",
+          "cnpj": "15058185000162",
+          "prog": 2,
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 80.6,
+          "tn_carr": 38.6
+        },
+        {
+          "nome": "PAGANI (SC)",
+          "cnpj": "26291836000186",
+          "prog": 1,
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 37.42,
+          "tn_carr": 37.42
+        },
+        {
+          "nome": "GWM LOGISTICA INTEGRADA LTDA",
+          "cnpj": "34462809000408",
+          "prog": 1,
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 39.14,
+          "tn_carr": 39.14
+        }
+      ]
+    },
+    {
       "lote": "DESCARGA - COQUE METALURGICO - CSN V. RED",
       "cliente": "DESCARGA",
       "produto": "COQUE",
@@ -366,45 +405,6 @@
           "falta": 2,
           "tn_prev": 94.74,
           "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
-      "cliente": "SUPREMO",
-      "produto": "COQUE",
-      "prog": 3,
-      "carr": 3,
-      "falta": 0,
-      "tn_prev": 115.16,
-      "tn_carr": 115.16,
-      "transportadoras": [
-        {
-          "nome": "PARAISO TRANSP. DE FERTILIZANTES",
-          "cnpj": "15058185000162",
-          "prog": 1,
-          "carr": 1,
-          "falta": 0,
-          "tn_prev": 38.6,
-          "tn_carr": 38.6
-        },
-        {
-          "nome": "PAGANI (SC)",
-          "cnpj": "26291836000186",
-          "prog": 1,
-          "carr": 1,
-          "falta": 0,
-          "tn_prev": 37.42,
-          "tn_carr": 37.42
-        },
-        {
-          "nome": "GWM LOGISTICA INTEGRADA LTDA",
-          "cnpj": "34462809000408",
-          "prog": 1,
-          "carr": 1,
-          "falta": 0,
-          "tn_prev": 39.14,
-          "tn_carr": 39.14
         }
       ]
     },
