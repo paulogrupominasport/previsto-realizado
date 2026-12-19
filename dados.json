@@ -1,22 +1,30 @@
 {
   "data_relatorio": "19/12/2026",
-  "gerado_em": "2026-12-19T09:29:17",
-  "atualizado_em": "2026-12-19T12:30:30",
+  "gerado_em": "2026-12-19T10:00:07",
+  "atualizado_em": "2026-12-19T13:05:44",
   "totais": {
-    "prog": 34,
-    "carr": 9,
-    "falta": 25,
-    "tn_prev": 1291.49,
-    "tn_carr": 361.34
+    "prog": 35,
+    "carr": 12,
+    "falta": 23,
+    "tn_prev": 1327.8,
+    "tn_carr": 479.12
   },
   "por_cliente": [
     {
       "cliente": "DESCARGA MINÉRIO",
       "prog": 7,
+      "carr": 4,
+      "falta": 3,
+      "tn_prev": 259.44,
+      "tn_carr": 147.74
+    },
+    {
+      "cliente": "SUPREMO",
+      "prog": 6,
       "carr": 2,
-      "falta": 5,
-      "tn_prev": 259.56,
-      "tn_carr": 75.85
+      "falta": 4,
+      "tn_prev": 229.77,
+      "tn_carr": 78.77
     },
     {
       "cliente": "CIM LIZ",
@@ -33,14 +41,6 @@
       "falta": 2,
       "tn_prev": 195.97,
       "tn_carr": 122.97
-    },
-    {
-      "cliente": "SUPREMO",
-      "prog": 5,
-      "carr": 2,
-      "falta": 3,
-      "tn_prev": 192.77,
-      "tn_carr": 78.77
     },
     {
       "cliente": "CAL CRUZEIRO (CÓRREGO FUNDO)",
@@ -61,10 +61,10 @@
     {
       "cliente": "DESCARGA",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 93.44,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 92.87,
+      "tn_carr": 45.89
     },
     {
       "cliente": "ITAMBÉ",
@@ -86,19 +86,19 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 17,
-      "carr": 7,
+      "prog": 18,
+      "carr": 8,
       "falta": 10,
-      "tn_prev": 671.93,
-      "tn_carr": 285.49
+      "tn_prev": 708.36,
+      "tn_carr": 331.38
     },
     {
       "produto": "Trindade",
       "prog": 7,
-      "carr": 2,
-      "falta": 5,
-      "tn_prev": 259.56,
-      "tn_carr": 75.85
+      "carr": 4,
+      "falta": 3,
+      "tn_prev": 259.44,
+      "tn_carr": 147.74
     },
     {
       "produto": "CARVÃO",
@@ -131,10 +131,10 @@
       "cliente": "DESCARGA MINÉRIO",
       "produto": "Trindade",
       "prog": 7,
-      "carr": 2,
-      "falta": 5,
-      "tn_prev": 259.56,
-      "tn_carr": 75.85,
+      "carr": 4,
+      "falta": 3,
+      "tn_prev": 259.44,
+      "tn_carr": 147.74,
       "transportadoras": [
         {
           "nome": "MRX TRANSPORTES LTDA ME",
@@ -149,9 +149,48 @@
           "nome": "EMPREENDIMENTOS RODEIRO S/A",
           "cnpj": "26178616000140",
           "prog": 3,
+          "carr": 2,
+          "falta": 1,
+          "tn_prev": 108.03,
+          "tn_carr": 71.89
+        }
+      ]
+    },
+    {
+      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
+      "cliente": "SUPREMO",
+      "produto": "COQUE",
+      "prog": 6,
+      "carr": 2,
+      "falta": 4,
+      "tn_prev": 229.77,
+      "tn_carr": 78.77,
+      "transportadoras": [
+        {
+          "nome": "PARAISO TRANSP. DE FERTILIZANTES",
+          "cnpj": "15058185000162",
+          "prog": 2,
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 78.77,
+          "tn_carr": 78.77
+        },
+        {
+          "nome": "PAGANI (SC)",
+          "cnpj": "26291836000186",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 37.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "ICOOLTRAN (SC)",
+          "cnpj": "23839841000192",
+          "prog": 3,
           "carr": 0,
           "falta": 3,
-          "tn_prev": 108.15,
+          "tn_prev": 114.0,
           "tn_carr": 0.0
         }
       ]
@@ -217,36 +256,6 @@
       ]
     },
     {
-      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
-      "cliente": "SUPREMO",
-      "produto": "COQUE",
-      "prog": 5,
-      "carr": 2,
-      "falta": 3,
-      "tn_prev": 192.77,
-      "tn_carr": 78.77,
-      "transportadoras": [
-        {
-          "nome": "PARAISO TRANSP. DE FERTILIZANTES",
-          "cnpj": "15058185000162",
-          "prog": 2,
-          "carr": 2,
-          "falta": 0,
-          "tn_prev": 78.77,
-          "tn_carr": 78.77
-        },
-        {
-          "nome": "ICOOLTRAN (SC)",
-          "cnpj": "23839841000192",
-          "prog": 3,
-          "carr": 0,
-          "falta": 3,
-          "tn_prev": 114.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
       "lote": "CAL CRUZEIRO (CÓRREGO FUNDO) - COQUE VERDE - ST OLGA- PILHA 61",
       "cliente": "CAL CRUZEIRO (CÓRREGO FUNDO)",
       "produto": "COQUE",
@@ -293,19 +302,19 @@
       "cliente": "DESCARGA",
       "produto": "COQUE",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 93.44,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 92.87,
+      "tn_carr": 45.89,
       "transportadoras": [
         {
           "nome": "EMPREENDIMENTOS RODEIRO S.A.",
           "cnpj": "26178616000302",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 93.44,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 92.87,
+          "tn_carr": 45.89
         }
       ]
     },
