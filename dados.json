@@ -1,13 +1,13 @@
 {
   "data_relatorio": "19/12/2026",
-  "gerado_em": "2026-12-19T08:00:06",
-  "atualizado_em": "2026-12-19T11:05:29",
+  "gerado_em": "2026-12-19T09:00:15",
+  "atualizado_em": "2026-12-19T12:05:29",
   "totais": {
-    "prog": 28,
-    "carr": 1,
-    "falta": 27,
-    "tn_prev": 1080.94,
-    "tn_carr": 35.38
+    "prog": 32,
+    "carr": 4,
+    "falta": 28,
+    "tn_prev": 1229.1,
+    "tn_carr": 161.54
   },
   "por_cliente": [
     {
@@ -19,19 +19,35 @@
       "tn_carr": 0.0
     },
     {
+      "cliente": "CIM. LIZ",
+      "prog": 5,
+      "carr": 1,
+      "falta": 4,
+      "tn_prev": 193.39,
+      "tn_carr": 47.39
+    },
+    {
       "cliente": "SUPREMO",
+      "prog": 5,
+      "carr": 2,
+      "falta": 3,
+      "tn_prev": 192.77,
+      "tn_carr": 78.77
+    },
+    {
+      "cliente": "CIM LIZ",
       "prog": 5,
       "carr": 0,
       "falta": 5,
-      "tn_prev": 190.0,
+      "tn_prev": 166.0,
       "tn_carr": 0.0
     },
     {
-      "cliente": "CIM. LIZ",
-      "prog": 5,
+      "cliente": "CAL CRUZEIRO (CÓRREGO FUNDO)",
+      "prog": 3,
       "carr": 0,
-      "falta": 5,
-      "tn_prev": 186.0,
+      "falta": 3,
+      "tn_prev": 118.0,
       "tn_carr": 0.0
     },
     {
@@ -51,28 +67,12 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "CIM LIZ",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 76.0,
-      "tn_carr": 0.0
-    },
-    {
       "cliente": "ITAMBÉ",
       "prog": 2,
       "carr": 1,
       "falta": 1,
       "tn_prev": 71.38,
       "tn_carr": 35.38
-    },
-    {
-      "cliente": "CAL CRUZEIRO (CÓRREGO FUNDO)",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 70.0,
-      "tn_carr": 0.0
     },
     {
       "cliente": "TRINDADE MINERAÇÃO",
@@ -86,11 +86,11 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 16,
-      "carr": 1,
-      "falta": 15,
-      "tn_prev": 610.82,
-      "tn_carr": 35.38
+      "prog": 17,
+      "carr": 4,
+      "falta": 13,
+      "tn_prev": 668.98,
+      "tn_carr": 161.54
     },
     {
       "produto": "Trindade",
@@ -101,19 +101,19 @@
       "tn_carr": 0.0
     },
     {
+      "produto": "CARVÃO",
+      "prog": 5,
+      "carr": 0,
+      "falta": 5,
+      "tn_prev": 166.0,
+      "tn_carr": 0.0
+    },
+    {
       "produto": "PETRÓLEO",
       "prog": 2,
       "carr": 0,
       "falta": 2,
       "tn_prev": 96.0,
-      "tn_carr": 0.0
-    },
-    {
-      "produto": "CARVÃO",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 76.0,
       "tn_carr": 0.0
     },
     {
@@ -157,23 +157,53 @@
       ]
     },
     {
-      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
-      "cliente": "SUPREMO",
+      "lote": "CIM. LIZ - COQUE MTE- OLGA - PILHA 61- SUBCONTRATAÇÃO",
+      "cliente": "CIM. LIZ",
       "produto": "COQUE",
       "prog": 5,
-      "carr": 0,
-      "falta": 5,
-      "tn_prev": 190.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 4,
+      "tn_prev": 193.39,
+      "tn_carr": 47.39,
       "transportadoras": [
         {
-          "nome": "PARAISO TRANSP. DE FERTILIZANTES",
-          "cnpj": "15058185000162",
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 3,
+          "carr": 1,
+          "falta": 2,
+          "tn_prev": 117.39,
+          "tn_carr": 47.39
+        },
+        {
+          "nome": "MRX TRANSP. (RJ)",
+          "cnpj": "26586645000222",
           "prog": 2,
           "carr": 0,
           "falta": 2,
           "tn_prev": 76.0,
           "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
+      "cliente": "SUPREMO",
+      "produto": "COQUE",
+      "prog": 5,
+      "carr": 2,
+      "falta": 3,
+      "tn_prev": 192.77,
+      "tn_carr": 78.77,
+      "transportadoras": [
+        {
+          "nome": "PARAISO TRANSP. DE FERTILIZANTES",
+          "cnpj": "15058185000162",
+          "prog": 2,
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 78.77,
+          "tn_carr": 78.77
         },
         {
           "nome": "ICOOLTRAN (SC)",
@@ -187,13 +217,13 @@
       ]
     },
     {
-      "lote": "CIM. LIZ - COQUE MTE- OLGA - PILHA 61- SUBCONTRATAÇÃO",
-      "cliente": "CIM. LIZ",
-      "produto": "COQUE",
+      "lote": "CIM LIZ- CARVÃO LILA MUNDRA- PILHA 47- SUBCONTRATAÇÃO",
+      "cliente": "CIM LIZ",
+      "produto": "CARVÃO",
       "prog": 5,
       "carr": 0,
       "falta": 5,
-      "tn_prev": 186.0,
+      "tn_prev": 166.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
@@ -202,7 +232,7 @@
           "prog": 3,
           "carr": 0,
           "falta": 3,
-          "tn_prev": 110.0,
+          "tn_prev": 90.0,
           "tn_carr": 0.0
         },
         {
@@ -212,6 +242,27 @@
           "carr": 0,
           "falta": 2,
           "tn_prev": 76.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "CAL CRUZEIRO (CÓRREGO FUNDO) - COQUE VERDE - ST OLGA- PILHA 61",
+      "cliente": "CAL CRUZEIRO (CÓRREGO FUNDO)",
+      "produto": "COQUE",
+      "prog": 3,
+      "carr": 0,
+      "falta": 3,
+      "tn_prev": 118.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 3,
+          "carr": 0,
+          "falta": 3,
+          "tn_prev": 118.0,
           "tn_carr": 0.0
         }
       ]
@@ -259,27 +310,6 @@
       ]
     },
     {
-      "lote": "CIM LIZ- CARVÃO LILA MUNDRA- PILHA 47- SUBCONTRATAÇÃO",
-      "cliente": "CIM LIZ",
-      "produto": "CARVÃO",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 76.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "MRX TRANSP. (RJ)",
-          "cnpj": "26586645000222",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 76.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
       "lote": "ITAMBÉ - COQUE VERDE -MV CONCARAN - PILHA 22",
       "cliente": "ITAMBÉ",
       "produto": "COQUE",
@@ -306,27 +336,6 @@
           "falta": 0,
           "tn_prev": 35.38,
           "tn_carr": 35.38
-        }
-      ]
-    },
-    {
-      "lote": "CAL CRUZEIRO (CÓRREGO FUNDO) - COQUE VERDE - ST OLGA- PILHA 61",
-      "cliente": "CAL CRUZEIRO (CÓRREGO FUNDO)",
-      "produto": "COQUE",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 70.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 70.0,
-          "tn_carr": 0.0
         }
       ]
     },
