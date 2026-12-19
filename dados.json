@@ -1,15 +1,23 @@
 {
   "data_relatorio": "19/12/2026",
-  "gerado_em": "2026-12-19T11:00:17",
-  "atualizado_em": "2026-12-19T14:05:43",
+  "gerado_em": "2026-12-19T12:00:10",
+  "atualizado_em": "2026-12-19T15:05:44",
   "totais": {
     "prog": 36,
-    "carr": 23,
-    "falta": 13,
-    "tn_prev": 1422.44,
-    "tn_carr": 925.1
+    "carr": 26,
+    "falta": 10,
+    "tn_prev": 1433.43,
+    "tn_carr": 1034.09
   },
   "por_cliente": [
+    {
+      "cliente": "CIM LIZ",
+      "prog": 7,
+      "carr": 7,
+      "falta": 0,
+      "tn_prev": 293.18,
+      "tn_carr": 293.18
+    },
     {
       "cliente": "DESCARGA MINÉRIO",
       "prog": 8,
@@ -17,14 +25,6 @@
       "falta": 2,
       "tn_prev": 292.48,
       "tn_carr": 223.12
-    },
-    {
-      "cliente": "CIM LIZ",
-      "prog": 7,
-      "carr": 4,
-      "falta": 3,
-      "tn_prev": 282.19,
-      "tn_carr": 184.19
     },
     {
       "cliente": "SUPREMO",
@@ -93,20 +93,20 @@
       "tn_carr": 517.79
     },
     {
+      "produto": "CARVÃO",
+      "prog": 7,
+      "carr": 7,
+      "falta": 0,
+      "tn_prev": 293.18,
+      "tn_carr": 293.18
+    },
+    {
       "produto": "Trindade",
       "prog": 8,
       "carr": 6,
       "falta": 2,
       "tn_prev": 292.48,
       "tn_carr": 223.12
-    },
-    {
-      "produto": "CARVÃO",
-      "prog": 7,
-      "carr": 4,
-      "falta": 3,
-      "tn_prev": 282.19,
-      "tn_carr": 184.19
     },
     {
       "produto": "PETRÓLEO",
@@ -126,6 +126,36 @@
     }
   ],
   "lotes": [
+    {
+      "lote": "CIM LIZ- CARVÃO LILA MUNDRA- PILHA 47- SUBCONTRATAÇÃO",
+      "cliente": "CIM LIZ",
+      "produto": "CARVÃO",
+      "prog": 7,
+      "carr": 7,
+      "falta": 0,
+      "tn_prev": 293.18,
+      "tn_carr": 293.18,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 5,
+          "carr": 5,
+          "falta": 0,
+          "tn_prev": 216.46,
+          "tn_carr": 216.46
+        },
+        {
+          "nome": "MRX TRANSP. (RJ)",
+          "cnpj": "26586645000222",
+          "prog": 2,
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 76.72,
+          "tn_carr": 76.72
+        }
+      ]
+    },
     {
       "lote": "DESCARGA MINÉRIO - TRINDADE - SINTER FEED - PILHA 18",
       "cliente": "DESCARGA MINÉRIO",
@@ -153,36 +183,6 @@
           "falta": 2,
           "tn_prev": 141.25,
           "tn_carr": 71.89
-        }
-      ]
-    },
-    {
-      "lote": "CIM LIZ- CARVÃO LILA MUNDRA- PILHA 47- SUBCONTRATAÇÃO",
-      "cliente": "CIM LIZ",
-      "produto": "CARVÃO",
-      "prog": 7,
-      "carr": 4,
-      "falta": 3,
-      "tn_prev": 282.19,
-      "tn_carr": 184.19,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 5,
-          "carr": 3,
-          "falta": 2,
-          "tn_prev": 205.93,
-          "tn_carr": 145.93
-        },
-        {
-          "nome": "MRX TRANSP. (RJ)",
-          "cnpj": "26586645000222",
-          "prog": 2,
-          "carr": 1,
-          "falta": 1,
-          "tn_prev": 76.26,
-          "tn_carr": 38.26
         }
       ]
     },
