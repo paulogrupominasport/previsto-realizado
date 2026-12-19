@@ -1,30 +1,38 @@
 {
   "data_relatorio": "19/12/2026",
-  "gerado_em": "2026-12-19T09:00:15",
-  "atualizado_em": "2026-12-19T12:05:29",
+  "gerado_em": "2026-12-19T09:29:17",
+  "atualizado_em": "2026-12-19T12:30:30",
   "totais": {
-    "prog": 32,
-    "carr": 4,
-    "falta": 28,
-    "tn_prev": 1229.1,
-    "tn_carr": 161.54
+    "prog": 34,
+    "carr": 9,
+    "falta": 25,
+    "tn_prev": 1291.49,
+    "tn_carr": 361.34
   },
   "por_cliente": [
     {
       "cliente": "DESCARGA MINÉRIO",
       "prog": 7,
+      "carr": 2,
+      "falta": 5,
+      "tn_prev": 259.56,
+      "tn_carr": 75.85
+    },
+    {
+      "cliente": "CIM LIZ",
+      "prog": 7,
       "carr": 0,
       "falta": 7,
-      "tn_prev": 260.12,
+      "tn_prev": 226.0,
       "tn_carr": 0.0
     },
     {
       "cliente": "CIM. LIZ",
       "prog": 5,
-      "carr": 1,
-      "falta": 4,
-      "tn_prev": 193.39,
-      "tn_carr": 47.39
+      "carr": 3,
+      "falta": 2,
+      "tn_prev": 195.97,
+      "tn_carr": 122.97
     },
     {
       "cliente": "SUPREMO",
@@ -35,20 +43,12 @@
       "tn_carr": 78.77
     },
     {
-      "cliente": "CIM LIZ",
-      "prog": 5,
-      "carr": 0,
-      "falta": 5,
-      "tn_prev": 166.0,
-      "tn_carr": 0.0
-    },
-    {
       "cliente": "CAL CRUZEIRO (CÓRREGO FUNDO)",
       "prog": 3,
-      "carr": 0,
-      "falta": 3,
-      "tn_prev": 118.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 2,
+      "tn_prev": 118.37,
+      "tn_carr": 48.37
     },
     {
       "cliente": "PETRORECONCAVO",
@@ -87,25 +87,25 @@
     {
       "produto": "COQUE",
       "prog": 17,
-      "carr": 4,
-      "falta": 13,
-      "tn_prev": 668.98,
-      "tn_carr": 161.54
+      "carr": 7,
+      "falta": 10,
+      "tn_prev": 671.93,
+      "tn_carr": 285.49
     },
     {
       "produto": "Trindade",
       "prog": 7,
-      "carr": 0,
-      "falta": 7,
-      "tn_prev": 260.12,
-      "tn_carr": 0.0
+      "carr": 2,
+      "falta": 5,
+      "tn_prev": 259.56,
+      "tn_carr": 75.85
     },
     {
       "produto": "CARVÃO",
-      "prog": 5,
+      "prog": 7,
       "carr": 0,
-      "falta": 5,
-      "tn_prev": 166.0,
+      "falta": 7,
+      "tn_prev": 226.0,
       "tn_carr": 0.0
     },
     {
@@ -131,19 +131,19 @@
       "cliente": "DESCARGA MINÉRIO",
       "produto": "Trindade",
       "prog": 7,
-      "carr": 0,
-      "falta": 7,
-      "tn_prev": 260.12,
-      "tn_carr": 0.0,
+      "carr": 2,
+      "falta": 5,
+      "tn_prev": 259.56,
+      "tn_carr": 75.85,
       "transportadoras": [
         {
           "nome": "MRX TRANSPORTES LTDA ME",
           "cnpj": "26586645000141",
           "prog": 4,
-          "carr": 0,
-          "falta": 4,
-          "tn_prev": 151.97,
-          "tn_carr": 0.0
+          "carr": 2,
+          "falta": 2,
+          "tn_prev": 151.41,
+          "tn_carr": 75.85
         },
         {
           "nome": "EMPREENDIMENTOS RODEIRO S/A",
@@ -157,23 +157,23 @@
       ]
     },
     {
-      "lote": "CIM. LIZ - COQUE MTE- OLGA - PILHA 61- SUBCONTRATAÇÃO",
-      "cliente": "CIM. LIZ",
-      "produto": "COQUE",
-      "prog": 5,
-      "carr": 1,
-      "falta": 4,
-      "tn_prev": 193.39,
-      "tn_carr": 47.39,
+      "lote": "CIM LIZ- CARVÃO LILA MUNDRA- PILHA 47- SUBCONTRATAÇÃO",
+      "cliente": "CIM LIZ",
+      "produto": "CARVÃO",
+      "prog": 7,
+      "carr": 0,
+      "falta": 7,
+      "tn_prev": 226.0,
+      "tn_carr": 0.0,
       "transportadoras": [
         {
           "nome": "RODEIRO (RJ)",
           "cnpj": "26178616000302",
-          "prog": 3,
-          "carr": 1,
-          "falta": 2,
-          "tn_prev": 117.39,
-          "tn_carr": 47.39
+          "prog": 5,
+          "carr": 0,
+          "falta": 5,
+          "tn_prev": 150.0,
+          "tn_carr": 0.0
         },
         {
           "nome": "MRX TRANSP. (RJ)",
@@ -183,6 +183,36 @@
           "falta": 2,
           "tn_prev": 76.0,
           "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "CIM. LIZ - COQUE MTE- OLGA - PILHA 61- SUBCONTRATAÇÃO",
+      "cliente": "CIM. LIZ",
+      "produto": "COQUE",
+      "prog": 5,
+      "carr": 3,
+      "falta": 2,
+      "tn_prev": 195.97,
+      "tn_carr": 122.97,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 3,
+          "carr": 2,
+          "falta": 1,
+          "tn_prev": 118.6,
+          "tn_carr": 83.6
+        },
+        {
+          "nome": "MRX TRANSP. (RJ)",
+          "cnpj": "26586645000222",
+          "prog": 2,
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 77.37,
+          "tn_carr": 39.37
         }
       ]
     },
@@ -217,53 +247,23 @@
       ]
     },
     {
-      "lote": "CIM LIZ- CARVÃO LILA MUNDRA- PILHA 47- SUBCONTRATAÇÃO",
-      "cliente": "CIM LIZ",
-      "produto": "CARVÃO",
-      "prog": 5,
-      "carr": 0,
-      "falta": 5,
-      "tn_prev": 166.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 3,
-          "carr": 0,
-          "falta": 3,
-          "tn_prev": 90.0,
-          "tn_carr": 0.0
-        },
-        {
-          "nome": "MRX TRANSP. (RJ)",
-          "cnpj": "26586645000222",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 76.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
       "lote": "CAL CRUZEIRO (CÓRREGO FUNDO) - COQUE VERDE - ST OLGA- PILHA 61",
       "cliente": "CAL CRUZEIRO (CÓRREGO FUNDO)",
       "produto": "COQUE",
       "prog": 3,
-      "carr": 0,
-      "falta": 3,
-      "tn_prev": 118.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 2,
+      "tn_prev": 118.37,
+      "tn_carr": 48.37,
       "transportadoras": [
         {
           "nome": "RODEIRO (RJ)",
           "cnpj": "26178616000302",
           "prog": 3,
-          "carr": 0,
-          "falta": 3,
-          "tn_prev": 118.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 2,
+          "tn_prev": 118.37,
+          "tn_carr": 48.37
         }
       ]
     },
