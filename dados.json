@@ -1,12 +1,12 @@
 {
   "data_relatorio": "19/12/2026",
-  "gerado_em": "2026-12-19T15:00:11",
-  "atualizado_em": "2026-12-19T18:05:44",
+  "gerado_em": "2026-12-19T16:00:06",
+  "atualizado_em": "2026-12-19T19:05:29",
   "totais": {
-    "prog": 33,
+    "prog": 32,
     "carr": 30,
-    "falta": 3,
-    "tn_prev": 1319.04,
+    "falta": 2,
+    "tn_prev": 1272.06,
     "tn_carr": 1190.84
   },
   "por_cliente": [
@@ -59,20 +59,20 @@
       "tn_carr": 47.24
     },
     {
-      "cliente": "DESCARGA",
-      "prog": 2,
-      "carr": 1,
-      "falta": 1,
-      "tn_prev": 92.87,
-      "tn_carr": 45.89
-    },
-    {
       "cliente": "ITAMBÉ",
       "prog": 2,
       "carr": 2,
       "falta": 0,
       "tn_prev": 72.39,
       "tn_carr": 72.39
+    },
+    {
+      "cliente": "DESCARGA",
+      "prog": 1,
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 45.89,
+      "tn_carr": 45.89
     },
     {
       "cliente": "TRINDADE MINERAÇÃO",
@@ -86,10 +86,10 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 15,
+      "prog": 14,
       "carr": 14,
-      "falta": 1,
-      "tn_prev": 600.05,
+      "falta": 0,
+      "tn_prev": 553.07,
       "tn_carr": 553.07
     },
     {
@@ -289,27 +289,6 @@
       ]
     },
     {
-      "lote": "DESCARGA - COQUE METALURGICO - CSN V. RED",
-      "cliente": "DESCARGA",
-      "produto": "COQUE",
-      "prog": 2,
-      "carr": 1,
-      "falta": 1,
-      "tn_prev": 92.87,
-      "tn_carr": 45.89,
-      "transportadoras": [
-        {
-          "nome": "EMPREENDIMENTOS RODEIRO S.A.",
-          "cnpj": "26178616000302",
-          "prog": 2,
-          "carr": 1,
-          "falta": 1,
-          "tn_prev": 92.87,
-          "tn_carr": 45.89
-        }
-      ]
-    },
-    {
       "lote": "ITAMBÉ - COQUE VERDE -MV CONCARAN - PILHA 22",
       "cliente": "ITAMBÉ",
       "produto": "COQUE",
@@ -336,6 +315,27 @@
           "falta": 0,
           "tn_prev": 35.38,
           "tn_carr": 35.38
+        }
+      ]
+    },
+    {
+      "lote": "DESCARGA - COQUE METALURGICO - CSN V. RED",
+      "cliente": "DESCARGA",
+      "produto": "COQUE",
+      "prog": 1,
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 45.89,
+      "tn_carr": 45.89,
+      "transportadoras": [
+        {
+          "nome": "EMPREENDIMENTOS RODEIRO S.A.",
+          "cnpj": "26178616000302",
+          "prog": 1,
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 45.89,
+          "tn_carr": 45.89
         }
       ]
     },
