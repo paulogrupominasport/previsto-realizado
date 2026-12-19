@@ -1,13 +1,13 @@
 {
   "data_relatorio": "19/12/2026",
-  "gerado_em": "2026-12-19T12:00:10",
-  "atualizado_em": "2026-12-19T15:05:44",
+  "gerado_em": "2026-12-19T13:00:08",
+  "atualizado_em": "2026-12-19T16:05:25",
   "totais": {
-    "prog": 36,
-    "carr": 26,
-    "falta": 10,
-    "tn_prev": 1433.43,
-    "tn_carr": 1034.09
+    "prog": 33,
+    "carr": 27,
+    "falta": 6,
+    "tn_prev": 1319.79,
+    "tn_carr": 1072.45
   },
   "por_cliente": [
     {
@@ -27,14 +27,6 @@
       "tn_carr": 223.12
     },
     {
-      "cliente": "SUPREMO",
-      "prog": 6,
-      "carr": 3,
-      "falta": 3,
-      "tn_prev": 232.25,
-      "tn_carr": 118.25
-    },
-    {
       "cliente": "CIM. LIZ",
       "prog": 5,
       "carr": 4,
@@ -49,6 +41,14 @@
       "falta": 0,
       "tn_prev": 119.64,
       "tn_carr": 119.64
+    },
+    {
+      "cliente": "SUPREMO",
+      "prog": 3,
+      "carr": 3,
+      "falta": 0,
+      "tn_prev": 118.25,
+      "tn_carr": 118.25
     },
     {
       "cliente": "PETRORECONCAVO",
@@ -77,19 +77,19 @@
     {
       "cliente": "TRINDADE MINERAÇÃO",
       "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 38.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 38.36,
+      "tn_carr": 38.36
     }
   ],
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 18,
+      "prog": 15,
       "carr": 13,
-      "falta": 5,
-      "tn_prev": 713.77,
+      "falta": 2,
+      "tn_prev": 599.77,
       "tn_carr": 517.79
     },
     {
@@ -119,10 +119,10 @@
     {
       "produto": "Sinter Feed",
       "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 38.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 38.36,
+      "tn_carr": 38.36
     }
   ],
   "lotes": [
@@ -187,45 +187,6 @@
       ]
     },
     {
-      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
-      "cliente": "SUPREMO",
-      "produto": "COQUE",
-      "prog": 6,
-      "carr": 3,
-      "falta": 3,
-      "tn_prev": 232.25,
-      "tn_carr": 118.25,
-      "transportadoras": [
-        {
-          "nome": "PARAISO TRANSP. DE FERTILIZANTES",
-          "cnpj": "15058185000162",
-          "prog": 2,
-          "carr": 2,
-          "falta": 0,
-          "tn_prev": 78.77,
-          "tn_carr": 78.77
-        },
-        {
-          "nome": "PAGANI (SC)",
-          "cnpj": "26291836000186",
-          "prog": 1,
-          "carr": 1,
-          "falta": 0,
-          "tn_prev": 39.48,
-          "tn_carr": 39.48
-        },
-        {
-          "nome": "ICOOLTRAN (SC)",
-          "cnpj": "23839841000192",
-          "prog": 3,
-          "carr": 0,
-          "falta": 3,
-          "tn_prev": 114.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
       "lote": "CIM. LIZ - COQUE MTE- OLGA - PILHA 61- SUBCONTRATAÇÃO",
       "cliente": "CIM. LIZ",
       "produto": "COQUE",
@@ -273,6 +234,36 @@
           "falta": 0,
           "tn_prev": 119.64,
           "tn_carr": 119.64
+        }
+      ]
+    },
+    {
+      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
+      "cliente": "SUPREMO",
+      "produto": "COQUE",
+      "prog": 3,
+      "carr": 3,
+      "falta": 0,
+      "tn_prev": 118.25,
+      "tn_carr": 118.25,
+      "transportadoras": [
+        {
+          "nome": "PARAISO TRANSP. DE FERTILIZANTES",
+          "cnpj": "15058185000162",
+          "prog": 2,
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 78.77,
+          "tn_carr": 78.77
+        },
+        {
+          "nome": "PAGANI (SC)",
+          "cnpj": "26291836000186",
+          "prog": 1,
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 39.48,
+          "tn_carr": 39.48
         }
       ]
     },
@@ -353,19 +344,19 @@
       "cliente": "TRINDADE MINERAÇÃO",
       "produto": "Sinter Feed",
       "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 38.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 38.36,
+      "tn_carr": 38.36,
       "transportadoras": [
         {
           "nome": "MRX TRANSP. (MG)",
           "cnpj": "26586645000141",
           "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 38.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 38.36,
+          "tn_carr": 38.36
         }
       ]
     }
