@@ -1,15 +1,23 @@
 {
   "data_relatorio": "20/12/2026",
-  "gerado_em": "2026-12-20T14:00:12",
-  "atualizado_em": "2026-12-20T17:05:38",
+  "gerado_em": "2026-12-20T15:00:06",
+  "atualizado_em": "2026-12-20T18:05:27",
   "totais": {
     "prog": 24,
-    "carr": 20,
-    "falta": 4,
-    "tn_prev": 1024.11,
-    "tn_carr": 886.11
+    "carr": 22,
+    "falta": 2,
+    "tn_prev": 1059.34,
+    "tn_carr": 981.34
   },
   "por_cliente": [
+    {
+      "cliente": "CIM. LIZ",
+      "prog": 7,
+      "carr": 6,
+      "falta": 1,
+      "tn_prev": 293.33,
+      "tn_carr": 263.33
+    },
     {
       "cliente": "CIM LIZ",
       "prog": 6,
@@ -17,14 +25,6 @@
       "falta": 0,
       "tn_prev": 284.22,
       "tn_carr": 284.22
-    },
-    {
-      "cliente": "CIM. LIZ",
-      "prog": 7,
-      "carr": 4,
-      "falta": 3,
-      "tn_prev": 258.1,
-      "tn_carr": 168.1
     },
     {
       "cliente": "DESCARGA",
@@ -71,10 +71,10 @@
     {
       "produto": "COQUE",
       "prog": 13,
-      "carr": 10,
-      "falta": 3,
-      "tn_prev": 536.96,
-      "tn_carr": 446.96
+      "carr": 12,
+      "falta": 1,
+      "tn_prev": 572.19,
+      "tn_carr": 542.19
     },
     {
       "produto": "CARVÃO",
@@ -111,6 +111,36 @@
   ],
   "lotes": [
     {
+      "lote": "CIM. LIZ - COQUE MTE- OLGA - PILHA 61- SUBCONTRATAÇÃO",
+      "cliente": "CIM. LIZ",
+      "produto": "COQUE",
+      "prog": 7,
+      "carr": 6,
+      "falta": 1,
+      "tn_prev": 293.33,
+      "tn_carr": 263.33,
+      "transportadoras": [
+        {
+          "nome": "RODOSAFRA (RJ)",
+          "cnpj": "26549889000669",
+          "prog": 1,
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 33.25,
+          "tn_carr": 33.25
+        },
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 6,
+          "carr": 5,
+          "falta": 1,
+          "tn_prev": 260.08,
+          "tn_carr": 230.08
+        }
+      ]
+    },
+    {
       "lote": "CIM LIZ- CARVÃO LILA MUNDRA- PILHA 47- SUBCONTRATAÇÃO",
       "cliente": "CIM LIZ",
       "produto": "CARVÃO",
@@ -137,36 +167,6 @@
           "falta": 0,
           "tn_prev": 38.34,
           "tn_carr": 38.34
-        }
-      ]
-    },
-    {
-      "lote": "CIM. LIZ - COQUE MTE- OLGA - PILHA 61- SUBCONTRATAÇÃO",
-      "cliente": "CIM. LIZ",
-      "produto": "COQUE",
-      "prog": 7,
-      "carr": 4,
-      "falta": 3,
-      "tn_prev": 258.1,
-      "tn_carr": 168.1,
-      "transportadoras": [
-        {
-          "nome": "RODOSAFRA (RJ)",
-          "cnpj": "26549889000669",
-          "prog": 1,
-          "carr": 1,
-          "falta": 0,
-          "tn_prev": 33.25,
-          "tn_carr": 33.25
-        },
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 6,
-          "carr": 3,
-          "falta": 3,
-          "tn_prev": 224.85,
-          "tn_carr": 134.85
         }
       ]
     },
