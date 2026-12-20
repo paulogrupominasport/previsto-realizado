@@ -1,13 +1,13 @@
 {
   "data_relatorio": "20/12/2026",
-  "gerado_em": "2026-12-20T08:00:07",
-  "atualizado_em": "2026-12-20T11:05:26",
+  "gerado_em": "2026-12-20T09:00:14",
+  "atualizado_em": "2026-12-20T12:05:44",
   "totais": {
-    "prog": 21,
-    "carr": 0,
-    "falta": 21,
-    "tn_prev": 745.52,
-    "tn_carr": 0.0
+    "prog": 24,
+    "carr": 1,
+    "falta": 23,
+    "tn_prev": 875.83,
+    "tn_carr": 34.31
   },
   "por_cliente": [
     {
@@ -20,10 +20,10 @@
     },
     {
       "cliente": "CIM. LIZ",
-      "prog": 6,
+      "prog": 7,
       "carr": 0,
-      "falta": 6,
-      "tn_prev": 188.0,
+      "falta": 7,
+      "tn_prev": 220.0,
       "tn_carr": 0.0
     },
     {
@@ -35,12 +35,20 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "NASSAU",
+      "cliente": "PETRORECONCAVO",
       "prog": 2,
       "carr": 0,
       "falta": 2,
-      "tn_prev": 64.0,
+      "tn_prev": 96.0,
       "tn_carr": 0.0
+    },
+    {
+      "cliente": "NASSAU",
+      "prog": 2,
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 66.31,
+      "tn_carr": 34.31
     },
     {
       "cliente": "DESCARGA MINÉRIO",
@@ -62,10 +70,10 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 12,
+      "prog": 13,
       "carr": 0,
-      "falta": 12,
-      "tn_prev": 455.16,
+      "falta": 13,
+      "tn_prev": 487.16,
       "tn_carr": 0.0
     },
     {
@@ -77,12 +85,20 @@
       "tn_carr": 0.0
     },
     {
-      "produto": "GESSO",
+      "produto": "PETRÓLEO",
       "prog": 2,
       "carr": 0,
       "falta": 2,
-      "tn_prev": 64.0,
+      "tn_prev": 96.0,
       "tn_carr": 0.0
+    },
+    {
+      "produto": "GESSO",
+      "prog": 2,
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 66.31,
+      "tn_carr": 34.31
     },
     {
       "produto": "Trindade",
@@ -119,12 +135,21 @@
       "lote": "CIM. LIZ - COQUE MTE- OLGA - PILHA 61- SUBCONTRATAÇÃO",
       "cliente": "CIM. LIZ",
       "produto": "COQUE",
-      "prog": 6,
+      "prog": 7,
       "carr": 0,
-      "falta": 6,
-      "tn_prev": 188.0,
+      "falta": 7,
+      "tn_prev": 220.0,
       "tn_carr": 0.0,
       "transportadoras": [
+        {
+          "nome": "RODOSAFRA (RJ)",
+          "cnpj": "26549889000669",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 32.0,
+          "tn_carr": 0.0
+        },
         {
           "nome": "RODEIRO (RJ)",
           "cnpj": "26178616000302",
@@ -167,23 +192,44 @@
       ]
     },
     {
+      "lote": "PETRORECONCAVO - PETROLEO - GUAMARE",
+      "cliente": "PETRORECONCAVO",
+      "produto": "PETRÓLEO",
+      "prog": 2,
+      "carr": 0,
+      "falta": 2,
+      "tn_prev": 96.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "MINAS TRADING (RN)",
+          "cnpj": "05456420001091",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 96.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
       "lote": "NASSAU - GESSO - LAWIN ARROW - PILHA 53",
       "cliente": "NASSAU",
       "produto": "GESSO",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 64.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 66.31,
+      "tn_carr": 34.31,
       "transportadoras": [
         {
           "nome": "RANGEL (RJ)",
           "cnpj": "47836361000136",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 64.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 66.31,
+          "tn_carr": 34.31
         }
       ]
     },
