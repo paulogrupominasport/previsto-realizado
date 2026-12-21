@@ -1,22 +1,22 @@
 {
   "data_relatorio": "21/12/2026",
-  "gerado_em": "2026-12-21T10:00:11",
-  "atualizado_em": "2026-12-21T13:05:29",
+  "gerado_em": "2026-12-21T11:00:15",
+  "atualizado_em": "2026-12-21T14:02:19",
   "totais": {
-    "prog": 29,
-    "carr": 4,
-    "falta": 25,
-    "tn_prev": 1139.88,
-    "tn_carr": 152.67
+    "prog": 28,
+    "carr": 9,
+    "falta": 19,
+    "tn_prev": 1139.04,
+    "tn_carr": 361.74
   },
   "por_cliente": [
     {
       "cliente": "BRASKEM",
       "prog": 9,
-      "carr": 2,
-      "falta": 7,
+      "carr": 4,
+      "falta": 5,
       "tn_prev": 382.0,
-      "tn_carr": 75.79
+      "tn_carr": 160.7
     },
     {
       "cliente": "TRINDADE MINERAÇÃO",
@@ -29,28 +29,36 @@
     {
       "cliente": "SUPREMO",
       "prog": 6,
-      "carr": 2,
-      "falta": 4,
-      "tn_prev": 226.88,
-      "tn_carr": 76.88
+      "carr": 4,
+      "falta": 2,
+      "tn_prev": 228.5,
+      "tn_carr": 152.5
+    },
+    {
+      "cliente": "PETRORECONCAVO",
+      "prog": 2,
+      "carr": 0,
+      "falta": 2,
+      "tn_prev": 100.0,
+      "tn_carr": 0.0
     },
     {
       "cliente": "CIM. LIZ",
-      "prog": 4,
-      "carr": 0,
-      "falta": 4,
-      "tn_prev": 151.0,
-      "tn_carr": 0.0
+      "prog": 1,
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 48.54,
+      "tn_carr": 48.54
     }
   ],
   "por_produto": [
     {
       "produto": "TÉRMICO",
       "prog": 9,
-      "carr": 2,
-      "falta": 7,
+      "carr": 4,
+      "falta": 5,
       "tn_prev": 382.0,
-      "tn_carr": 75.79
+      "tn_carr": 160.7
     },
     {
       "produto": "Sinter Feed",
@@ -62,11 +70,19 @@
     },
     {
       "produto": "COQUE",
-      "prog": 10,
-      "carr": 2,
-      "falta": 8,
-      "tn_prev": 377.88,
-      "tn_carr": 76.88
+      "prog": 7,
+      "carr": 5,
+      "falta": 2,
+      "tn_prev": 277.04,
+      "tn_carr": 201.04
+    },
+    {
+      "produto": "PETRÓLEO",
+      "prog": 2,
+      "carr": 0,
+      "falta": 2,
+      "tn_prev": 100.0,
+      "tn_carr": 0.0
     }
   ],
   "lotes": [
@@ -96,19 +112,19 @@
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
       "prog": 6,
-      "carr": 0,
-      "falta": 6,
+      "carr": 2,
+      "falta": 4,
       "tn_prev": 268.0,
-      "tn_carr": 0.0,
+      "tn_carr": 84.91,
       "transportadoras": [
         {
           "nome": "MR LOG (SC)",
           "cnpj": "58324544000199",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
+          "carr": 1,
+          "falta": 1,
           "tn_prev": 76.0,
-          "tn_carr": 0.0
+          "tn_carr": 37.25
         },
         {
           "nome": "LUAN DE SOUZA BONFANTE (SC)",
@@ -141,10 +157,10 @@
           "nome": "ATR MINHOCAO",
           "cnpj": "66866968000103",
           "prog": 1,
-          "carr": 0,
-          "falta": 1,
+          "carr": 1,
+          "falta": 0,
           "tn_prev": 48.0,
-          "tn_carr": 0.0
+          "tn_carr": 47.66
         }
       ]
     },
@@ -153,10 +169,10 @@
       "cliente": "SUPREMO",
       "produto": "COQUE",
       "prog": 6,
-      "carr": 2,
-      "falta": 4,
-      "tn_prev": 226.88,
-      "tn_carr": 76.88,
+      "carr": 4,
+      "falta": 2,
+      "tn_prev": 228.5,
+      "tn_carr": 152.5,
       "transportadoras": [
         {
           "nome": "PARAISO TRANSP. DE FERTILIZANTES",
@@ -171,49 +187,19 @@
           "nome": "ICOOLTRAN (SC)",
           "cnpj": "23839841000192",
           "prog": 3,
-          "carr": 0,
-          "falta": 3,
-          "tn_prev": 112.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 2,
+          "tn_prev": 112.24,
+          "tn_carr": 36.24
         },
         {
           "nome": "GWM LOGISTICA INTEGRADA LTDA",
           "cnpj": "34462809000408",
           "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 38.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "CIM. LIZ - COQUE MTE- OLGA - PILHA 61- SUBCONTRATAÇÃO",
-      "cliente": "CIM. LIZ",
-      "produto": "COQUE",
-      "prog": 4,
-      "carr": 0,
-      "falta": 4,
-      "tn_prev": 151.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "GT MINAS (RJ)",
-          "cnpj": "07275520000318",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 48.0,
-          "tn_carr": 0.0
-        },
-        {
-          "nome": "D GRANEL (RJ)",
-          "cnpj": "22447684000883",
-          "prog": 3,
-          "carr": 0,
-          "falta": 3,
-          "tn_prev": 103.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 39.38,
+          "tn_carr": 39.38
         }
       ]
     },
@@ -235,6 +221,48 @@
           "falta": 1,
           "tn_prev": 114.0,
           "tn_carr": 75.79
+        }
+      ]
+    },
+    {
+      "lote": "PETRORECONCAVO - PETROLEO - GUAMARE",
+      "cliente": "PETRORECONCAVO",
+      "produto": "PETRÓLEO",
+      "prog": 2,
+      "carr": 0,
+      "falta": 2,
+      "tn_prev": 100.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "MINAS TRADING (RN)",
+          "cnpj": "05456420001091",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 100.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "CIM. LIZ - COQUE MTE- OLGA - PILHA 61- SUBCONTRATAÇÃO",
+      "cliente": "CIM. LIZ",
+      "produto": "COQUE",
+      "prog": 1,
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 48.54,
+      "tn_carr": 48.54,
+      "transportadoras": [
+        {
+          "nome": "GT MINAS (RJ)",
+          "cnpj": "07275520000318",
+          "prog": 1,
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 48.54,
+          "tn_carr": 48.54
         }
       ]
     }
