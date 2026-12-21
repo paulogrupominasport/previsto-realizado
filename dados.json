@@ -1,277 +1,138 @@
 {
-  "data_relatorio": "20/12/2026",
-  "gerado_em": "2026-12-20T23:00:04",
-  "atualizado_em": "2026-12-21T02:05:29",
+  "data_relatorio": "21/12/2026",
+  "gerado_em": "2026-12-21T07:00:20",
+  "atualizado_em": "2026-12-21T10:02:16",
   "totais": {
-    "prog": 24,
-    "carr": 23,
-    "falta": 1,
-    "tn_prev": 1078.21,
-    "tn_carr": 1030.21
+    "prog": 12,
+    "carr": 0,
+    "falta": 12,
+    "tn_prev": 466.0,
+    "tn_carr": 0.0
   },
   "por_cliente": [
     {
-      "cliente": "CIM. LIZ",
-      "prog": 7,
-      "carr": 7,
-      "falta": 0,
-      "tn_prev": 312.2,
-      "tn_carr": 312.2
-    },
-    {
-      "cliente": "CIM LIZ",
+      "cliente": "BRASKEM",
       "prog": 6,
-      "carr": 6,
-      "falta": 0,
-      "tn_prev": 284.22,
-      "tn_carr": 284.22
+      "carr": 0,
+      "falta": 6,
+      "tn_prev": 238.0,
+      "tn_carr": 0.0
     },
     {
-      "cliente": "DESCARGA",
-      "prog": 5,
-      "carr": 5,
-      "falta": 0,
-      "tn_prev": 230.78,
-      "tn_carr": 230.78
-    },
-    {
-      "cliente": "PETRORECONCAVO",
-      "prog": 2,
-      "carr": 1,
-      "falta": 1,
-      "tn_prev": 95.25,
-      "tn_carr": 47.25
-    },
-    {
-      "cliente": "NASSAU",
-      "prog": 2,
-      "carr": 2,
-      "falta": 0,
-      "tn_prev": 69.31,
-      "tn_carr": 69.31
-    },
-    {
-      "cliente": "CAL CRUZEIRO (CÓRREGO FUNDO)",
-      "prog": 1,
-      "carr": 1,
-      "falta": 0,
-      "tn_prev": 48.08,
-      "tn_carr": 48.08
-    },
-    {
-      "cliente": "DESCARGA MINÉRIO",
-      "prog": 1,
-      "carr": 1,
-      "falta": 0,
-      "tn_prev": 38.37,
-      "tn_carr": 38.37
+      "cliente": "SUPREMO",
+      "prog": 6,
+      "carr": 0,
+      "falta": 6,
+      "tn_prev": 228.0,
+      "tn_carr": 0.0
     }
   ],
   "por_produto": [
     {
-      "produto": "COQUE",
-      "prog": 13,
-      "carr": 13,
-      "falta": 0,
-      "tn_prev": 591.06,
-      "tn_carr": 591.06
-    },
-    {
-      "produto": "CARVÃO",
+      "produto": "TÉRMICO",
       "prog": 6,
-      "carr": 6,
-      "falta": 0,
-      "tn_prev": 284.22,
-      "tn_carr": 284.22
+      "carr": 0,
+      "falta": 6,
+      "tn_prev": 238.0,
+      "tn_carr": 0.0
     },
     {
-      "produto": "PETRÓLEO",
-      "prog": 2,
-      "carr": 1,
-      "falta": 1,
-      "tn_prev": 95.25,
-      "tn_carr": 47.25
-    },
-    {
-      "produto": "GESSO",
-      "prog": 2,
-      "carr": 2,
-      "falta": 0,
-      "tn_prev": 69.31,
-      "tn_carr": 69.31
-    },
-    {
-      "produto": "Trindade",
-      "prog": 1,
-      "carr": 1,
-      "falta": 0,
-      "tn_prev": 38.37,
-      "tn_carr": 38.37
+      "produto": "COQUE",
+      "prog": 6,
+      "carr": 0,
+      "falta": 6,
+      "tn_prev": 228.0,
+      "tn_carr": 0.0
     }
   ],
   "lotes": [
     {
-      "lote": "CIM. LIZ - COQUE MTE- OLGA - PILHA 61- SUBCONTRATAÇÃO",
-      "cliente": "CIM. LIZ",
+      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
+      "cliente": "SUPREMO",
       "produto": "COQUE",
-      "prog": 7,
-      "carr": 7,
-      "falta": 0,
-      "tn_prev": 312.2,
-      "tn_carr": 312.2,
-      "transportadoras": [
-        {
-          "nome": "RODOSAFRA (RJ)",
-          "cnpj": "26549889000669",
-          "prog": 1,
-          "carr": 1,
-          "falta": 0,
-          "tn_prev": 33.25,
-          "tn_carr": 33.25
-        },
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 6,
-          "carr": 6,
-          "falta": 0,
-          "tn_prev": 278.95,
-          "tn_carr": 278.95
-        }
-      ]
-    },
-    {
-      "lote": "CIM LIZ- CARVÃO LILA MUNDRA- PILHA 47- SUBCONTRATAÇÃO",
-      "cliente": "CIM LIZ",
-      "produto": "CARVÃO",
       "prog": 6,
-      "carr": 6,
-      "falta": 0,
-      "tn_prev": 284.22,
-      "tn_carr": 284.22,
+      "carr": 0,
+      "falta": 6,
+      "tn_prev": 228.0,
+      "tn_carr": 0.0,
       "transportadoras": [
         {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 5,
-          "carr": 5,
-          "falta": 0,
-          "tn_prev": 245.88,
-          "tn_carr": 245.88
+          "nome": "PARAISO TRANSP. DE FERTILIZANTES",
+          "cnpj": "15058185000162",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 76.0,
+          "tn_carr": 0.0
         },
         {
-          "nome": "MRX TRANSP. (RJ)",
-          "cnpj": "26586645000222",
+          "nome": "ICOOLTRAN (SC)",
+          "cnpj": "23839841000192",
+          "prog": 3,
+          "carr": 0,
+          "falta": 3,
+          "tn_prev": 114.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "GWM LOGISTICA INTEGRADA LTDA",
+          "cnpj": "34462809000408",
           "prog": 1,
-          "carr": 1,
-          "falta": 0,
-          "tn_prev": 38.34,
-          "tn_carr": 38.34
-        }
-      ]
-    },
-    {
-      "lote": "DESCARGA - COQUE METALURGICO - CSN V. RED",
-      "cliente": "DESCARGA",
-      "produto": "COQUE",
-      "prog": 5,
-      "carr": 5,
-      "falta": 0,
-      "tn_prev": 230.78,
-      "tn_carr": 230.78,
-      "transportadoras": [
-        {
-          "nome": "EMPREENDIMENTOS RODEIRO S.A.",
-          "cnpj": "26178616000302",
-          "prog": 5,
-          "carr": 5,
-          "falta": 0,
-          "tn_prev": 230.78,
-          "tn_carr": 230.78
-        }
-      ]
-    },
-    {
-      "lote": "PETRORECONCAVO - PETROLEO - GUAMARE",
-      "cliente": "PETRORECONCAVO",
-      "produto": "PETRÓLEO",
-      "prog": 2,
-      "carr": 1,
-      "falta": 1,
-      "tn_prev": 95.253,
-      "tn_carr": 47.253,
-      "transportadoras": [
-        {
-          "nome": "MINAS TRADING (RN)",
-          "cnpj": "05456420001091",
-          "prog": 2,
-          "carr": 1,
+          "carr": 0,
           "falta": 1,
-          "tn_prev": 95.253,
-          "tn_carr": 47.253
+          "tn_prev": 38.0,
+          "tn_carr": 0.0
         }
       ]
     },
     {
-      "lote": "NASSAU - GESSO - LAWIN ARROW - PILHA 53",
-      "cliente": "NASSAU",
-      "produto": "GESSO",
-      "prog": 2,
-      "carr": 2,
-      "falta": 0,
-      "tn_prev": 69.31,
-      "tn_carr": 69.31,
+      "lote": "BRASKEM - TÉRMICO MV TI DAWN - PILHA 94",
+      "cliente": "BRASKEM",
+      "produto": "TÉRMICO",
+      "prog": 3,
+      "carr": 0,
+      "falta": 3,
+      "tn_prev": 124.0,
+      "tn_carr": 0.0,
       "transportadoras": [
         {
-          "nome": "RANGEL (RJ)",
-          "cnpj": "47836361000136",
+          "nome": "MR LOG (SC)",
+          "cnpj": "58324544000199",
           "prog": 2,
-          "carr": 2,
-          "falta": 0,
-          "tn_prev": 69.31,
-          "tn_carr": 69.31
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 76.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "FRATELLI (SC)",
+          "cnpj": "10989401000170",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 48.0,
+          "tn_carr": 0.0
         }
       ]
     },
     {
-      "lote": "CAL CRUZEIRO (CÓRREGO FUNDO) - COQUE VERDE - ST OLGA- PILHA 61",
-      "cliente": "CAL CRUZEIRO (CÓRREGO FUNDO)",
-      "produto": "COQUE",
-      "prog": 1,
-      "carr": 1,
-      "falta": 0,
-      "tn_prev": 48.08,
-      "tn_carr": 48.08,
+      "lote": "BRASKEM - TÉRMICO MV ATLAS S - PILHA 95",
+      "cliente": "BRASKEM",
+      "produto": "TÉRMICO",
+      "prog": 3,
+      "carr": 0,
+      "falta": 3,
+      "tn_prev": 114.0,
+      "tn_carr": 0.0,
       "transportadoras": [
         {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 1,
-          "carr": 1,
-          "falta": 0,
-          "tn_prev": 48.08,
-          "tn_carr": 48.08
-        }
-      ]
-    },
-    {
-      "lote": "DESCARGA MINÉRIO - TRINDADE - SINTER FEED - PILHA 18",
-      "cliente": "DESCARGA MINÉRIO",
-      "produto": "Trindade",
-      "prog": 1,
-      "carr": 1,
-      "falta": 0,
-      "tn_prev": 38.37,
-      "tn_carr": 38.37,
-      "transportadoras": [
-        {
-          "nome": "MRX TRANSPORTES LTDA ME",
-          "cnpj": "26586645000141",
-          "prog": 1,
-          "carr": 1,
-          "falta": 0,
-          "tn_prev": 38.37,
-          "tn_carr": 38.37
+          "nome": "ICOOLTRAN (SC)",
+          "cnpj": "23839841000192",
+          "prog": 3,
+          "carr": 0,
+          "falta": 3,
+          "tn_prev": 114.0,
+          "tn_carr": 0.0
         }
       ]
     }
