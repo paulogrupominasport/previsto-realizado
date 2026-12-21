@@ -1,12 +1,12 @@
 {
   "data_relatorio": "21/12/2026",
-  "gerado_em": "2026-12-21T12:00:13",
-  "atualizado_em": "2026-12-21T15:06:35",
+  "gerado_em": "2026-12-21T13:00:25",
+  "atualizado_em": "2026-12-21T16:05:30",
   "totais": {
-    "prog": 30,
+    "prog": 34,
     "carr": 14,
-    "falta": 16,
-    "tn_prev": 1219.82,
+    "falta": 20,
+    "tn_prev": 1339.82,
     "tn_carr": 569.01
   },
   "por_cliente": [
@@ -33,6 +33,14 @@
       "falta": 0,
       "tn_prev": 227.28,
       "tn_carr": 227.28
+    },
+    {
+      "cliente": "CIM LIZ",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 120.0,
+      "tn_carr": 0.0
     },
     {
       "cliente": "PETRORECONCAVO",
@@ -75,6 +83,14 @@
       "falta": 0,
       "tn_prev": 227.28,
       "tn_carr": 227.28
+    },
+    {
+      "produto": "CARVÃO",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 120.0,
+      "tn_carr": 0.0
     },
     {
       "produto": "PETRÓLEO",
@@ -217,6 +233,27 @@
           "falta": 0,
           "tn_prev": 39.38,
           "tn_carr": 39.38
+        }
+      ]
+    },
+    {
+      "lote": "CIM LIZ- CARVÃO LILA MUNDRA- PILHA 47- SUBCONTRATAÇÃO",
+      "cliente": "CIM LIZ",
+      "produto": "CARVÃO",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 120.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 4,
+          "carr": 0,
+          "falta": 4,
+          "tn_prev": 120.0,
+          "tn_carr": 0.0
         }
       ]
     },
