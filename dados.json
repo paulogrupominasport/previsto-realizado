@@ -1,13 +1,13 @@
 {
   "data_relatorio": "21/12/2026",
-  "gerado_em": "2026-12-21T15:00:17",
-  "atualizado_em": "2026-12-21T18:05:47",
+  "gerado_em": "2026-12-21T16:00:21",
+  "atualizado_em": "2026-12-21T19:05:28",
   "totais": {
-    "prog": 34,
-    "carr": 17,
-    "falta": 17,
-    "tn_prev": 1337.09,
-    "tn_carr": 711.76
+    "prog": 38,
+    "carr": 20,
+    "falta": 18,
+    "tn_prev": 1546.42,
+    "tn_carr": 859.09
   },
   "por_cliente": [
     {
@@ -37,9 +37,17 @@
     {
       "cliente": "CIM LIZ",
       "prog": 4,
+      "carr": 3,
+      "falta": 1,
+      "tn_prev": 177.33,
+      "tn_carr": 147.33
+    },
+    {
+      "cliente": "LS METAIS",
+      "prog": 4,
       "carr": 0,
       "falta": 4,
-      "tn_prev": 120.0,
+      "tn_prev": 152.0,
       "tn_carr": 0.0
     },
     {
@@ -87,9 +95,17 @@
     {
       "produto": "CARVÃO",
       "prog": 4,
+      "carr": 3,
+      "falta": 1,
+      "tn_prev": 177.33,
+      "tn_carr": 147.33
+    },
+    {
+      "produto": "Antracito",
+      "prog": 4,
       "carr": 0,
       "falta": 4,
-      "tn_prev": 120.0,
+      "tn_prev": 152.0,
       "tn_carr": 0.0
     },
     {
@@ -241,18 +257,39 @@
       "cliente": "CIM LIZ",
       "produto": "CARVÃO",
       "prog": 4,
-      "carr": 0,
-      "falta": 4,
-      "tn_prev": 120.0,
-      "tn_carr": 0.0,
+      "carr": 3,
+      "falta": 1,
+      "tn_prev": 177.33,
+      "tn_carr": 147.33,
       "transportadoras": [
         {
           "nome": "RODEIRO (RJ)",
           "cnpj": "26178616000302",
           "prog": 4,
+          "carr": 3,
+          "falta": 1,
+          "tn_prev": 177.33,
+          "tn_carr": 147.33
+        }
+      ]
+    },
+    {
+      "lote": "LS METAIS - ANTRACITO - PHOENICIAN- PILHA 52",
+      "cliente": "LS METAIS",
+      "produto": "Antracito",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 152.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "RODOSAFRA (RJ)",
+          "cnpj": "26549889000669",
+          "prog": 4,
           "carr": 0,
           "falta": 4,
-          "tn_prev": 120.0,
+          "tn_prev": 152.0,
           "tn_carr": 0.0
         }
       ]
