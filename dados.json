@@ -1,38 +1,38 @@
 {
   "data_relatorio": "21/12/2026",
-  "gerado_em": "2026-12-21T11:00:15",
-  "atualizado_em": "2026-12-21T14:02:19",
+  "gerado_em": "2026-12-21T12:00:13",
+  "atualizado_em": "2026-12-21T15:06:35",
   "totais": {
-    "prog": 28,
-    "carr": 9,
-    "falta": 19,
-    "tn_prev": 1139.04,
-    "tn_carr": 361.74
+    "prog": 30,
+    "carr": 14,
+    "falta": 16,
+    "tn_prev": 1219.82,
+    "tn_carr": 569.01
   },
   "por_cliente": [
     {
       "cliente": "BRASKEM",
-      "prog": 9,
-      "carr": 4,
-      "falta": 5,
-      "tn_prev": 382.0,
-      "tn_carr": 160.7
+      "prog": 10,
+      "carr": 7,
+      "falta": 3,
+      "tn_prev": 429.0,
+      "tn_carr": 293.19
     },
     {
       "cliente": "TRINDADE MINERAÇÃO",
-      "prog": 10,
+      "prog": 11,
       "carr": 0,
-      "falta": 10,
-      "tn_prev": 380.0,
+      "falta": 11,
+      "tn_prev": 415.0,
       "tn_carr": 0.0
     },
     {
       "cliente": "SUPREMO",
       "prog": 6,
-      "carr": 4,
-      "falta": 2,
-      "tn_prev": 228.5,
-      "tn_carr": 152.5
+      "carr": 6,
+      "falta": 0,
+      "tn_prev": 227.28,
+      "tn_carr": 227.28
     },
     {
       "cliente": "PETRORECONCAVO",
@@ -43,7 +43,7 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "CIM. LIZ",
+      "cliente": "BELOCAL SJL PETCOKE",
       "prog": 1,
       "carr": 1,
       "falta": 0,
@@ -54,27 +54,27 @@
   "por_produto": [
     {
       "produto": "TÉRMICO",
-      "prog": 9,
-      "carr": 4,
-      "falta": 5,
-      "tn_prev": 382.0,
-      "tn_carr": 160.7
+      "prog": 10,
+      "carr": 7,
+      "falta": 3,
+      "tn_prev": 429.0,
+      "tn_carr": 293.19
     },
     {
       "produto": "Sinter Feed",
-      "prog": 10,
+      "prog": 11,
       "carr": 0,
-      "falta": 10,
-      "tn_prev": 380.0,
+      "falta": 11,
+      "tn_prev": 415.0,
       "tn_carr": 0.0
     },
     {
       "produto": "COQUE",
-      "prog": 7,
-      "carr": 5,
-      "falta": 2,
-      "tn_prev": 277.04,
-      "tn_carr": 201.04
+      "prog": 6,
+      "carr": 6,
+      "falta": 0,
+      "tn_prev": 227.28,
+      "tn_carr": 227.28
     },
     {
       "produto": "PETRÓLEO",
@@ -83,6 +83,14 @@
       "falta": 2,
       "tn_prev": 100.0,
       "tn_carr": 0.0
+    },
+    {
+      "produto": "Olga",
+      "prog": 1,
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 48.54,
+      "tn_carr": 48.54
     }
   ],
   "lotes": [
@@ -90,12 +98,21 @@
       "lote": "TRINDADE MINERAÇÃO - SINTER FEED - BARAO COCAIS/MG",
       "cliente": "TRINDADE MINERAÇÃO",
       "produto": "Sinter Feed",
-      "prog": 10,
+      "prog": 11,
       "carr": 0,
-      "falta": 10,
-      "tn_prev": 380.0,
+      "falta": 11,
+      "tn_prev": 415.0,
       "tn_carr": 0.0,
       "transportadoras": [
+        {
+          "nome": "RODEIRO (MG)",
+          "cnpj": "26178616000140",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 35.0,
+          "tn_carr": 0.0
+        },
         {
           "nome": "MRX TRANSP. (MG)",
           "cnpj": "26586645000141",
@@ -111,11 +128,11 @@
       "lote": "BRASKEM - TÉRMICO MV TI DAWN - PILHA 94",
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
-      "prog": 6,
-      "carr": 2,
-      "falta": 4,
-      "tn_prev": 268.0,
-      "tn_carr": 84.91,
+      "prog": 7,
+      "carr": 4,
+      "falta": 3,
+      "tn_prev": 315.0,
+      "tn_carr": 178.86,
       "transportadoras": [
         {
           "nome": "MR LOG (SC)",
@@ -129,11 +146,11 @@
         {
           "nome": "LUAN DE SOUZA BONFANTE (SC)",
           "cnpj": "21430615000128",
-          "prog": 1,
-          "carr": 0,
+          "prog": 2,
+          "carr": 1,
           "falta": 1,
-          "tn_prev": 48.0,
-          "tn_carr": 0.0
+          "tn_prev": 96.0,
+          "tn_carr": 47.1
         },
         {
           "nome": "FRATELLI (SC)",
@@ -141,17 +158,17 @@
           "prog": 1,
           "carr": 0,
           "falta": 1,
-          "tn_prev": 48.0,
+          "tn_prev": 47.0,
           "tn_carr": 0.0
         },
         {
           "nome": "CANEVER (SC)",
           "cnpj": "42029409000180",
           "prog": 1,
-          "carr": 0,
-          "falta": 1,
+          "carr": 1,
+          "falta": 0,
           "tn_prev": 48.0,
-          "tn_carr": 0.0
+          "tn_carr": 46.85
         },
         {
           "nome": "ATR MINHOCAO",
@@ -169,10 +186,10 @@
       "cliente": "SUPREMO",
       "produto": "COQUE",
       "prog": 6,
-      "carr": 4,
-      "falta": 2,
-      "tn_prev": 228.5,
-      "tn_carr": 152.5,
+      "carr": 6,
+      "falta": 0,
+      "tn_prev": 227.28,
+      "tn_carr": 227.28,
       "transportadoras": [
         {
           "nome": "PARAISO TRANSP. DE FERTILIZANTES",
@@ -187,10 +204,10 @@
           "nome": "ICOOLTRAN (SC)",
           "cnpj": "23839841000192",
           "prog": 3,
-          "carr": 1,
-          "falta": 2,
-          "tn_prev": 112.24,
-          "tn_carr": 36.24
+          "carr": 3,
+          "falta": 0,
+          "tn_prev": 111.02,
+          "tn_carr": 111.02
         },
         {
           "nome": "GWM LOGISTICA INTEGRADA LTDA",
@@ -208,19 +225,19 @@
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
       "prog": 3,
-      "carr": 2,
-      "falta": 1,
+      "carr": 3,
+      "falta": 0,
       "tn_prev": 114.0,
-      "tn_carr": 75.79,
+      "tn_carr": 114.33,
       "transportadoras": [
         {
           "nome": "ICOOLTRAN (SC)",
           "cnpj": "23839841000192",
           "prog": 3,
-          "carr": 2,
-          "falta": 1,
+          "carr": 3,
+          "falta": 0,
           "tn_prev": 114.0,
-          "tn_carr": 75.79
+          "tn_carr": 114.33
         }
       ]
     },
@@ -246,9 +263,9 @@
       ]
     },
     {
-      "lote": "CIM. LIZ - COQUE MTE- OLGA - PILHA 61- SUBCONTRATAÇÃO",
-      "cliente": "CIM. LIZ",
-      "produto": "COQUE",
+      "lote": "BELOCAL SJL PETCOKE - OLGA - PILHA 61",
+      "cliente": "BELOCAL SJL PETCOKE",
+      "produto": "Olga",
       "prog": 1,
       "carr": 1,
       "falta": 0,
