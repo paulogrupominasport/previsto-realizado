@@ -1,37 +1,45 @@
 {
   "data_relatorio": "21/12/2026",
-  "gerado_em": "2026-12-21T09:00:13",
-  "atualizado_em": "2026-12-21T12:04:31",
+  "gerado_em": "2026-12-21T10:00:11",
+  "atualizado_em": "2026-12-21T13:05:29",
   "totais": {
-    "prog": 18,
-    "carr": 0,
-    "falta": 18,
-    "tn_prev": 711.0,
-    "tn_carr": 0.0
+    "prog": 29,
+    "carr": 4,
+    "falta": 25,
+    "tn_prev": 1139.88,
+    "tn_carr": 152.67
   },
   "por_cliente": [
     {
       "cliente": "BRASKEM",
       "prog": 9,
-      "carr": 0,
-      "falta": 9,
+      "carr": 2,
+      "falta": 7,
       "tn_prev": 382.0,
+      "tn_carr": 75.79
+    },
+    {
+      "cliente": "TRINDADE MINERAÇÃO",
+      "prog": 10,
+      "carr": 0,
+      "falta": 10,
+      "tn_prev": 380.0,
       "tn_carr": 0.0
     },
     {
       "cliente": "SUPREMO",
       "prog": 6,
-      "carr": 0,
-      "falta": 6,
-      "tn_prev": 226.0,
-      "tn_carr": 0.0
+      "carr": 2,
+      "falta": 4,
+      "tn_prev": 226.88,
+      "tn_carr": 76.88
     },
     {
       "cliente": "CIM. LIZ",
-      "prog": 3,
+      "prog": 4,
       "carr": 0,
-      "falta": 3,
-      "tn_prev": 103.0,
+      "falta": 4,
+      "tn_prev": 151.0,
       "tn_carr": 0.0
     }
   ],
@@ -39,21 +47,50 @@
     {
       "produto": "TÉRMICO",
       "prog": 9,
-      "carr": 0,
-      "falta": 9,
+      "carr": 2,
+      "falta": 7,
       "tn_prev": 382.0,
+      "tn_carr": 75.79
+    },
+    {
+      "produto": "Sinter Feed",
+      "prog": 10,
+      "carr": 0,
+      "falta": 10,
+      "tn_prev": 380.0,
       "tn_carr": 0.0
     },
     {
       "produto": "COQUE",
-      "prog": 9,
-      "carr": 0,
-      "falta": 9,
-      "tn_prev": 329.0,
-      "tn_carr": 0.0
+      "prog": 10,
+      "carr": 2,
+      "falta": 8,
+      "tn_prev": 377.88,
+      "tn_carr": 76.88
     }
   ],
   "lotes": [
+    {
+      "lote": "TRINDADE MINERAÇÃO - SINTER FEED - BARAO COCAIS/MG",
+      "cliente": "TRINDADE MINERAÇÃO",
+      "produto": "Sinter Feed",
+      "prog": 10,
+      "carr": 0,
+      "falta": 10,
+      "tn_prev": 380.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "MRX TRANSP. (MG)",
+          "cnpj": "26586645000141",
+          "prog": 10,
+          "carr": 0,
+          "falta": 10,
+          "tn_prev": 380.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
     {
       "lote": "BRASKEM - TÉRMICO MV TI DAWN - PILHA 94",
       "cliente": "BRASKEM",
@@ -116,19 +153,19 @@
       "cliente": "SUPREMO",
       "produto": "COQUE",
       "prog": 6,
-      "carr": 0,
-      "falta": 6,
-      "tn_prev": 226.0,
-      "tn_carr": 0.0,
+      "carr": 2,
+      "falta": 4,
+      "tn_prev": 226.88,
+      "tn_carr": 76.88,
       "transportadoras": [
         {
           "nome": "PARAISO TRANSP. DE FERTILIZANTES",
           "cnpj": "15058185000162",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 76.0,
-          "tn_carr": 0.0
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 76.88,
+          "tn_carr": 76.88
         },
         {
           "nome": "ICOOLTRAN (SC)",
@@ -151,36 +188,24 @@
       ]
     },
     {
-      "lote": "BRASKEM - TÉRMICO MV ATLAS S - PILHA 95",
-      "cliente": "BRASKEM",
-      "produto": "TÉRMICO",
-      "prog": 3,
-      "carr": 0,
-      "falta": 3,
-      "tn_prev": 114.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "ICOOLTRAN (SC)",
-          "cnpj": "23839841000192",
-          "prog": 3,
-          "carr": 0,
-          "falta": 3,
-          "tn_prev": 114.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
       "lote": "CIM. LIZ - COQUE MTE- OLGA - PILHA 61- SUBCONTRATAÇÃO",
       "cliente": "CIM. LIZ",
       "produto": "COQUE",
-      "prog": 3,
+      "prog": 4,
       "carr": 0,
-      "falta": 3,
-      "tn_prev": 103.0,
+      "falta": 4,
+      "tn_prev": 151.0,
       "tn_carr": 0.0,
       "transportadoras": [
+        {
+          "nome": "GT MINAS (RJ)",
+          "cnpj": "07275520000318",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 48.0,
+          "tn_carr": 0.0
+        },
         {
           "nome": "D GRANEL (RJ)",
           "cnpj": "22447684000883",
@@ -189,6 +214,27 @@
           "falta": 3,
           "tn_prev": 103.0,
           "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "BRASKEM - TÉRMICO MV ATLAS S - PILHA 95",
+      "cliente": "BRASKEM",
+      "produto": "TÉRMICO",
+      "prog": 3,
+      "carr": 2,
+      "falta": 1,
+      "tn_prev": 114.0,
+      "tn_carr": 75.79,
+      "transportadoras": [
+        {
+          "nome": "ICOOLTRAN (SC)",
+          "cnpj": "23839841000192",
+          "prog": 3,
+          "carr": 2,
+          "falta": 1,
+          "tn_prev": 114.0,
+          "tn_carr": 75.79
         }
       ]
     }
