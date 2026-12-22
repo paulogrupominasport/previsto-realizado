@@ -1,21 +1,29 @@
 {
   "data_relatorio": "22/12/2026",
-  "gerado_em": "2026-12-22T08:08:15",
-  "atualizado_em": "2026-12-22T11:10:24",
+  "gerado_em": "2026-12-22T09:00:11",
+  "atualizado_em": "2026-12-22T12:05:32",
   "totais": {
-    "prog": 31,
-    "carr": 6,
-    "falta": 25,
-    "tn_prev": 1258.31,
-    "tn_carr": 234.15
+    "prog": 33,
+    "carr": 10,
+    "falta": 23,
+    "tn_prev": 1335.27,
+    "tn_carr": 393.68
   },
   "por_cliente": [
     {
       "cliente": "BRASKEM",
       "prog": 9,
-      "carr": 0,
-      "falta": 9,
+      "carr": 3,
+      "falta": 6,
       "tn_prev": 391.0,
+      "tn_carr": 120.57
+    },
+    {
+      "cliente": "LS METAIS",
+      "prog": 7,
+      "carr": 0,
+      "falta": 7,
+      "tn_prev": 264.0,
       "tn_carr": 0.0
     },
     {
@@ -25,14 +33,6 @@
       "falta": 0,
       "tn_prev": 234.15,
       "tn_carr": 234.15
-    },
-    {
-      "cliente": "LS METAIS",
-      "prog": 5,
-      "carr": 0,
-      "falta": 5,
-      "tn_prev": 188.0,
-      "tn_carr": 0.0
     },
     {
       "cliente": "DESCARGA MINÉRIO",
@@ -61,19 +61,27 @@
     {
       "cliente": "SUPREMO",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 76.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 76.96,
+      "tn_carr": 38.96
     }
   ],
   "por_produto": [
     {
       "produto": "TÉRMICO",
       "prog": 9,
-      "carr": 0,
-      "falta": 9,
+      "carr": 3,
+      "falta": 6,
       "tn_prev": 391.0,
+      "tn_carr": 120.57
+    },
+    {
+      "produto": "Antracito",
+      "prog": 7,
+      "carr": 0,
+      "falta": 7,
+      "tn_prev": 264.0,
       "tn_carr": 0.0
     },
     {
@@ -83,14 +91,6 @@
       "falta": 0,
       "tn_prev": 234.15,
       "tn_carr": 234.15
-    },
-    {
-      "produto": "Antracito",
-      "prog": 5,
-      "carr": 0,
-      "falta": 5,
-      "tn_prev": 188.0,
-      "tn_carr": 0.0
     },
     {
       "produto": "Trindade",
@@ -119,10 +119,10 @@
     {
       "produto": "COQUE",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 76.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 76.96,
+      "tn_carr": 38.96
     }
   ],
   "lotes": [
@@ -131,28 +131,28 @@
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
       "prog": 6,
-      "carr": 0,
-      "falta": 6,
+      "carr": 2,
+      "falta": 4,
       "tn_prev": 275.0,
-      "tn_carr": 0.0,
+      "tn_carr": 84.07,
       "transportadoras": [
         {
           "nome": "MR LOG (SC)",
           "cnpj": "58324544000199",
           "prog": 1,
-          "carr": 0,
-          "falta": 1,
+          "carr": 1,
+          "falta": 0,
           "tn_prev": 36.0,
-          "tn_carr": 0.0
+          "tn_carr": 35.2
         },
         {
           "nome": "FRATELLI (SC)",
           "cnpj": "10989401000170",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
+          "carr": 1,
+          "falta": 1,
           "tn_prev": 95.0,
-          "tn_carr": 0.0
+          "tn_carr": 48.87
         },
         {
           "nome": "CANEVER (SC)",
@@ -170,6 +170,27 @@
           "carr": 0,
           "falta": 1,
           "tn_prev": 48.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "LS METAIS - ANTRACITO - PHOENICIAN- PILHA 52",
+      "cliente": "LS METAIS",
+      "produto": "Antracito",
+      "prog": 7,
+      "carr": 0,
+      "falta": 7,
+      "tn_prev": 264.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "RODOSAFRA (RJ)",
+          "cnpj": "26549889000669",
+          "prog": 7,
+          "carr": 0,
+          "falta": 7,
+          "tn_prev": 264.0,
           "tn_carr": 0.0
         }
       ]
@@ -205,27 +226,6 @@
       ]
     },
     {
-      "lote": "LS METAIS - ANTRACITO - PHOENICIAN- PILHA 52",
-      "cliente": "LS METAIS",
-      "produto": "Antracito",
-      "prog": 5,
-      "carr": 0,
-      "falta": 5,
-      "tn_prev": 188.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "RODOSAFRA (RJ)",
-          "cnpj": "26549889000669",
-          "prog": 5,
-          "carr": 0,
-          "falta": 5,
-          "tn_prev": 188.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
       "lote": "DESCARGA MINÉRIO - TRINDADE - SINTER FEED - PILHA 18",
       "cliente": "DESCARGA MINÉRIO",
       "produto": "Trindade",
@@ -251,19 +251,19 @@
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
       "prog": 3,
-      "carr": 0,
-      "falta": 3,
+      "carr": 1,
+      "falta": 2,
       "tn_prev": 116.0,
-      "tn_carr": 0.0,
+      "tn_carr": 36.5,
       "transportadoras": [
         {
           "nome": "ICOOLTRAN (SC)",
           "cnpj": "23839841000192",
           "prog": 3,
-          "carr": 0,
-          "falta": 3,
+          "carr": 1,
+          "falta": 2,
           "tn_prev": 116.0,
-          "tn_carr": 0.0
+          "tn_carr": 36.5
         }
       ]
     },
@@ -314,19 +314,19 @@
       "cliente": "SUPREMO",
       "produto": "COQUE",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 76.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 76.96,
+      "tn_carr": 38.96,
       "transportadoras": [
         {
           "nome": "PARAISO TRANSP. DE FERTILIZANTES",
           "cnpj": "15058185000162",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 76.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 76.96,
+          "tn_carr": 38.96
         }
       ]
     }
