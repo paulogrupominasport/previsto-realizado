@@ -1,12 +1,12 @@
 {
   "data_relatorio": "22/12/2026",
-  "gerado_em": "2026-12-22T17:00:13",
-  "atualizado_em": "2026-12-22T20:05:36",
+  "gerado_em": "2026-12-22T18:00:16",
+  "atualizado_em": "2026-12-22T21:05:31",
   "totais": {
-    "prog": 53,
+    "prog": 60,
     "carr": 34,
-    "falta": 19,
-    "tn_prev": 2121.79,
+    "falta": 26,
+    "tn_prev": 2457.79,
     "tn_carr": 1359.58
   },
   "por_cliente": [
@@ -25,6 +25,14 @@
       "falta": 0,
       "tn_prev": 429.0,
       "tn_carr": 413.76
+    },
+    {
+      "cliente": "CSN (ARCOS)",
+      "prog": 7,
+      "carr": 0,
+      "falta": 7,
+      "tn_prev": 336.0,
+      "tn_carr": 0.0
     },
     {
       "cliente": "LS METAIS",
@@ -78,10 +86,10 @@
   "por_produto": [
     {
       "produto": "PETCOKE",
-      "prog": 18,
+      "prog": 25,
       "carr": 1,
-      "falta": 17,
-      "tn_prev": 693.95,
+      "falta": 24,
+      "tn_prev": 1029.95,
       "tn_carr": 33.95
     },
     {
@@ -169,6 +177,27 @@
           "falta": 8,
           "tn_prev": 303.95,
           "tn_carr": 33.95
+        }
+      ]
+    },
+    {
+      "lote": "CSN (ARCOS) - PETCOKE - BLEND - OLGA + BELK",
+      "cliente": "CSN (ARCOS)",
+      "produto": "PETCOKE",
+      "prog": 7,
+      "carr": 0,
+      "falta": 7,
+      "tn_prev": 336.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 7,
+          "carr": 0,
+          "falta": 7,
+          "tn_prev": 336.0,
+          "tn_carr": 0.0
         }
       ]
     },
