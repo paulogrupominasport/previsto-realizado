@@ -1,13 +1,13 @@
 {
   "data_relatorio": "22/12/2026",
-  "gerado_em": "2026-12-22T12:00:07",
-  "atualizado_em": "2026-12-22T15:05:28",
+  "gerado_em": "2026-12-22T13:00:21",
+  "atualizado_em": "2026-12-22T16:05:43",
   "totais": {
-    "prog": 35,
-    "carr": 14,
+    "prog": 36,
+    "carr": 15,
     "falta": 21,
-    "tn_prev": 1419.23,
-    "tn_carr": 573.14
+    "tn_prev": 1459.0,
+    "tn_carr": 610.91
   },
   "por_cliente": [
     {
@@ -21,10 +21,10 @@
     {
       "cliente": "LS METAIS",
       "prog": 8,
-      "carr": 0,
-      "falta": 8,
-      "tn_prev": 300.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 7,
+      "tn_prev": 301.77,
+      "tn_carr": 37.77
     },
     {
       "cliente": "TRINDADE MINERAÇÃO",
@@ -43,6 +43,14 @@
       "tn_carr": 0.0
     },
     {
+      "cliente": "CIM LIZ",
+      "prog": 3,
+      "carr": 0,
+      "falta": 3,
+      "tn_prev": 114.0,
+      "tn_carr": 0.0
+    },
+    {
       "cliente": "PETRORECONCAVO",
       "prog": 2,
       "carr": 0,
@@ -57,14 +65,6 @@
       "falta": 0,
       "tn_prev": 77.78,
       "tn_carr": 77.78
-    },
-    {
-      "cliente": "CIM LIZ",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 76.0,
-      "tn_carr": 0.0
     },
     {
       "cliente": "DESCARGA",
@@ -87,10 +87,10 @@
     {
       "produto": "Antracito",
       "prog": 8,
-      "carr": 0,
-      "falta": 8,
-      "tn_prev": 300.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 7,
+      "tn_prev": 301.77,
+      "tn_carr": 37.77
     },
     {
       "produto": "Sinter Feed",
@@ -117,19 +117,19 @@
       "tn_carr": 77.78
     },
     {
+      "produto": "CARVÃO",
+      "prog": 3,
+      "carr": 0,
+      "falta": 3,
+      "tn_prev": 114.0,
+      "tn_carr": 0.0
+    },
+    {
       "produto": "PETRÓLEO",
       "prog": 2,
       "carr": 0,
       "falta": 2,
       "tn_prev": 98.0,
-      "tn_carr": 0.0
-    },
-    {
-      "produto": "CARVÃO",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 76.0,
       "tn_carr": 0.0
     }
   ],
@@ -187,19 +187,19 @@
       "cliente": "LS METAIS",
       "produto": "Antracito",
       "prog": 8,
-      "carr": 0,
-      "falta": 8,
-      "tn_prev": 300.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 7,
+      "tn_prev": 301.77,
+      "tn_carr": 37.77,
       "transportadoras": [
         {
           "nome": "RODOSAFRA (RJ)",
           "cnpj": "26549889000669",
           "prog": 8,
-          "carr": 0,
-          "falta": 8,
-          "tn_prev": 300.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 7,
+          "tn_prev": 301.77,
+          "tn_carr": 37.77
         }
       ]
     },
@@ -276,6 +276,27 @@
       ]
     },
     {
+      "lote": "CIM LIZ- CARVÃO LILA MUNDRA- PILHA 47- SUBCONTRATAÇÃO",
+      "cliente": "CIM LIZ",
+      "produto": "CARVÃO",
+      "prog": 3,
+      "carr": 0,
+      "falta": 3,
+      "tn_prev": 114.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "MRX TRANSP. (RJ)",
+          "cnpj": "26586645000222",
+          "prog": 3,
+          "carr": 0,
+          "falta": 3,
+          "tn_prev": 114.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
       "lote": "PETRORECONCAVO - PETROLEO - GUAMARE",
       "cliente": "PETRORECONCAVO",
       "produto": "PETRÓLEO",
@@ -314,27 +335,6 @@
           "falta": 0,
           "tn_prev": 77.78,
           "tn_carr": 77.78
-        }
-      ]
-    },
-    {
-      "lote": "CIM LIZ- CARVÃO LILA MUNDRA- PILHA 47- SUBCONTRATAÇÃO",
-      "cliente": "CIM LIZ",
-      "produto": "CARVÃO",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 76.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "MRX TRANSP. (RJ)",
-          "cnpj": "26586645000222",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 76.0,
-          "tn_carr": 0.0
         }
       ]
     },
