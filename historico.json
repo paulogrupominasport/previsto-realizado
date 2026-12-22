@@ -9105,27 +9105,33 @@
     }
   },
   "2026-12-22": {
-    "gerado_em": "2026-12-22T14:00:20",
-    "atualizado_em": "2026-12-22T17:05:35",
+    "gerado_em": "2026-12-22T15:00:19",
+    "atualizado_em": "2026-12-22T18:05:26",
     "totais": {
-      "prog": 38,
-      "carr": 19,
-      "falta": 19,
-      "tn_prev": 1530.25,
-      "tn_carr": 776.16
+      "prog": 54,
+      "carr": 25,
+      "falta": 29,
+      "tn_prev": 2161.5,
+      "tn_carr": 1008.96
     },
     "por_cliente": {
+      "CSN (MOC)": {
+        "prog": 18,
+        "carr": 0,
+        "tn_prev": 695.0,
+        "tn_carr": 0.0
+      },
       "BRASKEM": {
         "prog": 10,
-        "carr": 6,
+        "carr": 10,
         "tn_prev": 429.0,
-        "tn_carr": 261.21
+        "tn_carr": 413.76
       },
       "LS METAIS": {
         "prog": 8,
-        "carr": 4,
-        "tn_prev": 307.87,
-        "tn_carr": 155.87
+        "carr": 6,
+        "tn_prev": 312.12,
+        "tn_carr": 236.12
       },
       "TRINDADE MINERAÇÃO": {
         "prog": 6,
@@ -9157,12 +9163,6 @@
         "tn_prev": 77.78,
         "tn_carr": 77.78
       },
-      "CSN (MOC)": {
-        "prog": 2,
-        "carr": 0,
-        "tn_prev": 68.0,
-        "tn_carr": 0.0
-      },
       "DESCARGA": {
         "prog": 1,
         "carr": 0,
@@ -9171,17 +9171,23 @@
       }
     },
     "por_produto": {
+      "PETCOKE": {
+        "prog": 18,
+        "carr": 0,
+        "tn_prev": 695.0,
+        "tn_carr": 0.0
+      },
       "TÉRMICO": {
         "prog": 10,
-        "carr": 6,
+        "carr": 10,
         "tn_prev": 429.0,
-        "tn_carr": 261.21
+        "tn_carr": 413.76
       },
       "Antracito": {
         "prog": 8,
-        "carr": 4,
-        "tn_prev": 307.87,
-        "tn_carr": 155.87
+        "carr": 6,
+        "tn_prev": 312.12,
+        "tn_carr": 236.12
       },
       "Sinter Feed": {
         "prog": 6,
@@ -9212,12 +9218,6 @@
         "carr": 1,
         "tn_prev": 95.15,
         "tn_carr": 47.15
-      },
-      "PETCOKE": {
-        "prog": 2,
-        "carr": 0,
-        "tn_prev": 68.0,
-        "tn_carr": 0.0
       }
     }
   }

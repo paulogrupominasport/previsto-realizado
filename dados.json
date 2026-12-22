@@ -1,30 +1,38 @@
 {
   "data_relatorio": "22/12/2026",
-  "gerado_em": "2026-12-22T14:00:20",
-  "atualizado_em": "2026-12-22T17:05:35",
+  "gerado_em": "2026-12-22T15:00:19",
+  "atualizado_em": "2026-12-22T18:05:26",
   "totais": {
-    "prog": 38,
-    "carr": 19,
-    "falta": 19,
-    "tn_prev": 1530.25,
-    "tn_carr": 776.16
+    "prog": 54,
+    "carr": 25,
+    "falta": 29,
+    "tn_prev": 2161.5,
+    "tn_carr": 1008.96
   },
   "por_cliente": [
     {
+      "cliente": "CSN (MOC)",
+      "prog": 18,
+      "carr": 0,
+      "falta": 18,
+      "tn_prev": 695.0,
+      "tn_carr": 0.0
+    },
+    {
       "cliente": "BRASKEM",
       "prog": 10,
-      "carr": 6,
-      "falta": 4,
+      "carr": 10,
+      "falta": 0,
       "tn_prev": 429.0,
-      "tn_carr": 261.21
+      "tn_carr": 413.76
     },
     {
       "cliente": "LS METAIS",
       "prog": 8,
-      "carr": 4,
-      "falta": 4,
-      "tn_prev": 307.87,
-      "tn_carr": 155.87
+      "carr": 6,
+      "falta": 2,
+      "tn_prev": 312.12,
+      "tn_carr": 236.12
     },
     {
       "cliente": "TRINDADE MINERAÇÃO",
@@ -67,14 +75,6 @@
       "tn_carr": 77.78
     },
     {
-      "cliente": "CSN (MOC)",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 68.0,
-      "tn_carr": 0.0
-    },
-    {
       "cliente": "DESCARGA",
       "prog": 1,
       "carr": 0,
@@ -85,20 +85,28 @@
   ],
   "por_produto": [
     {
+      "produto": "PETCOKE",
+      "prog": 18,
+      "carr": 0,
+      "falta": 18,
+      "tn_prev": 695.0,
+      "tn_carr": 0.0
+    },
+    {
       "produto": "TÉRMICO",
       "prog": 10,
-      "carr": 6,
-      "falta": 4,
+      "carr": 10,
+      "falta": 0,
       "tn_prev": 429.0,
-      "tn_carr": 261.21
+      "tn_carr": 413.76
     },
     {
       "produto": "Antracito",
       "prog": 8,
-      "carr": 4,
-      "falta": 4,
-      "tn_prev": 307.87,
-      "tn_carr": 155.87
+      "carr": 6,
+      "falta": 2,
+      "tn_prev": 312.12,
+      "tn_carr": 236.12
     },
     {
       "produto": "Sinter Feed",
@@ -139,26 +147,48 @@
       "falta": 1,
       "tn_prev": 95.15,
       "tn_carr": 47.15
-    },
-    {
-      "produto": "PETCOKE",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 68.0,
-      "tn_carr": 0.0
     }
   ],
   "lotes": [
+    {
+      "lote": "CSN (MOC) - PETCOKE - BLEND - OLGA + BELK",
+      "cliente": "CSN (MOC)",
+      "produto": "PETCOKE",
+      "prog": 18,
+      "carr": 0,
+      "falta": 18,
+      "tn_prev": 695.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 9,
+          "carr": 0,
+          "falta": 9,
+          "tn_prev": 390.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "D GRANEL (RJ)",
+          "cnpj": "22447684000883",
+          "prog": 9,
+          "carr": 0,
+          "falta": 9,
+          "tn_prev": 305.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
     {
       "lote": "BRASKEM - TÉRMICO MV TI DAWN - PILHA 94",
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
       "prog": 7,
-      "carr": 5,
-      "falta": 2,
+      "carr": 7,
+      "falta": 0,
       "tn_prev": 313.0,
-      "tn_carr": 224.71,
+      "tn_carr": 307.3,
       "transportadoras": [
         {
           "nome": "MR LOG (SC)",
@@ -173,10 +203,10 @@
           "nome": "FRATELLI (SC)",
           "cnpj": "10989401000170",
           "prog": 2,
-          "carr": 1,
-          "falta": 1,
+          "carr": 2,
+          "falta": 0,
           "tn_prev": 95.0,
-          "tn_carr": 48.87
+          "tn_carr": 96.56
         },
         {
           "nome": "CANEVER (SC)",
@@ -191,10 +221,10 @@
           "nome": "ATR MINHOCAO",
           "cnpj": "66866968000103",
           "prog": 2,
-          "carr": 1,
-          "falta": 1,
+          "carr": 2,
+          "falta": 0,
           "tn_prev": 86.0,
-          "tn_carr": 46.43
+          "tn_carr": 81.33
         }
       ]
     },
@@ -203,19 +233,19 @@
       "cliente": "LS METAIS",
       "produto": "Antracito",
       "prog": 8,
-      "carr": 4,
-      "falta": 4,
-      "tn_prev": 307.87,
-      "tn_carr": 155.87,
+      "carr": 6,
+      "falta": 2,
+      "tn_prev": 312.12,
+      "tn_carr": 236.12,
       "transportadoras": [
         {
           "nome": "RODOSAFRA (RJ)",
           "cnpj": "26549889000669",
           "prog": 8,
-          "carr": 4,
-          "falta": 4,
-          "tn_prev": 307.87,
-          "tn_carr": 155.87
+          "carr": 6,
+          "falta": 2,
+          "tn_prev": 312.12,
+          "tn_carr": 236.12
         }
       ]
     },
@@ -275,19 +305,19 @@
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
       "prog": 3,
-      "carr": 1,
-      "falta": 2,
+      "carr": 3,
+      "falta": 0,
       "tn_prev": 116.0,
-      "tn_carr": 36.5,
+      "tn_carr": 106.46,
       "transportadoras": [
         {
           "nome": "ICOOLTRAN (SC)",
           "cnpj": "23839841000192",
           "prog": 3,
-          "carr": 1,
-          "falta": 2,
+          "carr": 3,
+          "falta": 0,
           "tn_prev": 116.0,
-          "tn_carr": 36.5
+          "tn_carr": 106.46
         }
       ]
     },
@@ -351,27 +381,6 @@
           "falta": 0,
           "tn_prev": 77.78,
           "tn_carr": 77.78
-        }
-      ]
-    },
-    {
-      "lote": "CSN (MOC) - PETCOKE - BLEND - OLGA + BELK",
-      "cliente": "CSN (MOC)",
-      "produto": "PETCOKE",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 68.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "D GRANEL (RJ)",
-          "cnpj": "22447684000883",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 68.0,
-          "tn_carr": 0.0
         }
       ]
     },
