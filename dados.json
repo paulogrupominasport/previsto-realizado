@@ -1,22 +1,22 @@
 {
   "data_relatorio": "22/12/2026",
-  "gerado_em": "2026-12-22T16:00:20",
-  "atualizado_em": "2026-12-22T19:05:28",
+  "gerado_em": "2026-12-22T16:59:16",
+  "atualizado_em": "2026-12-22T20:00:47",
   "totais": {
-    "prog": 54,
-    "carr": 32,
-    "falta": 22,
-    "tn_prev": 2167.38,
-    "tn_carr": 1285.03
+    "prog": 53,
+    "carr": 34,
+    "falta": 19,
+    "tn_prev": 2121.79,
+    "tn_carr": 1359.58
   },
   "por_cliente": [
     {
       "cliente": "CSN (MOC)",
       "prog": 18,
-      "carr": 0,
-      "falta": 18,
-      "tn_prev": 695.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 17,
+      "tn_prev": 693.95,
+      "tn_carr": 33.95
     },
     {
       "cliente": "BRASKEM",
@@ -53,10 +53,10 @@
     {
       "cliente": "CIM LIZ",
       "prog": 3,
-      "carr": 2,
-      "falta": 1,
-      "tn_prev": 118.74,
-      "tn_carr": 80.74
+      "carr": 3,
+      "falta": 0,
+      "tn_prev": 121.34,
+      "tn_carr": 121.34
     },
     {
       "cliente": "PETRORECONCAVO",
@@ -73,24 +73,16 @@
       "falta": 0,
       "tn_prev": 77.78,
       "tn_carr": 77.78
-    },
-    {
-      "cliente": "DESCARGA",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 47.14,
-      "tn_carr": 0.0
     }
   ],
   "por_produto": [
     {
       "produto": "PETCOKE",
       "prog": 18,
-      "carr": 0,
-      "falta": 18,
-      "tn_prev": 695.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 17,
+      "tn_prev": 693.95,
+      "tn_carr": 33.95
     },
     {
       "produto": "TÉRMICO",
@@ -125,20 +117,12 @@
       "tn_carr": 118.19
     },
     {
-      "produto": "COQUE",
-      "prog": 3,
-      "carr": 2,
-      "falta": 1,
-      "tn_prev": 124.92,
-      "tn_carr": 77.78
-    },
-    {
       "produto": "CARVÃO",
       "prog": 3,
-      "carr": 2,
-      "falta": 1,
-      "tn_prev": 118.74,
-      "tn_carr": 80.74
+      "carr": 3,
+      "falta": 0,
+      "tn_prev": 121.34,
+      "tn_carr": 121.34
     },
     {
       "produto": "PETRÓLEO",
@@ -147,6 +131,14 @@
       "falta": 1,
       "tn_prev": 95.15,
       "tn_carr": 47.15
+    },
+    {
+      "produto": "COQUE",
+      "prog": 2,
+      "carr": 2,
+      "falta": 0,
+      "tn_prev": 77.78,
+      "tn_carr": 77.78
     }
   ],
   "lotes": [
@@ -155,10 +147,10 @@
       "cliente": "CSN (MOC)",
       "produto": "PETCOKE",
       "prog": 18,
-      "carr": 0,
-      "falta": 18,
-      "tn_prev": 695.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 17,
+      "tn_prev": 693.95,
+      "tn_carr": 33.95,
       "transportadoras": [
         {
           "nome": "RODEIRO (RJ)",
@@ -173,10 +165,10 @@
           "nome": "D GRANEL (RJ)",
           "cnpj": "22447684000883",
           "prog": 9,
-          "carr": 0,
-          "falta": 9,
-          "tn_prev": 305.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 8,
+          "tn_prev": 303.95,
+          "tn_carr": 33.95
         }
       ]
     },
@@ -305,19 +297,19 @@
       "cliente": "CIM LIZ",
       "produto": "CARVÃO",
       "prog": 3,
-      "carr": 2,
-      "falta": 1,
-      "tn_prev": 118.74,
-      "tn_carr": 80.74,
+      "carr": 3,
+      "falta": 0,
+      "tn_prev": 121.34,
+      "tn_carr": 121.34,
       "transportadoras": [
         {
           "nome": "MRX TRANSP. (RJ)",
           "cnpj": "26586645000222",
           "prog": 3,
-          "carr": 2,
-          "falta": 1,
-          "tn_prev": 118.74,
-          "tn_carr": 80.74
+          "carr": 3,
+          "falta": 0,
+          "tn_prev": 121.34,
+          "tn_carr": 121.34
         }
       ]
     },
@@ -381,27 +373,6 @@
           "falta": 0,
           "tn_prev": 77.78,
           "tn_carr": 77.78
-        }
-      ]
-    },
-    {
-      "lote": "DESCARGA - COQUE METALURGICO - CSN V. RED",
-      "cliente": "DESCARGA",
-      "produto": "COQUE",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 47.14,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "EMPREENDIMENTOS RODEIRO S.A.",
-          "cnpj": "26178616000302",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 47.14,
-          "tn_carr": 0.0
         }
       ]
     }
