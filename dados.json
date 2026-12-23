@@ -1,13 +1,13 @@
 {
   "data_relatorio": "23/12/2026",
-  "gerado_em": "2026-12-23T12:00:15",
-  "atualizado_em": "2026-12-23T15:05:29",
+  "gerado_em": "2026-12-23T13:00:13",
+  "atualizado_em": "2026-12-23T16:05:30",
   "totais": {
-    "prog": 75,
-    "carr": 41,
+    "prog": 77,
+    "carr": 43,
     "falta": 34,
-    "tn_prev": 2989.04,
-    "tn_carr": 1653.39
+    "tn_prev": 3058.12,
+    "tn_carr": 1740.47
   },
   "por_cliente": [
     {
@@ -21,10 +21,10 @@
     {
       "cliente": "CSN (ARCOS)",
       "prog": 20,
-      "carr": 6,
-      "falta": 14,
-      "tn_prev": 795.5,
-      "tn_carr": 277.84
+      "carr": 7,
+      "falta": 13,
+      "tn_prev": 795.74,
+      "tn_carr": 326.08
     },
     {
       "cliente": "DESCARGA MINÉRIO",
@@ -45,10 +45,10 @@
     {
       "cliente": "SUPREMO",
       "prog": 7,
-      "carr": 6,
-      "falta": 1,
-      "tn_prev": 266.32,
-      "tn_carr": 228.32
+      "carr": 7,
+      "falta": 0,
+      "tn_prev": 267.16,
+      "tn_carr": 267.16
     },
     {
       "cliente": "LS METAIS",
@@ -56,6 +56,14 @@
       "carr": 0,
       "falta": 3,
       "tn_prev": 109.0,
+      "tn_carr": 0.0
+    },
+    {
+      "cliente": "CSN (CANTAGALO)",
+      "prog": 3,
+      "carr": 0,
+      "falta": 3,
+      "tn_prev": 103.0,
       "tn_carr": 0.0
     },
     {
@@ -73,24 +81,16 @@
       "falta": 0,
       "tn_prev": 46.38,
       "tn_carr": 46.38
-    },
-    {
-      "cliente": "CSN (CANTAGALO)",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 35.0,
-      "tn_carr": 0.0
     }
   ],
   "por_produto": [
     {
       "produto": "PETCOKE",
-      "prog": 43,
-      "carr": 19,
-      "falta": 24,
-      "tn_prev": 1736.87,
-      "tn_carr": 795.21
+      "prog": 45,
+      "carr": 20,
+      "falta": 25,
+      "tn_prev": 1805.11,
+      "tn_carr": 843.45
     },
     {
       "produto": "Trindade",
@@ -111,10 +111,10 @@
     {
       "produto": "COQUE",
       "prog": 8,
-      "carr": 7,
-      "falta": 1,
-      "tn_prev": 312.7,
-      "tn_carr": 274.7
+      "carr": 8,
+      "falta": 0,
+      "tn_prev": 313.54,
+      "tn_carr": 313.54
     },
     {
       "produto": "Antracito",
@@ -169,10 +169,10 @@
       "cliente": "CSN (ARCOS)",
       "produto": "PETCOKE",
       "prog": 20,
-      "carr": 6,
-      "falta": 14,
-      "tn_prev": 795.5,
-      "tn_carr": 277.84,
+      "carr": 7,
+      "falta": 13,
+      "tn_prev": 795.74,
+      "tn_carr": 326.08,
       "transportadoras": [
         {
           "nome": "WSV TRANSPORTES (RJ)",
@@ -187,10 +187,10 @@
           "nome": "RODEIRO (RJ)",
           "cnpj": "26178616000302",
           "prog": 9,
-          "carr": 5,
-          "falta": 4,
-          "tn_prev": 382.74,
-          "tn_carr": 239.08
+          "carr": 6,
+          "falta": 3,
+          "tn_prev": 382.98,
+          "tn_carr": 287.32
         },
         {
           "nome": "D GRANEL (RJ)",
@@ -259,19 +259,19 @@
       "cliente": "SUPREMO",
       "produto": "COQUE",
       "prog": 7,
-      "carr": 6,
-      "falta": 1,
-      "tn_prev": 266.32,
-      "tn_carr": 228.32,
+      "carr": 7,
+      "falta": 0,
+      "tn_prev": 267.16,
+      "tn_carr": 267.16,
       "transportadoras": [
         {
           "nome": "PARAISO TRANSP. DE FERTILIZANTES",
           "cnpj": "15058185000162",
           "prog": 2,
-          "carr": 1,
-          "falta": 1,
-          "tn_prev": 76.28,
-          "tn_carr": 38.28
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 77.12,
+          "tn_carr": 77.12
         },
         {
           "nome": "PAGANI (SC)",
@@ -324,6 +324,27 @@
       ]
     },
     {
+      "lote": "CSN (CANTAGALO) - PETCOKE - BLEND - OLGA + BELK",
+      "cliente": "CSN (CANTAGALO)",
+      "produto": "PETCOKE",
+      "prog": 3,
+      "carr": 0,
+      "falta": 3,
+      "tn_prev": 103.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "EXP. ROTA LIVRE (RJ)",
+          "cnpj": "26240904000269",
+          "prog": 3,
+          "carr": 0,
+          "falta": 3,
+          "tn_prev": 103.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
       "lote": "PETRORECONCAVO - PETROLEO - GUAMARE",
       "cliente": "PETRORECONCAVO",
       "produto": "PETRÓLEO",
@@ -362,27 +383,6 @@
           "falta": 0,
           "tn_prev": 46.38,
           "tn_carr": 46.38
-        }
-      ]
-    },
-    {
-      "lote": "CSN (CANTAGALO) - PETCOKE - BLEND - OLGA + BELK",
-      "cliente": "CSN (CANTAGALO)",
-      "produto": "PETCOKE",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 35.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "EXP. ROTA LIVRE (RJ)",
-          "cnpj": "26240904000269",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 35.0,
-          "tn_carr": 0.0
         }
       ]
     }
