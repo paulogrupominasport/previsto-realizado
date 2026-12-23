@@ -1,13 +1,13 @@
 {
   "data_relatorio": "23/12/2026",
-  "gerado_em": "2026-12-23T17:00:11",
-  "atualizado_em": "2026-12-23T20:05:29",
+  "gerado_em": "2026-12-23T18:00:09",
+  "atualizado_em": "2026-12-23T21:05:27",
   "totais": {
     "prog": 85,
-    "carr": 72,
-    "falta": 13,
-    "tn_prev": 3161.25,
-    "tn_carr": 2901.95
+    "carr": 73,
+    "falta": 12,
+    "tn_prev": 3164.61,
+    "tn_carr": 2940.31
   },
   "por_cliente": [
     {
@@ -59,6 +59,14 @@
       "tn_carr": 267.16
     },
     {
+      "cliente": "CSN (CANTAGALO)",
+      "prog": 3,
+      "carr": 3,
+      "falta": 0,
+      "tn_prev": 111.52,
+      "tn_carr": 111.52
+    },
+    {
       "cliente": "TRINDADE MINERAÇÃO",
       "prog": 3,
       "carr": 3,
@@ -73,14 +81,6 @@
       "falta": 2,
       "tn_prev": 109.48,
       "tn_carr": 34.48
-    },
-    {
-      "cliente": "CSN (CANTAGALO)",
-      "prog": 3,
-      "carr": 2,
-      "falta": 1,
-      "tn_prev": 108.16,
-      "tn_carr": 73.16
     },
     {
       "cliente": "PETRORECONCAVO",
@@ -103,10 +103,10 @@
     {
       "produto": "PETCOKE",
       "prog": 50,
-      "carr": 40,
-      "falta": 10,
-      "tn_prev": 1793.96,
-      "tn_carr": 1657.66
+      "carr": 41,
+      "falta": 9,
+      "tn_prev": 1797.32,
+      "tn_carr": 1696.02
     },
     {
       "produto": "Trindade",
@@ -348,6 +348,27 @@
       ]
     },
     {
+      "lote": "CSN (CANTAGALO) - PETCOKE - BLEND - OLGA + BELK",
+      "cliente": "CSN (CANTAGALO)",
+      "produto": "PETCOKE",
+      "prog": 3,
+      "carr": 3,
+      "falta": 0,
+      "tn_prev": 111.52,
+      "tn_carr": 111.52,
+      "transportadoras": [
+        {
+          "nome": "EXP. ROTA LIVRE (RJ)",
+          "cnpj": "26240904000269",
+          "prog": 3,
+          "carr": 3,
+          "falta": 0,
+          "tn_prev": 111.52,
+          "tn_carr": 111.52
+        }
+      ]
+    },
+    {
       "lote": "TRINDADE MINERAÇÃO - SINTER FEED - BARAO COCAIS/MG",
       "cliente": "TRINDADE MINERAÇÃO",
       "produto": "Sinter Feed",
@@ -386,27 +407,6 @@
           "falta": 2,
           "tn_prev": 109.48,
           "tn_carr": 34.48
-        }
-      ]
-    },
-    {
-      "lote": "CSN (CANTAGALO) - PETCOKE - BLEND - OLGA + BELK",
-      "cliente": "CSN (CANTAGALO)",
-      "produto": "PETCOKE",
-      "prog": 3,
-      "carr": 2,
-      "falta": 1,
-      "tn_prev": 108.16,
-      "tn_carr": 73.16,
-      "transportadoras": [
-        {
-          "nome": "EXP. ROTA LIVRE (RJ)",
-          "cnpj": "26240904000269",
-          "prog": 3,
-          "carr": 2,
-          "falta": 1,
-          "tn_prev": 108.16,
-          "tn_carr": 73.16
         }
       ]
     },
