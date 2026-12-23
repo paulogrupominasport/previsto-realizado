@@ -1,30 +1,30 @@
 {
   "data_relatorio": "23/12/2026",
-  "gerado_em": "2026-12-23T14:00:14",
-  "atualizado_em": "2026-12-23T17:05:34",
+  "gerado_em": "2026-12-23T15:00:11",
+  "atualizado_em": "2026-12-23T18:05:28",
   "totais": {
     "prog": 86,
-    "carr": 46,
-    "falta": 40,
-    "tn_prev": 3441.82,
-    "tn_carr": 1865.16
+    "carr": 57,
+    "falta": 29,
+    "tn_prev": 3206.36,
+    "tn_carr": 2313.06
   },
   "por_cliente": [
     {
-      "cliente": "CSN (MOC)",
-      "prog": 22,
-      "carr": 13,
-      "falta": 9,
-      "tn_prev": 906.37,
-      "tn_carr": 517.37
-    },
-    {
       "cliente": "CSN (ARCOS)",
       "prog": 20,
-      "carr": 8,
-      "falta": 12,
-      "tn_prev": 794.86,
-      "tn_carr": 373.2
+      "carr": 9,
+      "falta": 11,
+      "tn_prev": 794.7,
+      "tn_carr": 421.04
+    },
+    {
+      "cliente": "CSN (MOC)",
+      "prog": 22,
+      "carr": 18,
+      "falta": 4,
+      "tn_prev": 666.93,
+      "tn_carr": 729.29
     },
     {
       "cliente": "DESCARGA MINÉRIO",
@@ -37,10 +37,10 @@
     {
       "cliente": "CIM LIZ",
       "prog": 9,
-      "carr": 7,
-      "falta": 2,
-      "tn_prev": 347.08,
-      "tn_carr": 271.08
+      "carr": 9,
+      "falta": 0,
+      "tn_prev": 348.81,
+      "tn_carr": 348.81
     },
     {
       "cliente": "BELOCAL MTZ",
@@ -59,19 +59,19 @@
       "tn_carr": 267.16
     },
     {
+      "cliente": "TRINDADE MINERAÇÃO",
+      "prog": 3,
+      "carr": 3,
+      "falta": 0,
+      "tn_prev": 110.41,
+      "tn_carr": 110.41
+    },
+    {
       "cliente": "LS METAIS",
       "prog": 3,
       "carr": 0,
       "falta": 3,
       "tn_prev": 109.0,
-      "tn_carr": 0.0
-    },
-    {
-      "cliente": "TRINDADE MINERAÇÃO",
-      "prog": 3,
-      "carr": 0,
-      "falta": 3,
-      "tn_prev": 108.0,
       "tn_carr": 0.0
     },
     {
@@ -103,10 +103,10 @@
     {
       "produto": "PETCOKE",
       "prog": 51,
-      "carr": 21,
-      "falta": 30,
-      "tn_prev": 2078.23,
-      "tn_carr": 890.57
+      "carr": 27,
+      "falta": 24,
+      "tn_prev": 1838.63,
+      "tn_carr": 1150.33
     },
     {
       "produto": "Trindade",
@@ -119,10 +119,10 @@
     {
       "produto": "CARVÃO",
       "prog": 9,
-      "carr": 7,
-      "falta": 2,
-      "tn_prev": 347.08,
-      "tn_carr": 271.08
+      "carr": 9,
+      "falta": 0,
+      "tn_prev": 348.81,
+      "tn_carr": 348.81
     },
     {
       "produto": "COQUE",
@@ -133,19 +133,19 @@
       "tn_carr": 313.54
     },
     {
+      "produto": "Sinter Feed",
+      "prog": 3,
+      "carr": 3,
+      "falta": 0,
+      "tn_prev": 110.41,
+      "tn_carr": 110.41
+    },
+    {
       "produto": "Antracito",
       "prog": 3,
       "carr": 0,
       "falta": 3,
       "tn_prev": 109.0,
-      "tn_carr": 0.0
-    },
-    {
-      "produto": "Sinter Feed",
-      "prog": 3,
-      "carr": 0,
-      "falta": 3,
-      "tn_prev": 108.0,
       "tn_carr": 0.0
     },
     {
@@ -159,44 +159,14 @@
   ],
   "lotes": [
     {
-      "lote": "CSN (MOC) - PETCOKE - BLEND - OLGA + BELK",
-      "cliente": "CSN (MOC)",
-      "produto": "PETCOKE",
-      "prog": 22,
-      "carr": 13,
-      "falta": 9,
-      "tn_prev": 906.37,
-      "tn_carr": 517.37,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 9,
-          "carr": 8,
-          "falta": 1,
-          "tn_prev": 425.99,
-          "tn_carr": 380.99
-        },
-        {
-          "nome": "D GRANEL (RJ)",
-          "cnpj": "22447684000883",
-          "prog": 13,
-          "carr": 5,
-          "falta": 8,
-          "tn_prev": 480.38,
-          "tn_carr": 136.38
-        }
-      ]
-    },
-    {
       "lote": "CSN (ARCOS) - PETCOKE - BLEND - OLGA + BELK",
       "cliente": "CSN (ARCOS)",
       "produto": "PETCOKE",
       "prog": 20,
-      "carr": 8,
-      "falta": 12,
-      "tn_prev": 794.86,
-      "tn_carr": 373.2,
+      "carr": 9,
+      "falta": 11,
+      "tn_prev": 794.7,
+      "tn_carr": 421.04,
       "transportadoras": [
         {
           "nome": "WSV TRANSPORTES (RJ)",
@@ -211,10 +181,10 @@
           "nome": "RODEIRO (RJ)",
           "cnpj": "26178616000302",
           "prog": 9,
-          "carr": 7,
-          "falta": 2,
-          "tn_prev": 382.1,
-          "tn_carr": 334.44
+          "carr": 8,
+          "falta": 1,
+          "tn_prev": 381.94,
+          "tn_carr": 382.28
         },
         {
           "nome": "D GRANEL (RJ)",
@@ -224,6 +194,36 @@
           "falta": 4,
           "tn_prev": 177.76,
           "tn_carr": 38.76
+        }
+      ]
+    },
+    {
+      "lote": "CSN (MOC) - PETCOKE - BLEND - OLGA + BELK",
+      "cliente": "CSN (MOC)",
+      "produto": "PETCOKE",
+      "prog": 22,
+      "carr": 18,
+      "falta": 4,
+      "tn_prev": 666.93,
+      "tn_carr": 729.29,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 9,
+          "carr": 9,
+          "falta": 0,
+          "tn_prev": 189.23,
+          "tn_carr": 428.59
+        },
+        {
+          "nome": "D GRANEL (RJ)",
+          "cnpj": "22447684000883",
+          "prog": 13,
+          "carr": 9,
+          "falta": 4,
+          "tn_prev": 477.7,
+          "tn_carr": 300.7
         }
       ]
     },
@@ -262,19 +262,19 @@
       "cliente": "CIM LIZ",
       "produto": "CARVÃO",
       "prog": 9,
-      "carr": 7,
-      "falta": 2,
-      "tn_prev": 347.08,
-      "tn_carr": 271.08,
+      "carr": 9,
+      "falta": 0,
+      "tn_prev": 348.81,
+      "tn_carr": 348.81,
       "transportadoras": [
         {
           "nome": "MRX TRANSP. (RJ)",
           "cnpj": "26586645000222",
           "prog": 9,
-          "carr": 7,
-          "falta": 2,
-          "tn_prev": 347.08,
-          "tn_carr": 271.08
+          "carr": 9,
+          "falta": 0,
+          "tn_prev": 348.81,
+          "tn_carr": 348.81
         }
       ]
     },
@@ -348,6 +348,27 @@
       ]
     },
     {
+      "lote": "TRINDADE MINERAÇÃO - SINTER FEED - BARAO COCAIS/MG",
+      "cliente": "TRINDADE MINERAÇÃO",
+      "produto": "Sinter Feed",
+      "prog": 3,
+      "carr": 3,
+      "falta": 0,
+      "tn_prev": 110.41,
+      "tn_carr": 110.41,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (MG)",
+          "cnpj": "26178616000140",
+          "prog": 3,
+          "carr": 3,
+          "falta": 0,
+          "tn_prev": 110.41,
+          "tn_carr": 110.41
+        }
+      ]
+    },
+    {
       "lote": "LS METAIS - ANTRACITO - PHOENICIAN- PILHA 52",
       "cliente": "LS METAIS",
       "produto": "Antracito",
@@ -364,27 +385,6 @@
           "carr": 0,
           "falta": 3,
           "tn_prev": 109.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "TRINDADE MINERAÇÃO - SINTER FEED - BARAO COCAIS/MG",
-      "cliente": "TRINDADE MINERAÇÃO",
-      "produto": "Sinter Feed",
-      "prog": 3,
-      "carr": 0,
-      "falta": 3,
-      "tn_prev": 108.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (MG)",
-          "cnpj": "26178616000140",
-          "prog": 3,
-          "carr": 0,
-          "falta": 3,
-          "tn_prev": 108.0,
           "tn_carr": 0.0
         }
       ]
