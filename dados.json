@@ -1,29 +1,29 @@
 {
   "data_relatorio": "23/12/2026",
-  "gerado_em": "2026-12-23T11:00:08",
-  "atualizado_em": "2026-12-23T14:05:28",
+  "gerado_em": "2026-12-23T11:10:19",
+  "atualizado_em": "2026-12-23T14:15:33",
   "totais": {
-    "prog": 66,
-    "carr": 32,
-    "falta": 34,
-    "tn_prev": 2655.27,
-    "tn_carr": 1261.28
+    "prog": 69,
+    "carr": 33,
+    "falta": 36,
+    "tn_prev": 2785.01,
+    "tn_carr": 1310.02
   },
   "por_cliente": [
     {
       "cliente": "CSN (MOC)",
-      "prog": 20,
-      "carr": 9,
+      "prog": 21,
+      "carr": 10,
       "falta": 11,
-      "tn_prev": 795.0,
-      "tn_carr": 327.0
+      "tn_prev": 846.74,
+      "tn_carr": 375.74
     },
     {
       "cliente": "CSN (ARCOS)",
-      "prog": 16,
+      "prog": 18,
       "carr": 5,
-      "falta": 11,
-      "tn_prev": 687.26,
+      "falta": 13,
+      "tn_prev": 765.26,
       "tn_carr": 229.26
     },
     {
@@ -78,11 +78,11 @@
   "por_produto": [
     {
       "produto": "PETCOKE",
-      "prog": 36,
-      "carr": 14,
-      "falta": 22,
-      "tn_prev": 1482.26,
-      "tn_carr": 556.26
+      "prog": 39,
+      "carr": 15,
+      "falta": 24,
+      "tn_prev": 1612.0,
+      "tn_carr": 605.0
     },
     {
       "produto": "Trindade",
@@ -130,28 +130,28 @@
       "lote": "CSN (MOC) - PETCOKE - BLEND - OLGA + BELK",
       "cliente": "CSN (MOC)",
       "produto": "PETCOKE",
-      "prog": 20,
-      "carr": 9,
+      "prog": 21,
+      "carr": 10,
       "falta": 11,
-      "tn_prev": 795.0,
-      "tn_carr": 327.0,
+      "tn_prev": 846.74,
+      "tn_carr": 375.74,
       "transportadoras": [
         {
           "nome": "RODEIRO (RJ)",
           "cnpj": "26178616000302",
           "prog": 9,
-          "carr": 4,
-          "falta": 5,
-          "tn_prev": 410.62,
-          "tn_carr": 190.62
+          "carr": 5,
+          "falta": 4,
+          "tn_prev": 414.36,
+          "tn_carr": 239.36
         },
         {
           "nome": "D GRANEL (RJ)",
           "cnpj": "22447684000883",
-          "prog": 11,
+          "prog": 12,
           "carr": 5,
-          "falta": 6,
-          "tn_prev": 384.38,
+          "falta": 7,
+          "tn_prev": 432.38,
           "tn_carr": 136.38
         }
       ]
@@ -160,19 +160,19 @@
       "lote": "CSN (ARCOS) - PETCOKE - BLEND - OLGA + BELK",
       "cliente": "CSN (ARCOS)",
       "produto": "PETCOKE",
-      "prog": 16,
+      "prog": 18,
       "carr": 5,
-      "falta": 11,
-      "tn_prev": 687.26,
+      "falta": 13,
+      "tn_prev": 765.26,
       "tn_carr": 229.26,
       "transportadoras": [
         {
           "nome": "WSV TRANSPORTES (RJ)",
           "cnpj": "13349563000301",
-          "prog": 2,
+          "prog": 4,
           "carr": 0,
-          "falta": 2,
-          "tn_prev": 79.0,
+          "falta": 4,
+          "tn_prev": 157.0,
           "tn_carr": 0.0
         },
         {
