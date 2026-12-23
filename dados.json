@@ -1,38 +1,38 @@
 {
   "data_relatorio": "23/12/2026",
-  "gerado_em": "2026-12-23T09:03:50",
-  "atualizado_em": "2026-12-23T12:05:32",
+  "gerado_em": "2026-12-23T10:00:12",
+  "atualizado_em": "2026-12-23T13:05:27",
   "totais": {
-    "prog": 60,
-    "carr": 8,
-    "falta": 52,
-    "tn_prev": 2332.3,
-    "tn_carr": 215.63
+    "prog": 62,
+    "carr": 20,
+    "falta": 42,
+    "tn_prev": 2417.65,
+    "tn_carr": 712.09
   },
   "por_cliente": [
     {
       "cliente": "CSN (MOC)",
-      "prog": 17,
-      "carr": 4,
+      "prog": 18,
+      "carr": 5,
       "falta": 13,
-      "tn_prev": 629.38,
-      "tn_carr": 102.38
+      "tn_prev": 678.38,
+      "tn_carr": 136.38
     },
     {
       "cliente": "CSN (ARCOS)",
-      "prog": 12,
-      "carr": 0,
-      "falta": 12,
-      "tn_prev": 533.0,
-      "tn_carr": 0.0
+      "prog": 13,
+      "carr": 4,
+      "falta": 9,
+      "tn_prev": 569.92,
+      "tn_carr": 180.92
     },
     {
       "cliente": "DESCARGA MINÉRIO",
       "prog": 10,
-      "carr": 1,
-      "falta": 9,
-      "tn_prev": 350.51,
-      "tn_carr": -0.02
+      "carr": 6,
+      "falta": 4,
+      "tn_prev": 350.2,
+      "tn_carr": 196.64
     },
     {
       "cliente": "CIM LIZ",
@@ -45,10 +45,10 @@
     {
       "cliente": "SUPREMO",
       "prog": 6,
-      "carr": 3,
-      "falta": 3,
-      "tn_prev": 225.27,
-      "tn_carr": 113.27
+      "carr": 4,
+      "falta": 2,
+      "tn_prev": 225.77,
+      "tn_carr": 151.77
     },
     {
       "cliente": "LS METAIS",
@@ -69,10 +69,10 @@
     {
       "cliente": "DESCARGA",
       "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 47.14,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 46.38,
+      "tn_carr": 46.38
     },
     {
       "cliente": "CIM. LIZ",
@@ -86,27 +86,27 @@
   "por_produto": [
     {
       "produto": "PETCOKE",
-      "prog": 29,
-      "carr": 4,
-      "falta": 25,
-      "tn_prev": 1162.38,
-      "tn_carr": 102.38
+      "prog": 31,
+      "carr": 9,
+      "falta": 22,
+      "tn_prev": 1248.3,
+      "tn_carr": 317.3
     },
     {
       "produto": "Trindade",
       "prog": 10,
-      "carr": 1,
-      "falta": 9,
-      "tn_prev": 350.51,
-      "tn_carr": -0.02
+      "carr": 6,
+      "falta": 4,
+      "tn_prev": 350.2,
+      "tn_carr": 196.64
     },
     {
       "produto": "COQUE",
       "prog": 8,
-      "carr": 3,
-      "falta": 5,
-      "tn_prev": 310.41,
-      "tn_carr": 113.27
+      "carr": 5,
+      "falta": 3,
+      "tn_prev": 310.15,
+      "tn_carr": 198.15
     },
     {
       "produto": "CARVÃO",
@@ -138,11 +138,11 @@
       "lote": "CSN (MOC) - PETCOKE - BLEND - OLGA + BELK",
       "cliente": "CSN (MOC)",
       "produto": "PETCOKE",
-      "prog": 17,
-      "carr": 4,
+      "prog": 18,
+      "carr": 5,
       "falta": 13,
-      "tn_prev": 629.38,
-      "tn_carr": 102.38,
+      "tn_prev": 678.38,
+      "tn_carr": 136.38,
       "transportadoras": [
         {
           "nome": "RODEIRO (RJ)",
@@ -156,11 +156,11 @@
         {
           "nome": "D GRANEL (RJ)",
           "cnpj": "22447684000883",
-          "prog": 8,
-          "carr": 4,
+          "prog": 9,
+          "carr": 5,
           "falta": 4,
-          "tn_prev": 239.38,
-          "tn_carr": 102.38
+          "tn_prev": 288.38,
+          "tn_carr": 136.38
         }
       ]
     },
@@ -168,29 +168,29 @@
       "lote": "CSN (ARCOS) - PETCOKE - BLEND - OLGA + BELK",
       "cliente": "CSN (ARCOS)",
       "produto": "PETCOKE",
-      "prog": 12,
-      "carr": 0,
-      "falta": 12,
-      "tn_prev": 533.0,
-      "tn_carr": 0.0,
+      "prog": 13,
+      "carr": 4,
+      "falta": 9,
+      "tn_prev": 569.92,
+      "tn_carr": 180.92,
       "transportadoras": [
         {
           "nome": "RODEIRO (RJ)",
           "cnpj": "26178616000302",
           "prog": 9,
-          "carr": 0,
-          "falta": 9,
-          "tn_prev": 429.0,
-          "tn_carr": 0.0
+          "carr": 3,
+          "falta": 6,
+          "tn_prev": 430.16,
+          "tn_carr": 142.16
         },
         {
           "nome": "D GRANEL (RJ)",
           "cnpj": "22447684000883",
-          "prog": 3,
-          "carr": 0,
+          "prog": 4,
+          "carr": 1,
           "falta": 3,
-          "tn_prev": 104.0,
-          "tn_carr": 0.0
+          "tn_prev": 139.76,
+          "tn_carr": 38.76
         }
       ]
     },
@@ -199,19 +199,19 @@
       "cliente": "DESCARGA MINÉRIO",
       "produto": "Trindade",
       "prog": 10,
-      "carr": 1,
-      "falta": 9,
-      "tn_prev": 350.51,
-      "tn_carr": -0.02,
+      "carr": 6,
+      "falta": 4,
+      "tn_prev": 350.2,
+      "tn_carr": 196.64,
       "transportadoras": [
         {
           "nome": "MRX TRANSPORTES LTDA ME",
           "cnpj": "26586645000141",
           "prog": 9,
-          "carr": 1,
-          "falta": 8,
-          "tn_prev": 313.52,
-          "tn_carr": -0.02
+          "carr": 6,
+          "falta": 3,
+          "tn_prev": 313.21,
+          "tn_carr": 196.64
         },
         {
           "nome": "EMPREENDIMENTOS RODEIRO S/A",
@@ -250,10 +250,10 @@
       "cliente": "SUPREMO",
       "produto": "COQUE",
       "prog": 6,
-      "carr": 3,
-      "falta": 3,
-      "tn_prev": 225.27,
-      "tn_carr": 113.27,
+      "carr": 4,
+      "falta": 2,
+      "tn_prev": 225.77,
+      "tn_carr": 151.77,
       "transportadoras": [
         {
           "nome": "PARAISO TRANSP. DE FERTILIZANTES",
@@ -286,10 +286,10 @@
           "nome": "GWM LOGISTICA INTEGRADA LTDA",
           "cnpj": "34462809000408",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 76.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 76.5,
+          "tn_carr": 38.5
         }
       ]
     },
@@ -340,19 +340,19 @@
       "cliente": "DESCARGA",
       "produto": "COQUE",
       "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 47.14,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 46.38,
+      "tn_carr": 46.38,
       "transportadoras": [
         {
           "nome": "EMPREENDIMENTOS RODEIRO S.A.",
           "cnpj": "26178616000302",
           "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 47.14,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 46.38,
+          "tn_carr": 46.38
         }
       ]
     },
