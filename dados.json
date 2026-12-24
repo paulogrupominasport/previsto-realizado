@@ -1,38 +1,38 @@
 {
   "data_relatorio": "24/12/2026",
-  "gerado_em": "2026-12-24T09:00:15",
-  "atualizado_em": "2026-12-24T12:05:28",
+  "gerado_em": "2026-12-24T10:00:12",
+  "atualizado_em": "2026-12-24T13:05:30",
   "totais": {
-    "prog": 36,
-    "carr": 3,
-    "falta": 33,
-    "tn_prev": 1401.68,
-    "tn_carr": 146.68
+    "prog": 38,
+    "carr": 12,
+    "falta": 26,
+    "tn_prev": 1492.64,
+    "tn_carr": 518.64
   },
   "por_cliente": [
     {
       "cliente": "CSN (CANTAGALO)",
-      "prog": 12,
-      "carr": 0,
-      "falta": 12,
-      "tn_prev": 414.0,
-      "tn_carr": 0.0
+      "prog": 14,
+      "carr": 5,
+      "falta": 9,
+      "tn_prev": 498.55,
+      "tn_carr": 184.55
     },
     {
       "cliente": "CSN (ARCOS)",
       "prog": 9,
-      "carr": 2,
-      "falta": 7,
-      "tn_prev": 375.56,
-      "tn_carr": 97.56
+      "carr": 4,
+      "falta": 5,
+      "tn_prev": 377.19,
+      "tn_carr": 195.19
     },
     {
       "cliente": "BELOCAL MTZ",
       "prog": 6,
-      "carr": 1,
-      "falta": 5,
-      "tn_prev": 240.12,
-      "tn_carr": 49.12
+      "carr": 2,
+      "falta": 4,
+      "tn_prev": 240.83,
+      "tn_carr": 97.83
     },
     {
       "cliente": "CSN (MOC)",
@@ -53,20 +53,20 @@
     {
       "cliente": "LS METAIS",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 75.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 79.07,
+      "tn_carr": 41.07
     }
   ],
   "por_produto": [
     {
       "produto": "PETCOKE",
-      "prog": 32,
-      "carr": 3,
-      "falta": 29,
-      "tn_prev": 1228.68,
-      "tn_carr": 146.68
+      "prog": 34,
+      "carr": 11,
+      "falta": 23,
+      "tn_prev": 1315.57,
+      "tn_carr": 477.57
     },
     {
       "produto": "PETRÓLEO",
@@ -79,10 +79,10 @@
     {
       "produto": "Antracito",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 75.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 79.07,
+      "tn_carr": 41.07
     }
   ],
   "lotes": [
@@ -90,20 +90,20 @@
       "lote": "CSN (CANTAGALO) - PETCOKE - BLEND - OLGA + BELK",
       "cliente": "CSN (CANTAGALO)",
       "produto": "PETCOKE",
-      "prog": 12,
-      "carr": 0,
-      "falta": 12,
-      "tn_prev": 414.0,
-      "tn_carr": 0.0,
+      "prog": 14,
+      "carr": 5,
+      "falta": 9,
+      "tn_prev": 498.55,
+      "tn_carr": 184.55,
       "transportadoras": [
         {
           "nome": "EXP. ROTA LIVRE (RJ)",
           "cnpj": "26240904000269",
-          "prog": 12,
-          "carr": 0,
-          "falta": 12,
-          "tn_prev": 414.0,
-          "tn_carr": 0.0
+          "prog": 14,
+          "carr": 5,
+          "falta": 9,
+          "tn_prev": 498.55,
+          "tn_carr": 184.55
         }
       ]
     },
@@ -112,10 +112,10 @@
       "cliente": "CSN (ARCOS)",
       "produto": "PETCOKE",
       "prog": 9,
-      "carr": 2,
-      "falta": 7,
-      "tn_prev": 375.56,
-      "tn_carr": 97.56,
+      "carr": 4,
+      "falta": 5,
+      "tn_prev": 377.19,
+      "tn_carr": 195.19,
       "transportadoras": [
         {
           "nome": "WSV TRANSPORTES (RJ)",
@@ -139,10 +139,10 @@
           "nome": "AR MACEDO (RJ)",
           "cnpj": "08443139000383",
           "prog": 4,
-          "carr": 2,
-          "falta": 2,
-          "tn_prev": 193.56,
-          "tn_carr": 97.56
+          "carr": 4,
+          "falta": 0,
+          "tn_prev": 195.19,
+          "tn_carr": 195.19
         }
       ]
     },
@@ -151,19 +151,19 @@
       "cliente": "BELOCAL MTZ",
       "produto": "PETCOKE",
       "prog": 6,
-      "carr": 1,
-      "falta": 5,
-      "tn_prev": 240.12,
-      "tn_carr": 49.12,
+      "carr": 2,
+      "falta": 4,
+      "tn_prev": 240.83,
+      "tn_carr": 97.83,
       "transportadoras": [
         {
           "nome": "RODEIRO (RJ)",
           "cnpj": "26178616000302",
           "prog": 6,
-          "carr": 1,
-          "falta": 5,
-          "tn_prev": 240.12,
-          "tn_carr": 49.12
+          "carr": 2,
+          "falta": 4,
+          "tn_prev": 240.83,
+          "tn_carr": 97.83
         }
       ]
     },
@@ -223,19 +223,19 @@
       "cliente": "LS METAIS",
       "produto": "Antracito",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 75.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 79.07,
+      "tn_carr": 41.07,
       "transportadoras": [
         {
           "nome": "RODOSAFRA (RJ)",
           "cnpj": "26549889000669",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 75.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 79.07,
+          "tn_carr": 41.07
         }
       ]
     }
