@@ -1,12 +1,12 @@
 {
   "data_relatorio": "24/12/2026",
-  "gerado_em": "2026-12-24T07:00:11",
-  "atualizado_em": "2026-12-24T10:05:41",
+  "gerado_em": "2026-12-24T08:00:05",
+  "atualizado_em": "2026-12-24T11:05:29",
   "totais": {
-    "prog": 24,
+    "prog": 31,
     "carr": 0,
-    "falta": 24,
-    "tn_prev": 967.0,
+    "falta": 31,
+    "tn_prev": 1279.0,
     "tn_carr": 0.0
   },
   "por_cliente": [
@@ -27,6 +27,14 @@
       "tn_carr": 0.0
     },
     {
+      "cliente": "BELOCAL MTZ",
+      "prog": 6,
+      "carr": 0,
+      "falta": 6,
+      "tn_prev": 275.0,
+      "tn_carr": 0.0
+    },
+    {
       "cliente": "CSN (MOC)",
       "prog": 3,
       "carr": 0,
@@ -44,20 +52,20 @@
     },
     {
       "cliente": "LS METAIS",
-      "prog": 1,
+      "prog": 2,
       "carr": 0,
-      "falta": 1,
-      "tn_prev": 38.0,
+      "falta": 2,
+      "tn_prev": 75.0,
       "tn_carr": 0.0
     }
   ],
   "por_produto": [
     {
       "produto": "PETCOKE",
-      "prog": 21,
+      "prog": 27,
       "carr": 0,
-      "falta": 21,
-      "tn_prev": 831.0,
+      "falta": 27,
+      "tn_prev": 1106.0,
       "tn_carr": 0.0
     },
     {
@@ -70,10 +78,10 @@
     },
     {
       "produto": "Antracito",
-      "prog": 1,
+      "prog": 2,
       "carr": 0,
-      "falta": 1,
-      "tn_prev": 38.0,
+      "falta": 2,
+      "tn_prev": 75.0,
       "tn_carr": 0.0
     }
   ],
@@ -139,6 +147,27 @@
       ]
     },
     {
+      "lote": "BELOCAL MTZ - PETCOKE - OLGA - PILHA 61",
+      "cliente": "BELOCAL MTZ",
+      "produto": "PETCOKE",
+      "prog": 6,
+      "carr": 0,
+      "falta": 6,
+      "tn_prev": 275.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 6,
+          "carr": 0,
+          "falta": 6,
+          "tn_prev": 275.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
       "lote": "CSN (MOC) - PETCOKE - BLEND - OLGA + BELK",
       "cliente": "CSN (MOC)",
       "produto": "PETCOKE",
@@ -184,19 +213,19 @@
       "lote": "LS METAIS - ANTRACITO - PHOENICIAN- PILHA 52",
       "cliente": "LS METAIS",
       "produto": "Antracito",
-      "prog": 1,
+      "prog": 2,
       "carr": 0,
-      "falta": 1,
-      "tn_prev": 38.0,
+      "falta": 2,
+      "tn_prev": 75.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
           "nome": "RODOSAFRA (RJ)",
           "cnpj": "26549889000669",
-          "prog": 1,
+          "prog": 2,
           "carr": 0,
-          "falta": 1,
-          "tn_prev": 38.0,
+          "falta": 2,
+          "tn_prev": 75.0,
           "tn_carr": 0.0
         }
       ]
