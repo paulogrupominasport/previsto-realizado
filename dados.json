@@ -1,15 +1,23 @@
 {
   "data_relatorio": "25/12/2026",
-  "gerado_em": "2026-12-25T10:00:09",
-  "atualizado_em": "2026-12-25T13:05:28",
+  "gerado_em": "2026-12-25T11:00:16",
+  "atualizado_em": "2026-12-25T14:05:27",
   "totais": {
-    "prog": 14,
-    "carr": 6,
-    "falta": 8,
-    "tn_prev": 596.92,
-    "tn_carr": 266.92
+    "prog": 15,
+    "carr": 9,
+    "falta": 6,
+    "tn_prev": 647.74,
+    "tn_carr": 379.74
   },
   "por_cliente": [
+    {
+      "cliente": "CSN (ARCOS)",
+      "prog": 7,
+      "carr": 4,
+      "falta": 3,
+      "tn_prev": 283.22,
+      "tn_carr": 149.22
+    },
     {
       "cliente": "CSN (MOC)",
       "prog": 6,
@@ -17,14 +25,6 @@
       "falta": 1,
       "tn_prev": 268.52,
       "tn_carr": 230.52
-    },
-    {
-      "cliente": "CSN (ARCOS)",
-      "prog": 6,
-      "carr": 1,
-      "falta": 5,
-      "tn_prev": 232.4,
-      "tn_carr": 36.4
     },
     {
       "cliente": "PETRORECONCAVO",
@@ -38,11 +38,11 @@
   "por_produto": [
     {
       "produto": "PETCOKE",
-      "prog": 12,
-      "carr": 6,
-      "falta": 6,
-      "tn_prev": 500.92,
-      "tn_carr": 266.92
+      "prog": 13,
+      "carr": 9,
+      "falta": 4,
+      "tn_prev": 551.74,
+      "tn_carr": 379.74
     },
     {
       "produto": "PETRÓLEO",
@@ -54,6 +54,63 @@
     }
   ],
   "lotes": [
+    {
+      "lote": "CSN (ARCOS) - PETCOKE - BLEND - OLGA + BELK",
+      "cliente": "CSN (ARCOS)",
+      "produto": "PETCOKE",
+      "prog": 7,
+      "carr": 4,
+      "falta": 3,
+      "tn_prev": 283.22,
+      "tn_carr": 149.22,
+      "transportadoras": [
+        {
+          "nome": "WSV TRANSPORTES (RJ)",
+          "cnpj": "13349563000301",
+          "prog": 1,
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 38.82,
+          "tn_carr": 38.82
+        },
+        {
+          "nome": "RODOSAFRA (RJ)",
+          "cnpj": "26549889000669",
+          "prog": 2,
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 84.4,
+          "tn_carr": 36.4
+        },
+        {
+          "nome": "JOMAD (RJ)",
+          "cnpj": "08869670000827",
+          "prog": 1,
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 34.73,
+          "tn_carr": 34.73
+        },
+        {
+          "nome": "D GRANEL (RJ)",
+          "cnpj": "22447684000883",
+          "prog": 2,
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 77.27,
+          "tn_carr": 39.27
+        },
+        {
+          "nome": "AR MACEDO (RJ)",
+          "cnpj": "08443139000383",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 48.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
     {
       "lote": "CSN (MOC) - PETCOKE - BLEND - OLGA + BELK",
       "cliente": "CSN (MOC)",
@@ -81,63 +138,6 @@
           "falta": 1,
           "tn_prev": 76.79,
           "tn_carr": 38.79
-        }
-      ]
-    },
-    {
-      "lote": "CSN (ARCOS) - PETCOKE - BLEND - OLGA + BELK",
-      "cliente": "CSN (ARCOS)",
-      "produto": "PETCOKE",
-      "prog": 6,
-      "carr": 1,
-      "falta": 5,
-      "tn_prev": 232.4,
-      "tn_carr": 36.4,
-      "transportadoras": [
-        {
-          "nome": "WSV TRANSPORTES (RJ)",
-          "cnpj": "13349563000301",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 38.0,
-          "tn_carr": 0.0
-        },
-        {
-          "nome": "RODOSAFRA (RJ)",
-          "cnpj": "26549889000669",
-          "prog": 1,
-          "carr": 1,
-          "falta": 0,
-          "tn_prev": 36.4,
-          "tn_carr": 36.4
-        },
-        {
-          "nome": "JOMAD (RJ)",
-          "cnpj": "08869670000827",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 34.0,
-          "tn_carr": 0.0
-        },
-        {
-          "nome": "D GRANEL (RJ)",
-          "cnpj": "22447684000883",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 76.0,
-          "tn_carr": 0.0
-        },
-        {
-          "nome": "AR MACEDO (RJ)",
-          "cnpj": "08443139000383",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 48.0,
-          "tn_carr": 0.0
         }
       ]
     },
