@@ -1,30 +1,30 @@
 {
   "data_relatorio": "26/12/2026",
-  "gerado_em": "2026-12-26T10:00:11",
-  "atualizado_em": "2026-12-26T13:05:29",
+  "gerado_em": "2026-12-26T11:00:08",
+  "atualizado_em": "2026-12-26T14:05:29",
   "totais": {
-    "prog": 20,
-    "carr": 2,
-    "falta": 18,
-    "tn_prev": 831.01,
-    "tn_carr": 99.01
+    "prog": 21,
+    "carr": 5,
+    "falta": 16,
+    "tn_prev": 867.82,
+    "tn_carr": 244.82
   },
   "por_cliente": [
     {
       "cliente": "CSN (CANTAGALO)",
-      "prog": 9,
+      "prog": 10,
       "carr": 0,
-      "falta": 9,
-      "tn_prev": 331.0,
+      "falta": 10,
+      "tn_prev": 366.0,
       "tn_carr": 0.0
     },
     {
       "cliente": "CIM LIZ",
       "prog": 4,
-      "carr": 0,
-      "falta": 4,
-      "tn_prev": 192.0,
-      "tn_carr": 0.0
+      "carr": 3,
+      "falta": 1,
+      "tn_prev": 193.81,
+      "tn_carr": 145.81
     },
     {
       "cliente": "CSN (ARCOS)",
@@ -54,19 +54,19 @@
   "por_produto": [
     {
       "produto": "PETCOKE",
-      "prog": 14,
+      "prog": 15,
       "carr": 2,
-      "falta": 12,
-      "tn_prev": 541.01,
+      "falta": 13,
+      "tn_prev": 576.01,
       "tn_carr": 99.01
     },
     {
       "produto": "CARVÃO",
       "prog": 4,
-      "carr": 0,
-      "falta": 4,
-      "tn_prev": 192.0,
-      "tn_carr": 0.0
+      "carr": 3,
+      "falta": 1,
+      "tn_prev": 193.81,
+      "tn_carr": 145.81
     },
     {
       "produto": "PETRÓLEO",
@@ -82,19 +82,19 @@
       "lote": "CSN (CANTAGALO) - PETCOKE - BLEND - OLGA + BELK",
       "cliente": "CSN (CANTAGALO)",
       "produto": "PETCOKE",
-      "prog": 9,
+      "prog": 10,
       "carr": 0,
-      "falta": 9,
-      "tn_prev": 331.0,
+      "falta": 10,
+      "tn_prev": 366.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
           "nome": "EXP. ROTA LIVRE (RJ)",
           "cnpj": "26240904000269",
-          "prog": 9,
+          "prog": 10,
           "carr": 0,
-          "falta": 9,
-          "tn_prev": 331.0,
+          "falta": 10,
+          "tn_prev": 366.0,
           "tn_carr": 0.0
         }
       ]
@@ -104,19 +104,19 @@
       "cliente": "CIM LIZ",
       "produto": "CARVÃO",
       "prog": 4,
-      "carr": 0,
-      "falta": 4,
-      "tn_prev": 192.0,
-      "tn_carr": 0.0,
+      "carr": 3,
+      "falta": 1,
+      "tn_prev": 193.81,
+      "tn_carr": 145.81,
       "transportadoras": [
         {
           "nome": "RODEIRO (RJ)",
           "cnpj": "26178616000302",
           "prog": 4,
-          "carr": 0,
-          "falta": 4,
-          "tn_prev": 192.0,
-          "tn_carr": 0.0
+          "carr": 3,
+          "falta": 1,
+          "tn_prev": 193.81,
+          "tn_carr": 145.81
         }
       ]
     },
