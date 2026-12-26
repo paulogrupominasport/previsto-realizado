@@ -1,15 +1,31 @@
 {
   "data_relatorio": "26/12/2026",
-  "gerado_em": "2026-12-26T08:00:06",
-  "atualizado_em": "2026-12-26T11:05:30",
+  "gerado_em": "2026-12-26T09:00:15",
+  "atualizado_em": "2026-12-26T12:05:44",
   "totais": {
-    "prog": 4,
+    "prog": 12,
     "carr": 0,
-    "falta": 4,
-    "tn_prev": 194.0,
+    "falta": 12,
+    "tn_prev": 485.0,
     "tn_carr": 0.0
   },
   "por_cliente": [
+    {
+      "cliente": "CSN (CANTAGALO)",
+      "prog": 5,
+      "carr": 0,
+      "falta": 5,
+      "tn_prev": 180.0,
+      "tn_carr": 0.0
+    },
+    {
+      "cliente": "CSN (ARCOS)",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 169.0,
+      "tn_carr": 0.0
+    },
     {
       "cliente": "PETRORECONCAVO",
       "prog": 2,
@@ -19,15 +35,23 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "CSN (ARCOS)",
-      "prog": 2,
+      "cliente": "CSN (MOC)",
+      "prog": 1,
       "carr": 0,
-      "falta": 2,
-      "tn_prev": 96.0,
+      "falta": 1,
+      "tn_prev": 38.0,
       "tn_carr": 0.0
     }
   ],
   "por_produto": [
+    {
+      "produto": "PETCOKE",
+      "prog": 10,
+      "carr": 0,
+      "falta": 10,
+      "tn_prev": 387.0,
+      "tn_carr": 0.0
+    },
     {
       "produto": "PETRÓLEO",
       "prog": 2,
@@ -35,17 +59,78 @@
       "falta": 2,
       "tn_prev": 98.0,
       "tn_carr": 0.0
-    },
-    {
-      "produto": "PETCOKE",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 96.0,
-      "tn_carr": 0.0
     }
   ],
   "lotes": [
+    {
+      "lote": "CSN (CANTAGALO) - PETCOKE - BLEND - OLGA + BELK",
+      "cliente": "CSN (CANTAGALO)",
+      "produto": "PETCOKE",
+      "prog": 5,
+      "carr": 0,
+      "falta": 5,
+      "tn_prev": 180.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "EXP. ROTA LIVRE (RJ)",
+          "cnpj": "26240904000269",
+          "prog": 5,
+          "carr": 0,
+          "falta": 5,
+          "tn_prev": 180.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "CSN (ARCOS) - PETCOKE - BLEND - OLGA + BELK",
+      "cliente": "CSN (ARCOS)",
+      "produto": "PETCOKE",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 169.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "RODOSAFRA (RJ)",
+          "cnpj": "26549889000669",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 48.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "JOMAD (RJ)",
+          "cnpj": "08869670000827",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 33.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "EXP. ROTA LIVRE (RJ)",
+          "cnpj": "26240904000269",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 40.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "AR MACEDO (RJ)",
+          "cnpj": "08443139000383",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 48.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
     {
       "lote": "PETRORECONCAVO - PETROLEO - GUAMARE",
       "cliente": "PETRORECONCAVO",
@@ -68,31 +153,22 @@
       ]
     },
     {
-      "lote": "CSN (ARCOS) - PETCOKE - BLEND - OLGA + BELK",
-      "cliente": "CSN (ARCOS)",
+      "lote": "CSN (MOC) - PETCOKE - BLEND - OLGA + BELK",
+      "cliente": "CSN (MOC)",
       "produto": "PETCOKE",
-      "prog": 2,
+      "prog": 1,
       "carr": 0,
-      "falta": 2,
-      "tn_prev": 96.0,
+      "falta": 1,
+      "tn_prev": 38.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
-          "nome": "RODOSAFRA (RJ)",
-          "cnpj": "26549889000669",
+          "nome": "D GRANEL (RJ)",
+          "cnpj": "22447684000883",
           "prog": 1,
           "carr": 0,
           "falta": 1,
-          "tn_prev": 48.0,
-          "tn_carr": 0.0
-        },
-        {
-          "nome": "AR MACEDO (RJ)",
-          "cnpj": "08443139000383",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 48.0,
+          "tn_prev": 38.0,
           "tn_carr": 0.0
         }
       ]
