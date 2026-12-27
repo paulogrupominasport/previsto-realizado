@@ -1,12 +1,12 @@
 {
   "data_relatorio": "27/12/2026",
-  "gerado_em": "2026-12-27T11:00:12",
-  "atualizado_em": "2026-12-27T14:05:30",
+  "gerado_em": "2026-12-27T12:00:06",
+  "atualizado_em": "2026-12-27T15:05:32",
   "totais": {
-    "prog": 4,
+    "prog": 6,
     "carr": 0,
-    "falta": 4,
-    "tn_prev": 164.0,
+    "falta": 6,
+    "tn_prev": 249.0,
     "tn_carr": 0.0
   },
   "por_cliente": [
@@ -16,6 +16,14 @@
       "carr": 0,
       "falta": 2,
       "tn_prev": 96.0,
+      "tn_carr": 0.0
+    },
+    {
+      "cliente": "CSN (ARCOS)",
+      "prog": 2,
+      "carr": 0,
+      "falta": 2,
+      "tn_prev": 85.0,
       "tn_carr": 0.0
     },
     {
@@ -29,19 +37,19 @@
   ],
   "por_produto": [
     {
+      "produto": "COQUE",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 153.0,
+      "tn_carr": 0.0
+    },
+    {
       "produto": "PETRÓLEO",
       "prog": 2,
       "carr": 0,
       "falta": 2,
       "tn_prev": 96.0,
-      "tn_carr": 0.0
-    },
-    {
-      "produto": "COQUE",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 68.0,
       "tn_carr": 0.0
     }
   ],
@@ -63,6 +71,27 @@
           "carr": 0,
           "falta": 2,
           "tn_prev": 96.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "CSN (ARCOS) - COQUE VERDE - EXP DIRETA MADISON",
+      "cliente": "CSN (ARCOS)",
+      "produto": "COQUE",
+      "prog": 2,
+      "carr": 0,
+      "falta": 2,
+      "tn_prev": 85.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "D GRANEL (RJ)",
+          "cnpj": "22447684000883",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 85.0,
           "tn_carr": 0.0
         }
       ]
