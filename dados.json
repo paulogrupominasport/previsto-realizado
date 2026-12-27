@@ -1,13 +1,13 @@
 {
   "data_relatorio": "27/12/2026",
-  "gerado_em": "2026-12-27T15:00:15",
-  "atualizado_em": "2026-12-27T18:05:25",
+  "gerado_em": "2026-12-27T16:00:11",
+  "atualizado_em": "2026-12-27T19:05:45",
   "totais": {
-    "prog": 15,
-    "carr": 1,
-    "falta": 14,
-    "tn_prev": 603.24,
-    "tn_carr": 47.24
+    "prog": 18,
+    "carr": 2,
+    "falta": 16,
+    "tn_prev": 705.37,
+    "tn_carr": 94.37
   },
   "por_cliente": [
     {
@@ -27,12 +27,20 @@
       "tn_carr": 0.0
     },
     {
+      "cliente": "CSN (BARROSO)",
+      "prog": 3,
+      "carr": 0,
+      "falta": 3,
+      "tn_prev": 103.0,
+      "tn_carr": 0.0
+    },
+    {
       "cliente": "PETRORECONCAVO",
       "prog": 2,
-      "carr": 1,
-      "falta": 1,
-      "tn_prev": 95.24,
-      "tn_carr": 47.24
+      "carr": 2,
+      "falta": 0,
+      "tn_prev": 94.37,
+      "tn_carr": 94.37
     },
     {
       "cliente": "CSN (CANTAGALO)",
@@ -46,19 +54,19 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 13,
+      "prog": 16,
       "carr": 0,
-      "falta": 13,
-      "tn_prev": 508.0,
+      "falta": 16,
+      "tn_prev": 611.0,
       "tn_carr": 0.0
     },
     {
       "produto": "PETRÓLEO",
       "prog": 2,
-      "carr": 1,
-      "falta": 1,
-      "tn_prev": 95.24,
-      "tn_carr": 47.24
+      "carr": 2,
+      "falta": 0,
+      "tn_prev": 94.37,
+      "tn_carr": 94.37
     }
   ],
   "lotes": [
@@ -123,23 +131,44 @@
       ]
     },
     {
+      "lote": "CSN (BARROSO) - COQUE VERDE - EXP DIRETA MADISON",
+      "cliente": "CSN (BARROSO)",
+      "produto": "COQUE",
+      "prog": 3,
+      "carr": 0,
+      "falta": 3,
+      "tn_prev": 103.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "RODOSAFRA (RJ)",
+          "cnpj": "26549889000669",
+          "prog": 3,
+          "carr": 0,
+          "falta": 3,
+          "tn_prev": 103.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
       "lote": "PETRORECONCAVO - PETROLEO - GUAMARE",
       "cliente": "PETRORECONCAVO",
       "produto": "PETRÓLEO",
       "prog": 2,
-      "carr": 1,
-      "falta": 1,
-      "tn_prev": 95.24,
-      "tn_carr": 47.24,
+      "carr": 2,
+      "falta": 0,
+      "tn_prev": 94.37,
+      "tn_carr": 94.37,
       "transportadoras": [
         {
           "nome": "MINAS TRADING (RN)",
           "cnpj": "05456420001091",
           "prog": 2,
-          "carr": 1,
-          "falta": 1,
-          "tn_prev": 95.24,
-          "tn_carr": 47.24
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 94.37,
+          "tn_carr": 94.37
         }
       ]
     },
