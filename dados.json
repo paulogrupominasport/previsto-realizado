@@ -1,12 +1,12 @@
 {
   "data_relatorio": "27/12/2026",
-  "gerado_em": "2026-12-27T10:00:18",
-  "atualizado_em": "2026-12-27T13:05:29",
+  "gerado_em": "2026-12-27T11:00:12",
+  "atualizado_em": "2026-12-27T14:05:30",
   "totais": {
-    "prog": 2,
+    "prog": 4,
     "carr": 0,
-    "falta": 2,
-    "tn_prev": 96.0,
+    "falta": 4,
+    "tn_prev": 164.0,
     "tn_carr": 0.0
   },
   "por_cliente": [
@@ -17,6 +17,14 @@
       "falta": 2,
       "tn_prev": 96.0,
       "tn_carr": 0.0
+    },
+    {
+      "cliente": "CSN (CANTAGALO)",
+      "prog": 2,
+      "carr": 0,
+      "falta": 2,
+      "tn_prev": 68.0,
+      "tn_carr": 0.0
     }
   ],
   "por_produto": [
@@ -26,6 +34,14 @@
       "carr": 0,
       "falta": 2,
       "tn_prev": 96.0,
+      "tn_carr": 0.0
+    },
+    {
+      "produto": "COQUE",
+      "prog": 2,
+      "carr": 0,
+      "falta": 2,
+      "tn_prev": 68.0,
       "tn_carr": 0.0
     }
   ],
@@ -47,6 +63,27 @@
           "carr": 0,
           "falta": 2,
           "tn_prev": 96.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "CSN (CANTAGALO) - COQUE VERDE - EXP DIRETA MADISON",
+      "cliente": "CSN (CANTAGALO)",
+      "produto": "COQUE",
+      "prog": 2,
+      "carr": 0,
+      "falta": 2,
+      "tn_prev": 68.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "JOMAD (RJ)",
+          "cnpj": "08869670000827",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 68.0,
           "tn_carr": 0.0
         }
       ]
