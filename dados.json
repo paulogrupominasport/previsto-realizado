@@ -1,221 +1,53 @@
 {
-  "data_relatorio": "26/12/2026",
-  "gerado_em": "2026-12-26T23:00:15",
-  "atualizado_em": "2026-12-27T02:05:31",
+  "data_relatorio": "27/12/2026",
+  "gerado_em": "2026-12-27T07:00:19",
+  "atualizado_em": "2026-12-27T10:05:28",
   "totais": {
-    "prog": 30,
-    "carr": 27,
-    "falta": 3,
-    "tn_prev": 1229.22,
-    "tn_carr": 1103.22
+    "prog": 2,
+    "carr": 0,
+    "falta": 2,
+    "tn_prev": 96.0,
+    "tn_carr": 0.0
   },
   "por_cliente": [
     {
-      "cliente": "CSN (CANTAGALO)",
-      "prog": 12,
-      "carr": 11,
-      "falta": 1,
-      "tn_prev": 446.43,
-      "tn_carr": 406.43
-    },
-    {
-      "cliente": "CSN (ARCOS)",
-      "prog": 9,
-      "carr": 8,
-      "falta": 1,
-      "tn_prev": 382.47,
-      "tn_carr": 344.47
-    },
-    {
-      "cliente": "CIM LIZ",
-      "prog": 4,
-      "carr": 4,
-      "falta": 0,
-      "tn_prev": 194.15,
-      "tn_carr": 194.15
-    },
-    {
-      "cliente": "CSN (MOC)",
-      "prog": 3,
-      "carr": 3,
-      "falta": 0,
-      "tn_prev": 111.12,
-      "tn_carr": 111.12
-    },
-    {
       "cliente": "PETRORECONCAVO",
       "prog": 2,
-      "carr": 1,
-      "falta": 1,
-      "tn_prev": 95.05,
-      "tn_carr": 47.05
+      "carr": 0,
+      "falta": 2,
+      "tn_prev": 96.0,
+      "tn_carr": 0.0
     }
   ],
   "por_produto": [
     {
-      "produto": "PETCOKE",
-      "prog": 24,
-      "carr": 22,
-      "falta": 2,
-      "tn_prev": 940.02,
-      "tn_carr": 862.02
-    },
-    {
-      "produto": "CARVÃO",
-      "prog": 4,
-      "carr": 4,
-      "falta": 0,
-      "tn_prev": 194.15,
-      "tn_carr": 194.15
-    },
-    {
       "produto": "PETRÓLEO",
       "prog": 2,
-      "carr": 1,
-      "falta": 1,
-      "tn_prev": 95.05,
-      "tn_carr": 47.05
+      "carr": 0,
+      "falta": 2,
+      "tn_prev": 96.0,
+      "tn_carr": 0.0
     }
   ],
   "lotes": [
-    {
-      "lote": "CSN (CANTAGALO) - PETCOKE - BLEND - OLGA + BELK",
-      "cliente": "CSN (CANTAGALO)",
-      "produto": "PETCOKE",
-      "prog": 12,
-      "carr": 11,
-      "falta": 1,
-      "tn_prev": 446.43,
-      "tn_carr": 406.43,
-      "transportadoras": [
-        {
-          "nome": "EXP. ROTA LIVRE (RJ)",
-          "cnpj": "26240904000269",
-          "prog": 12,
-          "carr": 11,
-          "falta": 1,
-          "tn_prev": 446.43,
-          "tn_carr": 406.43
-        }
-      ]
-    },
-    {
-      "lote": "CSN (ARCOS) - PETCOKE - BLEND - OLGA + BELK",
-      "cliente": "CSN (ARCOS)",
-      "produto": "PETCOKE",
-      "prog": 9,
-      "carr": 8,
-      "falta": 1,
-      "tn_prev": 382.47,
-      "tn_carr": 344.47,
-      "transportadoras": [
-        {
-          "nome": "RODOSAFRA (RJ)",
-          "cnpj": "26549889000669",
-          "prog": 1,
-          "carr": 1,
-          "falta": 0,
-          "tn_prev": 49.36,
-          "tn_carr": 49.36
-        },
-        {
-          "nome": "JOMAD (RJ)",
-          "cnpj": "08869670000827",
-          "prog": 1,
-          "carr": 1,
-          "falta": 0,
-          "tn_prev": 34.96,
-          "tn_carr": 34.96
-        },
-        {
-          "nome": "EXP. ROTA LIVRE (RJ)",
-          "cnpj": "26240904000269",
-          "prog": 4,
-          "carr": 3,
-          "falta": 1,
-          "tn_prev": 164.12,
-          "tn_carr": 126.12
-        },
-        {
-          "nome": "D GRANEL (RJ)",
-          "cnpj": "22447684000883",
-          "prog": 2,
-          "carr": 2,
-          "falta": 0,
-          "tn_prev": 84.38,
-          "tn_carr": 84.38
-        },
-        {
-          "nome": "AR MACEDO (RJ)",
-          "cnpj": "08443139000383",
-          "prog": 1,
-          "carr": 1,
-          "falta": 0,
-          "tn_prev": 49.65,
-          "tn_carr": 49.65
-        }
-      ]
-    },
-    {
-      "lote": "CIM LIZ- CARVÃO LILA MUNDRA- PILHA 47- SUBCONTRATAÇÃO",
-      "cliente": "CIM LIZ",
-      "produto": "CARVÃO",
-      "prog": 4,
-      "carr": 4,
-      "falta": 0,
-      "tn_prev": 194.15,
-      "tn_carr": 194.15,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 4,
-          "carr": 4,
-          "falta": 0,
-          "tn_prev": 194.15,
-          "tn_carr": 194.15
-        }
-      ]
-    },
-    {
-      "lote": "CSN (MOC) - PETCOKE - BLEND - OLGA + BELK",
-      "cliente": "CSN (MOC)",
-      "produto": "PETCOKE",
-      "prog": 3,
-      "carr": 3,
-      "falta": 0,
-      "tn_prev": 111.12,
-      "tn_carr": 111.12,
-      "transportadoras": [
-        {
-          "nome": "D GRANEL (RJ)",
-          "cnpj": "22447684000883",
-          "prog": 3,
-          "carr": 3,
-          "falta": 0,
-          "tn_prev": 111.12,
-          "tn_carr": 111.12
-        }
-      ]
-    },
     {
       "lote": "PETRORECONCAVO - PETROLEO - GUAMARE",
       "cliente": "PETRORECONCAVO",
       "produto": "PETRÓLEO",
       "prog": 2,
-      "carr": 1,
-      "falta": 1,
-      "tn_prev": 95.049,
-      "tn_carr": 47.049,
+      "carr": 0,
+      "falta": 2,
+      "tn_prev": 96.0,
+      "tn_carr": 0.0,
       "transportadoras": [
         {
           "nome": "MINAS TRADING (RN)",
           "cnpj": "05456420001091",
           "prog": 2,
-          "carr": 1,
-          "falta": 1,
-          "tn_prev": 95.049,
-          "tn_carr": 47.049
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 96.0,
+          "tn_carr": 0.0
         }
       ]
     }
