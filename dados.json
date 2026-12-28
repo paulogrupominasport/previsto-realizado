@@ -1,21 +1,21 @@
 {
   "data_relatorio": "28/12/2026",
-  "gerado_em": "2026-12-28T08:00:19",
-  "atualizado_em": "2026-12-28T11:05:29",
+  "gerado_em": "2026-12-28T09:00:12",
+  "atualizado_em": "2026-12-28T12:05:25",
   "totais": {
-    "prog": 49,
-    "carr": 0,
-    "falta": 49,
-    "tn_prev": 1931.41,
-    "tn_carr": 0.0
+    "prog": 55,
+    "carr": 2,
+    "falta": 53,
+    "tn_prev": 2151.41,
+    "tn_carr": 83.38
   },
   "por_cliente": [
     {
       "cliente": "CSN (ARCOS)",
-      "prog": 14,
+      "prog": 16,
       "carr": 0,
-      "falta": 14,
-      "tn_prev": 559.0,
+      "falta": 16,
+      "tn_prev": 635.0,
       "tn_carr": 0.0
     },
     {
@@ -28,18 +28,18 @@
     },
     {
       "cliente": "CSN (CANTAGALO)",
-      "prog": 6,
+      "prog": 7,
       "carr": 0,
-      "falta": 6,
-      "tn_prev": 248.0,
+      "falta": 7,
+      "tn_prev": 281.0,
       "tn_carr": 0.0
     },
     {
-      "cliente": "BRASKEM",
-      "prog": 5,
+      "cliente": "SUPREMO",
+      "prog": 7,
       "carr": 0,
-      "falta": 5,
-      "tn_prev": 184.0,
+      "falta": 7,
+      "tn_prev": 263.0,
       "tn_carr": 0.0
     },
     {
@@ -51,12 +51,12 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "SUPREMO",
-      "prog": 4,
-      "carr": 0,
-      "falta": 4,
-      "tn_prev": 152.0,
-      "tn_carr": 0.0
+      "cliente": "BRASKEM",
+      "prog": 3,
+      "carr": 2,
+      "falta": 1,
+      "tn_prev": 114.0,
+      "tn_carr": 83.38
     },
     {
       "cliente": "DESCARGA MINÉRIO",
@@ -81,24 +81,40 @@
       "falta": 1,
       "tn_prev": 48.0,
       "tn_carr": 0.0
+    },
+    {
+      "cliente": "SUPREMO POMERODE",
+      "prog": 1,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 36.0,
+      "tn_carr": 0.0
+    },
+    {
+      "cliente": "CSN (VOLTA REDONDA)",
+      "prog": 1,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 34.0,
+      "tn_carr": 0.0
     }
   ],
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 39,
+      "prog": 47,
       "carr": 0,
-      "falta": 39,
-      "tn_prev": 1539.0,
+      "falta": 47,
+      "tn_prev": 1829.0,
       "tn_carr": 0.0
     },
     {
       "produto": "TÉRMICO",
-      "prog": 5,
-      "carr": 0,
-      "falta": 5,
-      "tn_prev": 184.0,
-      "tn_carr": 0.0
+      "prog": 3,
+      "carr": 2,
+      "falta": 1,
+      "tn_prev": 114.0,
+      "tn_carr": 83.38
     },
     {
       "produto": "Trindade",
@@ -122,10 +138,10 @@
       "lote": "CSN (ARCOS) - COQUE VERDE - EXP DIRETA MADISON",
       "cliente": "CSN (ARCOS)",
       "produto": "COQUE",
-      "prog": 14,
+      "prog": 16,
       "carr": 0,
-      "falta": 14,
-      "tn_prev": 559.0,
+      "falta": 16,
+      "tn_prev": 635.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
@@ -153,6 +169,15 @@
           "carr": 0,
           "falta": 1,
           "tn_prev": 39.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "AR MACEDO (RJ)",
+          "cnpj": "08443139000383",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 76.0,
           "tn_carr": 0.0
         }
       ]
@@ -191,19 +216,67 @@
       "lote": "CSN (CANTAGALO) - COQUE VERDE - EXP DIRETA MADISON",
       "cliente": "CSN (CANTAGALO)",
       "produto": "COQUE",
-      "prog": 6,
+      "prog": 7,
       "carr": 0,
-      "falta": 6,
-      "tn_prev": 248.0,
+      "falta": 7,
+      "tn_prev": 281.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
           "nome": "EXP. ROTA LIVRE (RJ)",
           "cnpj": "26240904000269",
-          "prog": 6,
+          "prog": 7,
           "carr": 0,
-          "falta": 6,
-          "tn_prev": 248.0,
+          "falta": 7,
+          "tn_prev": 281.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
+      "cliente": "SUPREMO",
+      "produto": "COQUE",
+      "prog": 7,
+      "carr": 0,
+      "falta": 7,
+      "tn_prev": 263.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "PARAISO TRANSP. DE FERTILIZANTES",
+          "cnpj": "15058185000162",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 76.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "PAGANI (SC)",
+          "cnpj": "26291836000186",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 37.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "ICOOLTRAN (SC)",
+          "cnpj": "23839841000192",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 74.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "GWM LOGISTICA INTEGRADA LTDA",
+          "cnpj": "34462809000408",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 76.0,
           "tn_carr": 0.0
         }
       ]
@@ -248,36 +321,6 @@
       ]
     },
     {
-      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
-      "cliente": "SUPREMO",
-      "produto": "COQUE",
-      "prog": 4,
-      "carr": 0,
-      "falta": 4,
-      "tn_prev": 152.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "PARAISO TRANSP. DE FERTILIZANTES",
-          "cnpj": "15058185000162",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 76.0,
-          "tn_carr": 0.0
-        },
-        {
-          "nome": "GWM LOGISTICA INTEGRADA LTDA",
-          "cnpj": "34462809000408",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 76.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
       "lote": "DESCARGA MINÉRIO - TRINDADE - SINTER FEED - PILHA 18",
       "cliente": "DESCARGA MINÉRIO",
       "produto": "Trindade",
@@ -294,27 +337,6 @@
           "carr": 0,
           "falta": 3,
           "tn_prev": 110.41,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "BRASKEM - TÉRMICO MV ATLAS S - PILHA 95",
-      "cliente": "BRASKEM",
-      "produto": "TÉRMICO",
-      "prog": 3,
-      "carr": 0,
-      "falta": 3,
-      "tn_prev": 100.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "ICOOLTRAN (SC)",
-          "cnpj": "23839841000192",
-          "prog": 3,
-          "carr": 0,
-          "falta": 3,
-          "tn_prev": 100.0,
           "tn_carr": 0.0
         }
       ]
@@ -345,19 +367,19 @@
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
+      "carr": 2,
+      "falta": 0,
       "tn_prev": 84.0,
-      "tn_carr": 0.0,
+      "tn_carr": 83.38,
       "transportadoras": [
         {
           "nome": "LUAN DE SOUZA BONFANTE (SC)",
           "cnpj": "21430615000128",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
+          "carr": 2,
+          "falta": 0,
           "tn_prev": 84.0,
-          "tn_carr": 0.0
+          "tn_carr": 83.38
         }
       ]
     },
@@ -378,6 +400,69 @@
           "carr": 0,
           "falta": 1,
           "tn_prev": 48.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "SUPREMO POMERODE - COQUE VERDE -MV CONCARAN- PILHA 24",
+      "cliente": "SUPREMO POMERODE",
+      "produto": "COQUE",
+      "prog": 1,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 36.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "ICOOLTRAN (SC)",
+          "cnpj": "23839841000192",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 36.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "CSN (VOLTA REDONDA) - COQUE VERDE - EXP DIRETA MADISON",
+      "cliente": "CSN (VOLTA REDONDA)",
+      "produto": "COQUE",
+      "prog": 1,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 34.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "JOMAD (RJ)",
+          "cnpj": "08869670000827",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 34.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "BRASKEM - TÉRMICO MV ATLAS S - PILHA 95",
+      "cliente": "BRASKEM",
+      "produto": "TÉRMICO",
+      "prog": 1,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 30.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "ICOOLTRAN (SC)",
+          "cnpj": "23839841000192",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 30.0,
           "tn_carr": 0.0
         }
       ]
