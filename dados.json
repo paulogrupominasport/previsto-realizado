@@ -1,12 +1,12 @@
 {
   "data_relatorio": "28/12/2026",
-  "gerado_em": "2026-12-28T07:00:14",
-  "atualizado_em": "2026-12-28T10:05:36",
+  "gerado_em": "2026-12-28T08:00:19",
+  "atualizado_em": "2026-12-28T11:05:29",
   "totais": {
-    "prog": 44,
+    "prog": 49,
     "carr": 0,
-    "falta": 44,
-    "tn_prev": 1743.41,
+    "falta": 49,
+    "tn_prev": 1931.41,
     "tn_carr": 0.0
   },
   "por_cliente": [
@@ -43,6 +43,22 @@
       "tn_carr": 0.0
     },
     {
+      "cliente": "CSN (MONTES CLAROS)",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 160.0,
+      "tn_carr": 0.0
+    },
+    {
+      "cliente": "SUPREMO",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 152.0,
+      "tn_carr": 0.0
+    },
+    {
       "cliente": "DESCARGA MINÉRIO",
       "prog": 3,
       "carr": 0,
@@ -59,23 +75,7 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "SUPREMO",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 76.0,
-      "tn_carr": 0.0
-    },
-    {
       "cliente": "CSN (PEDRO LEOPOLDO)",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 48.0,
-      "tn_carr": 0.0
-    },
-    {
-      "cliente": "CSN (MONTES CLAROS)",
       "prog": 1,
       "carr": 0,
       "falta": 1,
@@ -86,10 +86,10 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 34,
+      "prog": 39,
       "carr": 0,
-      "falta": 34,
-      "tn_prev": 1351.0,
+      "falta": 39,
+      "tn_prev": 1539.0,
       "tn_carr": 0.0
     },
     {
@@ -209,6 +209,75 @@
       ]
     },
     {
+      "lote": "CSN (MONTES CLAROS) - COQUE VERDE - EXP DIRETA MADISON",
+      "cliente": "CSN (MONTES CLAROS)",
+      "produto": "COQUE",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 160.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "RODOSAFRA (RJ)",
+          "cnpj": "26549889000669",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 74.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 48.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "EXP. ROTA LIVRE (RJ)",
+          "cnpj": "26240904000269",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 38.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
+      "cliente": "SUPREMO",
+      "produto": "COQUE",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 152.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "PARAISO TRANSP. DE FERTILIZANTES",
+          "cnpj": "15058185000162",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 76.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "GWM LOGISTICA INTEGRADA LTDA",
+          "cnpj": "34462809000408",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 76.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
       "lote": "DESCARGA MINÉRIO - TRINDADE - SINTER FEED - PILHA 18",
       "cliente": "DESCARGA MINÉRIO",
       "produto": "Trindade",
@@ -293,50 +362,8 @@
       ]
     },
     {
-      "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
-      "cliente": "SUPREMO",
-      "produto": "COQUE",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 76.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "GWM LOGISTICA INTEGRADA LTDA",
-          "cnpj": "34462809000408",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 76.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
       "lote": "CSN (PEDRO LEOPOLDO) - COQUE VERDE - EXP DIRETA MADISON",
       "cliente": "CSN (PEDRO LEOPOLDO)",
-      "produto": "COQUE",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 48.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 48.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "CSN (MONTES CLAROS) - COQUE VERDE - EXP DIRETA MADISON",
-      "cliente": "CSN (MONTES CLAROS)",
       "produto": "COQUE",
       "prog": 1,
       "carr": 0,
