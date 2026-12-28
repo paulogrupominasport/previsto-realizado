@@ -1,22 +1,22 @@
 {
   "data_relatorio": "28/12/2026",
-  "gerado_em": "2026-12-28T14:00:12",
-  "atualizado_em": "2026-12-28T17:05:29",
+  "gerado_em": "2026-12-28T14:48:26",
+  "atualizado_em": "2026-12-28T17:50:34",
   "totais": {
-    "prog": 101,
-    "carr": 29,
-    "falta": 72,
-    "tn_prev": 3889.39,
-    "tn_carr": 1109.43
+    "prog": 103,
+    "carr": 35,
+    "falta": 68,
+    "tn_prev": 3962.09,
+    "tn_carr": 1376.84
   },
   "por_cliente": [
     {
       "cliente": "CSN (ARCOS)",
-      "prog": 34,
-      "carr": 14,
-      "falta": 20,
-      "tn_prev": 1346.46,
-      "tn_carr": 520.96
+      "prog": 36,
+      "carr": 15,
+      "falta": 21,
+      "tn_prev": 1417.84,
+      "tn_carr": 568.34
     },
     {
       "cliente": "CSN (BARROSO)",
@@ -37,10 +37,10 @@
     {
       "cliente": "BRASKEM",
       "prog": 10,
-      "carr": 5,
-      "falta": 5,
+      "carr": 7,
+      "falta": 3,
       "tn_prev": 366.0,
-      "tn_carr": 207.48
+      "tn_carr": 302.19
     },
     {
       "cliente": "CSN (MONTES CLAROS)",
@@ -53,10 +53,10 @@
     {
       "cliente": "SUPREMO",
       "prog": 7,
-      "carr": 2,
-      "falta": 5,
-      "tn_prev": 263.7,
-      "tn_carr": 76.7
+      "carr": 4,
+      "falta": 3,
+      "tn_prev": 265.81,
+      "tn_carr": 154.81
     },
     {
       "cliente": "BELOCAL MTZ",
@@ -77,10 +77,10 @@
     {
       "cliente": "PETRORECONCAVO",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 98.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 97.21,
+      "tn_carr": 47.21
     },
     {
       "cliente": "SUPREMO POMERODE",
@@ -110,19 +110,19 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 83,
-      "carr": 22,
-      "falta": 61,
-      "tn_prev": 3174.26,
-      "tn_carr": 827.76
+      "prog": 85,
+      "carr": 25,
+      "falta": 60,
+      "tn_prev": 3247.75,
+      "tn_carr": 953.25
     },
     {
       "produto": "TÉRMICO",
       "prog": 10,
-      "carr": 5,
-      "falta": 5,
+      "carr": 7,
+      "falta": 3,
       "tn_prev": 366.0,
-      "tn_carr": 207.48
+      "tn_carr": 302.19
     },
     {
       "produto": "PETCOKE",
@@ -143,10 +143,10 @@
     {
       "produto": "PETRÓLEO",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 98.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 97.21,
+      "tn_carr": 47.21
     }
   ],
   "lotes": [
@@ -154,11 +154,11 @@
       "lote": "CSN (ARCOS) - COQUE VERDE - EXP DIRETA MADISON",
       "cliente": "CSN (ARCOS)",
       "produto": "COQUE",
-      "prog": 34,
-      "carr": 14,
-      "falta": 20,
-      "tn_prev": 1346.46,
-      "tn_carr": 520.96,
+      "prog": 36,
+      "carr": 15,
+      "falta": 21,
+      "tn_prev": 1417.84,
+      "tn_carr": 568.34,
       "transportadoras": [
         {
           "nome": "WSV TRANSPORTES (RJ)",
@@ -182,10 +182,10 @@
           "nome": "RODEIRO (RJ)",
           "cnpj": "26178616000302",
           "prog": 7,
-          "carr": 0,
-          "falta": 7,
-          "tn_prev": 285.5,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 6,
+          "tn_prev": 284.88,
+          "tn_carr": 47.38
         },
         {
           "nome": "IRAVANTE (RJ)",
@@ -199,19 +199,19 @@
         {
           "nome": "EXP. ROTA LIVRE (RJ)",
           "cnpj": "26240904000269",
-          "prog": 5,
+          "prog": 6,
           "carr": 3,
-          "falta": 2,
-          "tn_prev": 221.9,
+          "falta": 3,
+          "tn_prev": 259.9,
           "tn_carr": 121.9
         },
         {
           "nome": "D GRANEL (RJ)",
           "cnpj": "22447684000883",
-          "prog": 3,
+          "prog": 4,
           "carr": 0,
-          "falta": 3,
-          "tn_prev": 124.0,
+          "falta": 4,
+          "tn_prev": 158.0,
           "tn_carr": 0.0
         },
         {
@@ -347,19 +347,19 @@
       "cliente": "SUPREMO",
       "produto": "COQUE",
       "prog": 7,
-      "carr": 2,
-      "falta": 5,
-      "tn_prev": 263.7,
-      "tn_carr": 76.7,
+      "carr": 4,
+      "falta": 3,
+      "tn_prev": 265.81,
+      "tn_carr": 154.81,
       "transportadoras": [
         {
           "nome": "PARAISO TRANSP. DE FERTILIZANTES",
           "cnpj": "15058185000162",
           "prog": 2,
-          "carr": 1,
-          "falta": 1,
-          "tn_prev": 76.32,
-          "tn_carr": 38.32
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 77.23,
+          "tn_carr": 77.23
         },
         {
           "nome": "PAGANI (SC)",
@@ -383,10 +383,10 @@
           "nome": "GWM LOGISTICA INTEGRADA LTDA",
           "cnpj": "34462809000408",
           "prog": 2,
-          "carr": 1,
-          "falta": 1,
-          "tn_prev": 76.38,
-          "tn_carr": 38.38
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 77.58,
+          "tn_carr": 77.58
         }
       ]
     },
@@ -395,10 +395,10 @@
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
       "prog": 5,
-      "carr": 2,
-      "falta": 3,
+      "carr": 4,
+      "falta": 1,
       "tn_prev": 192.0,
-      "tn_carr": 83.38,
+      "tn_carr": 178.09,
       "transportadoras": [
         {
           "nome": "LUAN DE SOUZA BONFANTE (SC)",
@@ -413,10 +413,10 @@
           "nome": "CANEVER (SC)",
           "cnpj": "42029409000180",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
+          "carr": 2,
+          "falta": 0,
           "tn_prev": 96.0,
-          "tn_carr": 0.0
+          "tn_carr": 94.71
         },
         {
           "nome": "ATR MINHOCAO",
@@ -506,19 +506,19 @@
       "cliente": "PETRORECONCAVO",
       "produto": "PETRÓLEO",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 98.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 97.212,
+      "tn_carr": 47.212,
       "transportadoras": [
         {
           "nome": "MINAS TRADING (RN)",
           "cnpj": "05456420001091",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 98.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 97.212,
+          "tn_carr": 47.212
         }
       ]
     },
