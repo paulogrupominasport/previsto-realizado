@@ -1,30 +1,30 @@
 {
   "data_relatorio": "29/12/2026",
-  "gerado_em": "2026-12-29T10:00:09",
-  "atualizado_em": "2026-12-29T13:05:25",
+  "gerado_em": "2026-12-29T11:00:12",
+  "atualizado_em": "2026-12-29T14:05:31",
   "totais": {
     "prog": 124,
-    "carr": 7,
-    "falta": 117,
-    "tn_prev": 4767.11,
-    "tn_carr": 280.25
+    "carr": 15,
+    "falta": 109,
+    "tn_prev": 4747.29,
+    "tn_carr": 584.03
   },
   "por_cliente": [
     {
       "cliente": "CSN (ARCOS)",
       "prog": 43,
-      "carr": 1,
-      "falta": 42,
-      "tn_prev": 1751.82,
-      "tn_carr": 34.82
+      "carr": 4,
+      "falta": 39,
+      "tn_prev": 1747.98,
+      "tn_carr": 146.98
     },
     {
       "cliente": "CSN (BARROSO)",
-      "prog": 26,
-      "carr": 0,
-      "falta": 26,
-      "tn_prev": 963.0,
-      "tn_carr": 0.0
+      "prog": 27,
+      "carr": 2,
+      "falta": 25,
+      "tn_prev": 993.66,
+      "tn_carr": 69.66
     },
     {
       "cliente": "CSN (CANTAGALO)",
@@ -45,18 +45,18 @@
     {
       "cliente": "BRASKEM",
       "prog": 7,
-      "carr": 2,
-      "falta": 5,
+      "carr": 3,
+      "falta": 4,
       "tn_prev": 269.8,
-      "tn_carr": 94.94
+      "tn_carr": 141.54
     },
     {
       "cliente": "SUPREMO",
       "prog": 6,
-      "carr": 3,
-      "falta": 3,
-      "tn_prev": 224.65,
-      "tn_carr": 114.65
+      "carr": 5,
+      "falta": 1,
+      "tn_prev": 226.01,
+      "tn_carr": 190.01
     },
     {
       "cliente": "PETRORECONCAVO",
@@ -83,14 +83,6 @@
       "tn_carr": 0.0
     },
     {
-      "cliente": "CIM. LIZ",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 48.0,
-      "tn_carr": 0.0
-    },
-    {
       "cliente": "DESCARGA MINÉRIO",
       "prog": 1,
       "carr": 1,
@@ -103,18 +95,18 @@
     {
       "produto": "COQUE",
       "prog": 114,
-      "carr": 4,
-      "falta": 110,
-      "tn_prev": 4365.47,
-      "tn_carr": 149.47
+      "carr": 11,
+      "falta": 103,
+      "tn_prev": 4345.65,
+      "tn_carr": 406.65
     },
     {
       "produto": "TÉRMICO",
       "prog": 7,
-      "carr": 2,
-      "falta": 5,
+      "carr": 3,
+      "falta": 4,
       "tn_prev": 269.8,
-      "tn_carr": 94.94
+      "tn_carr": 141.54
     },
     {
       "produto": "PETRÓLEO",
@@ -139,10 +131,10 @@
       "cliente": "CSN (ARCOS)",
       "produto": "COQUE",
       "prog": 43,
-      "carr": 1,
-      "falta": 42,
-      "tn_prev": 1751.82,
-      "tn_carr": 34.82,
+      "carr": 4,
+      "falta": 39,
+      "tn_prev": 1747.98,
+      "tn_carr": 146.98,
       "transportadoras": [
         {
           "nome": "WSV TRANSPORTES (RJ)",
@@ -193,10 +185,10 @@
           "nome": "D GRANEL (RJ)",
           "cnpj": "22447684000883",
           "prog": 9,
-          "carr": 0,
-          "falta": 9,
-          "tn_prev": 341.0,
-          "tn_carr": 0.0
+          "carr": 3,
+          "falta": 6,
+          "tn_prev": 337.16,
+          "tn_carr": 112.16
         },
         {
           "nome": "CANEVER (SC)",
@@ -222,37 +214,37 @@
       "lote": "CSN (BARROSO) - COQUE VERDE - EXP DIRETA MADISON",
       "cliente": "CSN (BARROSO)",
       "produto": "COQUE",
-      "prog": 26,
-      "carr": 0,
-      "falta": 26,
-      "tn_prev": 963.0,
-      "tn_carr": 0.0,
+      "prog": 27,
+      "carr": 2,
+      "falta": 25,
+      "tn_prev": 993.66,
+      "tn_carr": 69.66,
       "transportadoras": [
         {
           "nome": "WSV TRANSPORTES (RJ)",
           "cnpj": "13349563000301",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 79.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 77.6,
+          "tn_carr": 37.6
         },
         {
           "nome": "RODOSAFRA (RJ)",
           "cnpj": "26549889000669",
           "prog": 11,
-          "carr": 0,
-          "falta": 11,
-          "tn_prev": 403.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 10,
+          "tn_prev": 397.06,
+          "tn_carr": 32.06
         },
         {
           "nome": "MRX TRANSP. (RJ)",
           "cnpj": "26586645000222",
-          "prog": 2,
+          "prog": 3,
           "carr": 0,
-          "falta": 2,
-          "tn_prev": 76.0,
+          "falta": 3,
+          "tn_prev": 114.0,
           "tn_carr": 0.0
         },
         {
@@ -349,10 +341,10 @@
       "cliente": "SUPREMO",
       "produto": "COQUE",
       "prog": 6,
-      "carr": 3,
-      "falta": 3,
-      "tn_prev": 224.65,
-      "tn_carr": 114.65,
+      "carr": 5,
+      "falta": 1,
+      "tn_prev": 226.01,
+      "tn_carr": 190.01,
       "transportadoras": [
         {
           "nome": "PARAISO TRANSP. DE FERTILIZANTES",
@@ -367,19 +359,19 @@
           "nome": "ICOOLTRAN (SC)",
           "cnpj": "23839841000192",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 72.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 72.12,
+          "tn_carr": 36.12
         },
         {
           "nome": "GWM LOGISTICA INTEGRADA LTDA",
           "cnpj": "34462809000408",
           "prog": 2,
-          "carr": 1,
-          "falta": 1,
-          "tn_prev": 76.74,
-          "tn_carr": 38.74
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 77.98,
+          "tn_carr": 77.98
         }
       ]
     },
@@ -388,10 +380,10 @@
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
       "prog": 4,
-      "carr": 2,
-      "falta": 2,
+      "carr": 3,
+      "falta": 1,
       "tn_prev": 146.8,
-      "tn_carr": 94.94,
+      "tn_carr": 141.54,
       "transportadoras": [
         {
           "nome": "FRATELLI (SC)",
@@ -406,10 +398,10 @@
           "nome": "CANEVER (SC)",
           "cnpj": "42029409000180",
           "prog": 2,
-          "carr": 1,
-          "falta": 1,
+          "carr": 2,
+          "falta": 0,
           "tn_prev": 52.8,
-          "tn_carr": 47.72
+          "tn_carr": 94.32
         }
       ]
     },
@@ -479,27 +471,6 @@
     {
       "lote": "CSN (VOLTA REDONDA) - COQUE VERDE - EXP DIRETA MADISON",
       "cliente": "CSN (VOLTA REDONDA)",
-      "produto": "COQUE",
-      "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 48.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "RODEIRO (RJ)",
-          "cnpj": "26178616000302",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 48.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "CIM. LIZ - COQUE MTE- OLGA - PILHA 61- SUBCONTRATAÇÃO",
-      "cliente": "CIM. LIZ",
       "produto": "COQUE",
       "prog": 1,
       "carr": 0,
