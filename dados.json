@@ -1,21 +1,21 @@
 {
   "data_relatorio": "29/12/2026",
-  "gerado_em": "2026-12-29T08:00:18",
-  "atualizado_em": "2026-12-29T11:05:28",
+  "gerado_em": "2026-12-29T08:31:17",
+  "atualizado_em": "2026-12-29T11:35:28",
   "totais": {
-    "prog": 103,
+    "prog": 111,
     "carr": 0,
-    "falta": 103,
-    "tn_prev": 3923.74,
+    "falta": 111,
+    "tn_prev": 4297.74,
     "tn_carr": 0.0
   },
   "por_cliente": [
     {
       "cliente": "CSN (ARCOS)",
-      "prog": 37,
+      "prog": 43,
       "carr": 0,
-      "falta": 37,
-      "tn_prev": 1464.0,
+      "falta": 43,
+      "tn_prev": 1752.0,
       "tn_carr": 0.0
     },
     {
@@ -28,10 +28,10 @@
     },
     {
       "cliente": "CSN (CANTAGALO)",
-      "prog": 15,
+      "prog": 16,
       "carr": 0,
-      "falta": 15,
-      "tn_prev": 531.0,
+      "falta": 16,
+      "tn_prev": 569.0,
       "tn_carr": 0.0
     },
     {
@@ -83,6 +83,14 @@
       "tn_carr": 0.0
     },
     {
+      "cliente": "CIM. LIZ",
+      "prog": 1,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 48.0,
+      "tn_carr": 0.0
+    },
+    {
       "cliente": "DESCARGA MINÉRIO",
       "prog": 1,
       "carr": 0,
@@ -94,10 +102,10 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 93,
+      "prog": 101,
       "carr": 0,
-      "falta": 93,
-      "tn_prev": 3522.0,
+      "falta": 101,
+      "tn_prev": 3896.0,
       "tn_carr": 0.0
     },
     {
@@ -130,10 +138,10 @@
       "lote": "CSN (ARCOS) - COQUE VERDE - EXP DIRETA MADISON",
       "cliente": "CSN (ARCOS)",
       "produto": "COQUE",
-      "prog": 37,
+      "prog": 43,
       "carr": 0,
-      "falta": 37,
-      "tn_prev": 1464.0,
+      "falta": 43,
+      "tn_prev": 1752.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
@@ -148,10 +156,10 @@
         {
           "nome": "RODEIRO (RJ)",
           "cnpj": "26178616000302",
-          "prog": 1,
+          "prog": 5,
           "carr": 0,
-          "falta": 1,
-          "tn_prev": 48.0,
+          "falta": 5,
+          "tn_prev": 240.0,
           "tn_carr": 0.0
         },
         {
@@ -188,6 +196,15 @@
           "carr": 0,
           "falta": 9,
           "tn_prev": 340.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "CANEVER (SC)",
+          "cnpj": "42029409000180",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 96.0,
           "tn_carr": 0.0
         },
         {
@@ -253,10 +270,10 @@
       "lote": "CSN (CANTAGALO) - COQUE VERDE - EXP DIRETA MADISON",
       "cliente": "CSN (CANTAGALO)",
       "produto": "COQUE",
-      "prog": 15,
+      "prog": 16,
       "carr": 0,
-      "falta": 15,
-      "tn_prev": 531.0,
+      "falta": 16,
+      "tn_prev": 569.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
@@ -271,10 +288,10 @@
         {
           "nome": "EXP. ROTA LIVRE (RJ)",
           "cnpj": "26240904000269",
-          "prog": 14,
+          "prog": 15,
           "carr": 0,
-          "falta": 14,
-          "tn_prev": 496.0,
+          "falta": 15,
+          "tn_prev": 534.0,
           "tn_carr": 0.0
         }
       ]
@@ -453,6 +470,27 @@
     {
       "lote": "CSN (VOLTA REDONDA) - COQUE VERDE - EXP DIRETA MADISON",
       "cliente": "CSN (VOLTA REDONDA)",
+      "produto": "COQUE",
+      "prog": 1,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 48.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 48.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "CIM. LIZ - COQUE MTE- OLGA - PILHA 61- SUBCONTRATAÇÃO",
+      "cliente": "CIM. LIZ",
       "produto": "COQUE",
       "prog": 1,
       "carr": 0,
