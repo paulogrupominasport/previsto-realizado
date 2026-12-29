@@ -1,13 +1,13 @@
 {
   "data_relatorio": "29/12/2026",
-  "gerado_em": "2026-12-29T15:00:21",
-  "atualizado_em": "2026-12-29T18:05:46",
+  "gerado_em": "2026-12-29T16:00:22",
+  "atualizado_em": "2026-12-29T19:05:49",
   "totais": {
-    "prog": 143,
-    "carr": 42,
-    "falta": 101,
-    "tn_prev": 5512.94,
-    "tn_carr": 1609.71
+    "prog": 142,
+    "carr": 43,
+    "falta": 99,
+    "tn_prev": 5474.35,
+    "tn_carr": 1656.12
   },
   "por_cliente": [
     {
@@ -43,14 +43,6 @@
       "tn_carr": 45.88
     },
     {
-      "cliente": "SUPREMO",
-      "prog": 8,
-      "carr": 5,
-      "falta": 3,
-      "tn_prev": 300.01,
-      "tn_carr": 190.01
-    },
-    {
       "cliente": "BRASKEM",
       "prog": 7,
       "carr": 4,
@@ -59,12 +51,20 @@
       "tn_carr": 188.57
     },
     {
+      "cliente": "SUPREMO",
+      "prog": 7,
+      "carr": 5,
+      "falta": 2,
+      "tn_prev": 262.01,
+      "tn_carr": 190.01
+    },
+    {
       "cliente": "BELOCAL MTZ",
       "prog": 3,
-      "carr": 1,
-      "falta": 2,
-      "tn_prev": 140.17,
-      "tn_carr": 46.17
+      "carr": 2,
+      "falta": 1,
+      "tn_prev": 139.58,
+      "tn_carr": 92.58
     },
     {
       "cliente": "CSN (MONTES CLAROS)",
@@ -102,10 +102,10 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 119,
+      "prog": 118,
       "carr": 34,
-      "falta": 85,
-      "tn_prev": 4558.05,
+      "falta": 84,
+      "tn_prev": 4520.05,
       "tn_carr": 1246.05
     },
     {
@@ -127,10 +127,10 @@
     {
       "produto": "PETCOKE",
       "prog": 3,
-      "carr": 1,
-      "falta": 2,
-      "tn_prev": 140.17,
-      "tn_carr": 46.17
+      "carr": 2,
+      "falta": 1,
+      "tn_prev": 139.58,
+      "tn_carr": 92.58
     },
     {
       "produto": "PETRÓLEO",
@@ -391,19 +391,19 @@
       "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
       "cliente": "SUPREMO",
       "produto": "COQUE",
-      "prog": 8,
+      "prog": 7,
       "carr": 5,
-      "falta": 3,
-      "tn_prev": 300.01,
+      "falta": 2,
+      "tn_prev": 262.01,
       "tn_carr": 190.01,
       "transportadoras": [
         {
           "nome": "PARAISO TRANSP. DE FERTILIZANTES",
           "cnpj": "15058185000162",
-          "prog": 3,
+          "prog": 2,
           "carr": 2,
-          "falta": 1,
-          "tn_prev": 113.91,
+          "falta": 0,
+          "tn_prev": 75.91,
           "tn_carr": 75.91
         },
         {
@@ -461,19 +461,19 @@
       "cliente": "BELOCAL MTZ",
       "produto": "PETCOKE",
       "prog": 3,
-      "carr": 1,
-      "falta": 2,
-      "tn_prev": 140.17,
-      "tn_carr": 46.17,
+      "carr": 2,
+      "falta": 1,
+      "tn_prev": 139.58,
+      "tn_carr": 92.58,
       "transportadoras": [
         {
           "nome": "LENARGE (RJ)",
           "cnpj": "02870124000315",
           "prog": 3,
-          "carr": 1,
-          "falta": 2,
-          "tn_prev": 140.17,
-          "tn_carr": 46.17
+          "carr": 2,
+          "falta": 1,
+          "tn_prev": 139.58,
+          "tn_carr": 92.58
         }
       ]
     },
