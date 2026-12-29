@@ -1,13 +1,13 @@
 {
   "data_relatorio": "29/12/2026",
-  "gerado_em": "2026-12-29T14:00:06",
-  "atualizado_em": "2026-12-29T17:05:29",
+  "gerado_em": "2026-12-29T15:00:21",
+  "atualizado_em": "2026-12-29T18:05:46",
   "totais": {
-    "prog": 138,
-    "carr": 39,
-    "falta": 99,
-    "tn_prev": 5295.57,
-    "tn_carr": 1469.31
+    "prog": 143,
+    "carr": 42,
+    "falta": 101,
+    "tn_prev": 5512.94,
+    "tn_carr": 1609.71
   },
   "por_cliente": [
     {
@@ -28,10 +28,10 @@
     },
     {
       "cliente": "CSN (CANTAGALO)",
-      "prog": 27,
+      "prog": 29,
       "carr": 4,
-      "falta": 23,
-      "tn_prev": 945.8,
+      "falta": 25,
+      "tn_prev": 1023.8,
       "tn_carr": 137.8
     },
     {
@@ -53,10 +53,18 @@
     {
       "cliente": "BRASKEM",
       "prog": 7,
-      "carr": 3,
-      "falta": 4,
+      "carr": 4,
+      "falta": 3,
       "tn_prev": 269.8,
-      "tn_carr": 141.54
+      "tn_carr": 188.57
+    },
+    {
+      "cliente": "BELOCAL MTZ",
+      "prog": 3,
+      "carr": 1,
+      "falta": 2,
+      "tn_prev": 140.17,
+      "tn_carr": 46.17
     },
     {
       "cliente": "CSN (MONTES CLAROS)",
@@ -69,10 +77,10 @@
     {
       "cliente": "PETRORECONCAVO",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 96.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 95.2,
+      "tn_carr": 47.2
     },
     {
       "cliente": "CSN (VOLTA REDONDA)",
@@ -94,10 +102,10 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 117,
+      "prog": 119,
       "carr": 34,
-      "falta": 83,
-      "tn_prev": 4480.05,
+      "falta": 85,
+      "tn_prev": 4558.05,
       "tn_carr": 1246.05
     },
     {
@@ -111,18 +119,26 @@
     {
       "produto": "TÉRMICO",
       "prog": 7,
-      "carr": 3,
-      "falta": 4,
+      "carr": 4,
+      "falta": 3,
       "tn_prev": 269.8,
-      "tn_carr": 141.54
+      "tn_carr": 188.57
+    },
+    {
+      "produto": "PETCOKE",
+      "prog": 3,
+      "carr": 1,
+      "falta": 2,
+      "tn_prev": 140.17,
+      "tn_carr": 46.17
     },
     {
       "produto": "PETRÓLEO",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 96.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 95.2,
+      "tn_carr": 47.2
     },
     {
       "produto": "Trindade",
@@ -288,19 +304,19 @@
       "lote": "CSN (CANTAGALO) - COQUE VERDE - EXP DIRETA MADISON",
       "cliente": "CSN (CANTAGALO)",
       "produto": "COQUE",
-      "prog": 27,
+      "prog": 29,
       "carr": 4,
-      "falta": 23,
-      "tn_prev": 945.8,
+      "falta": 25,
+      "tn_prev": 1023.8,
       "tn_carr": 137.8,
       "transportadoras": [
         {
           "nome": "IRAVANTE (RJ)",
           "cnpj": "28582543000345",
-          "prog": 2,
+          "prog": 4,
           "carr": 0,
-          "falta": 2,
-          "tn_prev": 72.0,
+          "falta": 4,
+          "tn_prev": 150.0,
           "tn_carr": 0.0
         },
         {
@@ -415,19 +431,19 @@
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
       "prog": 4,
-      "carr": 3,
-      "falta": 1,
+      "carr": 4,
+      "falta": 0,
       "tn_prev": 146.8,
-      "tn_carr": 141.54,
+      "tn_carr": 188.57,
       "transportadoras": [
         {
           "nome": "FRATELLI (SC)",
           "cnpj": "10989401000170",
           "prog": 2,
-          "carr": 1,
-          "falta": 1,
+          "carr": 2,
+          "falta": 0,
           "tn_prev": 94.0,
-          "tn_carr": 47.22
+          "tn_carr": 94.25
         },
         {
           "nome": "CANEVER (SC)",
@@ -437,6 +453,27 @@
           "falta": 0,
           "tn_prev": 52.8,
           "tn_carr": 94.32
+        }
+      ]
+    },
+    {
+      "lote": "BELOCAL MTZ - PETCOKE - OLGA - PILHA 61",
+      "cliente": "BELOCAL MTZ",
+      "produto": "PETCOKE",
+      "prog": 3,
+      "carr": 1,
+      "falta": 2,
+      "tn_prev": 140.17,
+      "tn_carr": 46.17,
+      "transportadoras": [
+        {
+          "nome": "LENARGE (RJ)",
+          "cnpj": "02870124000315",
+          "prog": 3,
+          "carr": 1,
+          "falta": 2,
+          "tn_prev": 140.17,
+          "tn_carr": 46.17
         }
       ]
     },
@@ -496,19 +533,19 @@
       "cliente": "PETRORECONCAVO",
       "produto": "PETRÓLEO",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 96.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 95.2,
+      "tn_carr": 47.2,
       "transportadoras": [
         {
           "nome": "MINAS TRADING (RN)",
           "cnpj": "05456420001091",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 96.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 95.2,
+          "tn_carr": 47.2
         }
       ]
     },
