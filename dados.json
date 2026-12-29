@@ -1,22 +1,22 @@
 {
   "data_relatorio": "29/12/2026",
-  "gerado_em": "2026-12-29T12:00:07",
-  "atualizado_em": "2026-12-29T15:05:51",
+  "gerado_em": "2026-12-29T13:00:20",
+  "atualizado_em": "2026-12-29T16:05:29",
   "totais": {
-    "prog": 131,
-    "carr": 32,
-    "falta": 99,
-    "tn_prev": 5019.09,
-    "tn_carr": 1202.83
+    "prog": 137,
+    "carr": 35,
+    "falta": 102,
+    "tn_prev": 5262.77,
+    "tn_carr": 1321.51
   },
   "por_cliente": [
     {
       "cliente": "CSN (ARCOS)",
-      "prog": 47,
-      "carr": 16,
+      "prog": 48,
+      "carr": 17,
       "falta": 31,
-      "tn_prev": 1910.58,
-      "tn_carr": 575.58
+      "tn_prev": 1956.28,
+      "tn_carr": 623.28
     },
     {
       "cliente": "CSN (BARROSO)",
@@ -28,19 +28,27 @@
     },
     {
       "cliente": "CSN (CANTAGALO)",
-      "prog": 25,
-      "carr": 1,
+      "prog": 27,
+      "carr": 3,
       "falta": 24,
-      "tn_prev": 875.7,
-      "tn_carr": 30.7
+      "tn_prev": 949.68,
+      "tn_carr": 101.68
     },
     {
       "cliente": "PP",
-      "prog": 10,
+      "prog": 11,
       "carr": 1,
-      "falta": 9,
-      "tn_prev": 375.88,
+      "falta": 10,
+      "tn_prev": 413.88,
       "tn_carr": 45.88
+    },
+    {
+      "cliente": "SUPREMO",
+      "prog": 8,
+      "carr": 5,
+      "falta": 3,
+      "tn_prev": 300.01,
+      "tn_carr": 190.01
     },
     {
       "cliente": "BRASKEM",
@@ -51,12 +59,12 @@
       "tn_carr": 141.54
     },
     {
-      "cliente": "SUPREMO",
-      "prog": 7,
-      "carr": 5,
-      "falta": 2,
-      "tn_prev": 262.01,
-      "tn_carr": 190.01
+      "cliente": "CSN (MONTES CLAROS)",
+      "prog": 3,
+      "carr": 0,
+      "falta": 3,
+      "tn_prev": 122.0,
+      "tn_carr": 0.0
     },
     {
       "cliente": "PETRORECONCAVO",
@@ -64,14 +72,6 @@
       "carr": 0,
       "falta": 2,
       "tn_prev": 96.0,
-      "tn_carr": 0.0
-    },
-    {
-      "cliente": "CSN (MONTES CLAROS)",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 74.0,
       "tn_carr": 0.0
     },
     {
@@ -94,18 +94,18 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 111,
-      "carr": 27,
-      "falta": 84,
-      "tn_prev": 4241.57,
-      "tn_carr": 979.57
+      "prog": 116,
+      "carr": 30,
+      "falta": 86,
+      "tn_prev": 4447.25,
+      "tn_carr": 1098.25
     },
     {
       "produto": "2026",
-      "prog": 10,
+      "prog": 11,
       "carr": 1,
-      "falta": 9,
-      "tn_prev": 375.88,
+      "falta": 10,
+      "tn_prev": 413.88,
       "tn_carr": 45.88
     },
     {
@@ -138,11 +138,11 @@
       "lote": "CSN (ARCOS) - COQUE VERDE - EXP DIRETA MADISON",
       "cliente": "CSN (ARCOS)",
       "produto": "COQUE",
-      "prog": 47,
-      "carr": 16,
+      "prog": 48,
+      "carr": 17,
       "falta": 31,
-      "tn_prev": 1910.58,
-      "tn_carr": 575.58,
+      "tn_prev": 1956.28,
+      "tn_carr": 623.28,
       "transportadoras": [
         {
           "nome": "WSV TRANSPORTES (RJ)",
@@ -172,6 +172,15 @@
           "tn_carr": 236.22
         },
         {
+          "nome": "IRAVANTE (RJ)",
+          "cnpj": "28582543000345",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 48.0,
+          "tn_carr": 0.0
+        },
+        {
           "nome": "GT MINAS (RJ)",
           "cnpj": "07275520000318",
           "prog": 3,
@@ -193,10 +202,10 @@
           "nome": "EXP. ROTA LIVRE (RJ)",
           "cnpj": "26240904000269",
           "prog": 14,
-          "carr": 3,
-          "falta": 11,
-          "tn_prev": 585.52,
-          "tn_carr": 119.52
+          "carr": 4,
+          "falta": 10,
+          "tn_prev": 583.22,
+          "tn_carr": 167.22
         },
         {
           "nome": "D GRANEL (RJ)",
@@ -279,11 +288,11 @@
       "lote": "CSN (CANTAGALO) - COQUE VERDE - EXP DIRETA MADISON",
       "cliente": "CSN (CANTAGALO)",
       "produto": "COQUE",
-      "prog": 25,
-      "carr": 1,
+      "prog": 27,
+      "carr": 3,
       "falta": 24,
-      "tn_prev": 875.7,
-      "tn_carr": 30.7,
+      "tn_prev": 949.68,
+      "tn_carr": 101.68,
       "transportadoras": [
         {
           "nome": "IRAVANTE (RJ)",
@@ -297,11 +306,11 @@
         {
           "nome": "EXP. ROTA LIVRE (RJ)",
           "cnpj": "26240904000269",
-          "prog": 23,
-          "carr": 1,
+          "prog": 25,
+          "carr": 3,
           "falta": 22,
-          "tn_prev": 803.7,
-          "tn_carr": 30.7
+          "tn_prev": 877.68,
+          "tn_carr": 101.68
         }
       ]
     },
@@ -309,10 +318,10 @@
       "lote": "PP-2026-463 - CSN (PEDRO LEOPOLDO) - COQUE VERDE - EXP DIRETA MADISON",
       "cliente": "PP",
       "produto": "2026",
-      "prog": 10,
+      "prog": 11,
       "carr": 1,
-      "falta": 9,
-      "tn_prev": 375.88,
+      "falta": 10,
+      "tn_prev": 413.88,
       "tn_carr": 45.88,
       "transportadoras": [
         {
@@ -332,6 +341,15 @@
           "falta": 0,
           "tn_prev": 45.88,
           "tn_carr": 45.88
+        },
+        {
+          "nome": "GT MINAS (RJ)",
+          "cnpj": "07275520000318",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 38.0,
+          "tn_carr": 0.0
         },
         {
           "nome": "EXP. TS (RJ)",
@@ -357,19 +375,19 @@
       "lote": "SUPREMO - COQUE VERDE -MV CONCARAN- PILHA 22",
       "cliente": "SUPREMO",
       "produto": "COQUE",
-      "prog": 7,
+      "prog": 8,
       "carr": 5,
-      "falta": 2,
-      "tn_prev": 262.01,
+      "falta": 3,
+      "tn_prev": 300.01,
       "tn_carr": 190.01,
       "transportadoras": [
         {
           "nome": "PARAISO TRANSP. DE FERTILIZANTES",
           "cnpj": "15058185000162",
-          "prog": 2,
+          "prog": 3,
           "carr": 2,
-          "falta": 0,
-          "tn_prev": 75.91,
+          "falta": 1,
+          "tn_prev": 113.91,
           "tn_carr": 75.91
         },
         {
@@ -444,6 +462,36 @@
       ]
     },
     {
+      "lote": "CSN (MONTES CLAROS) - COQUE VERDE - EXP DIRETA MADISON",
+      "cliente": "CSN (MONTES CLAROS)",
+      "produto": "COQUE",
+      "prog": 3,
+      "carr": 0,
+      "falta": 3,
+      "tn_prev": 122.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "RODOSAFRA (RJ)",
+          "cnpj": "26549889000669",
+          "prog": 2,
+          "carr": 0,
+          "falta": 2,
+          "tn_prev": 74.0,
+          "tn_carr": 0.0
+        },
+        {
+          "nome": "RODEIRO (RJ)",
+          "cnpj": "26178616000302",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 48.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
       "lote": "PETRORECONCAVO - PETROLEO - GUAMARE",
       "cliente": "PETRORECONCAVO",
       "produto": "PETRÓLEO",
@@ -460,27 +508,6 @@
           "carr": 0,
           "falta": 2,
           "tn_prev": 96.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "CSN (MONTES CLAROS) - COQUE VERDE - EXP DIRETA MADISON",
-      "cliente": "CSN (MONTES CLAROS)",
-      "produto": "COQUE",
-      "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 74.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "RODOSAFRA (RJ)",
-          "cnpj": "26549889000669",
-          "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 74.0,
           "tn_carr": 0.0
         }
       ]
