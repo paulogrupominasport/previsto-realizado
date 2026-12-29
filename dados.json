@@ -1,37 +1,37 @@
 {
   "data_relatorio": "29/12/2026",
-  "gerado_em": "2026-12-29T07:00:07",
-  "atualizado_em": "2026-12-29T10:05:30",
+  "gerado_em": "2026-12-29T08:00:18",
+  "atualizado_em": "2026-12-29T11:05:28",
   "totais": {
-    "prog": 94,
+    "prog": 103,
     "carr": 0,
-    "falta": 94,
-    "tn_prev": 3551.74,
+    "falta": 103,
+    "tn_prev": 3923.74,
     "tn_carr": 0.0
   },
   "por_cliente": [
     {
       "cliente": "CSN (ARCOS)",
-      "prog": 32,
+      "prog": 37,
       "carr": 0,
-      "falta": 32,
-      "tn_prev": 1240.0,
+      "falta": 37,
+      "tn_prev": 1464.0,
       "tn_carr": 0.0
     },
     {
       "cliente": "CSN (BARROSO)",
-      "prog": 22,
+      "prog": 24,
       "carr": 0,
-      "falta": 22,
-      "tn_prev": 818.0,
+      "falta": 24,
+      "tn_prev": 890.0,
       "tn_carr": 0.0
     },
     {
       "cliente": "CSN (CANTAGALO)",
-      "prog": 13,
+      "prog": 15,
       "carr": 0,
-      "falta": 13,
-      "tn_prev": 455.0,
+      "falta": 15,
+      "tn_prev": 531.0,
       "tn_carr": 0.0
     },
     {
@@ -94,10 +94,10 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 84,
+      "prog": 93,
       "carr": 0,
-      "falta": 84,
-      "tn_prev": 3150.0,
+      "falta": 93,
+      "tn_prev": 3522.0,
       "tn_carr": 0.0
     },
     {
@@ -130,12 +130,21 @@
       "lote": "CSN (ARCOS) - COQUE VERDE - EXP DIRETA MADISON",
       "cliente": "CSN (ARCOS)",
       "produto": "COQUE",
-      "prog": 32,
+      "prog": 37,
       "carr": 0,
-      "falta": 32,
-      "tn_prev": 1240.0,
+      "falta": 37,
+      "tn_prev": 1464.0,
       "tn_carr": 0.0,
       "transportadoras": [
+        {
+          "nome": "WSV TRANSPORTES (RJ)",
+          "cnpj": "13349563000301",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 40.0,
+          "tn_carr": 0.0
+        },
         {
           "nome": "RODEIRO (RJ)",
           "cnpj": "26178616000302",
@@ -166,10 +175,10 @@
         {
           "nome": "EXP. ROTA LIVRE (RJ)",
           "cnpj": "26240904000269",
-          "prog": 13,
+          "prog": 14,
           "carr": 0,
-          "falta": 13,
-          "tn_prev": 542.0,
+          "falta": 14,
+          "tn_prev": 592.0,
           "tn_carr": 0.0
         },
         {
@@ -180,6 +189,15 @@
           "falta": 9,
           "tn_prev": 340.0,
           "tn_carr": 0.0
+        },
+        {
+          "nome": "AR MACEDO (RJ)",
+          "cnpj": "08443139000383",
+          "prog": 3,
+          "carr": 0,
+          "falta": 3,
+          "tn_prev": 134.0,
+          "tn_carr": 0.0
         }
       ]
     },
@@ -187,28 +205,28 @@
       "lote": "CSN (BARROSO) - COQUE VERDE - EXP DIRETA MADISON",
       "cliente": "CSN (BARROSO)",
       "produto": "COQUE",
-      "prog": 22,
+      "prog": 24,
       "carr": 0,
-      "falta": 22,
-      "tn_prev": 818.0,
+      "falta": 24,
+      "tn_prev": 890.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
           "nome": "WSV TRANSPORTES (RJ)",
           "cnpj": "13349563000301",
-          "prog": 1,
+          "prog": 2,
           "carr": 0,
-          "falta": 1,
-          "tn_prev": 39.0,
+          "falta": 2,
+          "tn_prev": 79.0,
           "tn_carr": 0.0
         },
         {
           "nome": "RODOSAFRA (RJ)",
           "cnpj": "26549889000669",
-          "prog": 7,
+          "prog": 8,
           "carr": 0,
-          "falta": 7,
-          "tn_prev": 259.0,
+          "falta": 8,
+          "tn_prev": 291.0,
           "tn_carr": 0.0
         },
         {
@@ -235,10 +253,10 @@
       "lote": "CSN (CANTAGALO) - COQUE VERDE - EXP DIRETA MADISON",
       "cliente": "CSN (CANTAGALO)",
       "produto": "COQUE",
-      "prog": 13,
+      "prog": 15,
       "carr": 0,
-      "falta": 13,
-      "tn_prev": 455.0,
+      "falta": 15,
+      "tn_prev": 531.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
@@ -253,10 +271,10 @@
         {
           "nome": "EXP. ROTA LIVRE (RJ)",
           "cnpj": "26240904000269",
-          "prog": 12,
+          "prog": 14,
           "carr": 0,
-          "falta": 12,
-          "tn_prev": 420.0,
+          "falta": 14,
+          "tn_prev": 496.0,
           "tn_carr": 0.0
         }
       ]
