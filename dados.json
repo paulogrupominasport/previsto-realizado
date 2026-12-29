@@ -1,13 +1,13 @@
 {
   "data_relatorio": "29/12/2026",
-  "gerado_em": "2026-12-29T09:00:08",
-  "atualizado_em": "2026-12-29T12:05:28",
+  "gerado_em": "2026-12-29T10:00:09",
+  "atualizado_em": "2026-12-29T13:05:25",
   "totais": {
-    "prog": 116,
-    "carr": 1,
-    "falta": 115,
-    "tn_prev": 4479.56,
-    "tn_carr": 34.82
+    "prog": 124,
+    "carr": 7,
+    "falta": 117,
+    "tn_prev": 4767.11,
+    "tn_carr": 280.25
   },
   "por_cliente": [
     {
@@ -15,48 +15,48 @@
       "prog": 43,
       "carr": 1,
       "falta": 42,
-      "tn_prev": 1750.82,
+      "tn_prev": 1751.82,
       "tn_carr": 34.82
     },
     {
       "cliente": "CSN (BARROSO)",
-      "prog": 24,
+      "prog": 26,
       "carr": 0,
-      "falta": 24,
-      "tn_prev": 890.0,
+      "falta": 26,
+      "tn_prev": 963.0,
       "tn_carr": 0.0
     },
     {
       "cliente": "CSN (CANTAGALO)",
-      "prog": 20,
+      "prog": 25,
       "carr": 0,
-      "falta": 20,
-      "tn_prev": 704.0,
+      "falta": 25,
+      "tn_prev": 879.0,
       "tn_carr": 0.0
     },
     {
       "cliente": "CSN (PEDRO LEOPOLDO)",
-      "prog": 9,
+      "prog": 10,
       "carr": 0,
-      "falta": 9,
-      "tn_prev": 339.0,
+      "falta": 10,
+      "tn_prev": 377.0,
       "tn_carr": 0.0
     },
     {
       "cliente": "BRASKEM",
       "prog": 7,
-      "carr": 0,
-      "falta": 7,
+      "carr": 2,
+      "falta": 5,
       "tn_prev": 269.8,
-      "tn_carr": 0.0
+      "tn_carr": 94.94
     },
     {
       "cliente": "SUPREMO",
       "prog": 6,
-      "carr": 0,
-      "falta": 6,
-      "tn_prev": 224.0,
-      "tn_carr": 0.0
+      "carr": 3,
+      "falta": 3,
+      "tn_prev": 224.65,
+      "tn_carr": 114.65
     },
     {
       "cliente": "PETRORECONCAVO",
@@ -93,28 +93,28 @@
     {
       "cliente": "DESCARGA MINÉRIO",
       "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 35.94,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 35.84,
+      "tn_carr": 35.84
     }
   ],
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 106,
-      "carr": 1,
-      "falta": 105,
-      "tn_prev": 4077.82,
-      "tn_carr": 34.82
+      "prog": 114,
+      "carr": 4,
+      "falta": 110,
+      "tn_prev": 4365.47,
+      "tn_carr": 149.47
     },
     {
       "produto": "TÉRMICO",
       "prog": 7,
-      "carr": 0,
-      "falta": 7,
+      "carr": 2,
+      "falta": 5,
       "tn_prev": 269.8,
-      "tn_carr": 0.0
+      "tn_carr": 94.94
     },
     {
       "produto": "PETRÓLEO",
@@ -127,10 +127,10 @@
     {
       "produto": "Trindade",
       "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 35.94,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 35.84,
+      "tn_carr": 35.84
     }
   ],
   "lotes": [
@@ -141,7 +141,7 @@
       "prog": 43,
       "carr": 1,
       "falta": 42,
-      "tn_prev": 1750.82,
+      "tn_prev": 1751.82,
       "tn_carr": 34.82,
       "transportadoras": [
         {
@@ -195,7 +195,7 @@
           "prog": 9,
           "carr": 0,
           "falta": 9,
-          "tn_prev": 340.0,
+          "tn_prev": 341.0,
           "tn_carr": 0.0
         },
         {
@@ -222,10 +222,10 @@
       "lote": "CSN (BARROSO) - COQUE VERDE - EXP DIRETA MADISON",
       "cliente": "CSN (BARROSO)",
       "produto": "COQUE",
-      "prog": 24,
+      "prog": 26,
       "carr": 0,
-      "falta": 24,
-      "tn_prev": 890.0,
+      "falta": 26,
+      "tn_prev": 963.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
@@ -240,28 +240,28 @@
         {
           "nome": "RODOSAFRA (RJ)",
           "cnpj": "26549889000669",
-          "prog": 8,
+          "prog": 11,
           "carr": 0,
-          "falta": 8,
-          "tn_prev": 291.0,
+          "falta": 11,
+          "tn_prev": 403.0,
           "tn_carr": 0.0
         },
         {
           "nome": "MRX TRANSP. (RJ)",
           "cnpj": "26586645000222",
-          "prog": 5,
+          "prog": 2,
           "carr": 0,
-          "falta": 5,
-          "tn_prev": 190.0,
+          "falta": 2,
+          "tn_prev": 76.0,
           "tn_carr": 0.0
         },
         {
           "nome": "D GRANEL (RJ)",
           "cnpj": "22447684000883",
-          "prog": 9,
+          "prog": 11,
           "carr": 0,
-          "falta": 9,
-          "tn_prev": 330.0,
+          "falta": 11,
+          "tn_prev": 405.0,
           "tn_carr": 0.0
         }
       ]
@@ -270,28 +270,28 @@
       "lote": "CSN (CANTAGALO) - COQUE VERDE - EXP DIRETA MADISON",
       "cliente": "CSN (CANTAGALO)",
       "produto": "COQUE",
-      "prog": 20,
+      "prog": 25,
       "carr": 0,
-      "falta": 20,
-      "tn_prev": 704.0,
+      "falta": 25,
+      "tn_prev": 879.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
           "nome": "IRAVANTE (RJ)",
           "cnpj": "28582543000345",
-          "prog": 1,
+          "prog": 2,
           "carr": 0,
-          "falta": 1,
-          "tn_prev": 35.0,
+          "falta": 2,
+          "tn_prev": 72.0,
           "tn_carr": 0.0
         },
         {
           "nome": "EXP. ROTA LIVRE (RJ)",
           "cnpj": "26240904000269",
-          "prog": 19,
+          "prog": 23,
           "carr": 0,
-          "falta": 19,
-          "tn_prev": 669.0,
+          "falta": 23,
+          "tn_prev": 807.0,
           "tn_carr": 0.0
         }
       ]
@@ -300,10 +300,10 @@
       "lote": "CSN (PEDRO LEOPOLDO) - COQUE VERDE - EXP DIRETA MADISON",
       "cliente": "CSN (PEDRO LEOPOLDO)",
       "produto": "COQUE",
-      "prog": 9,
+      "prog": 10,
       "carr": 0,
-      "falta": 9,
-      "tn_prev": 339.0,
+      "falta": 10,
+      "tn_prev": 377.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
@@ -336,10 +336,10 @@
         {
           "nome": "D GRANEL (RJ)",
           "cnpj": "22447684000883",
-          "prog": 1,
+          "prog": 2,
           "carr": 0,
-          "falta": 1,
-          "tn_prev": 34.0,
+          "falta": 2,
+          "tn_prev": 72.0,
           "tn_carr": 0.0
         }
       ]
@@ -349,19 +349,19 @@
       "cliente": "SUPREMO",
       "produto": "COQUE",
       "prog": 6,
-      "carr": 0,
-      "falta": 6,
-      "tn_prev": 224.0,
-      "tn_carr": 0.0,
+      "carr": 3,
+      "falta": 3,
+      "tn_prev": 224.65,
+      "tn_carr": 114.65,
       "transportadoras": [
         {
           "nome": "PARAISO TRANSP. DE FERTILIZANTES",
           "cnpj": "15058185000162",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 76.0,
-          "tn_carr": 0.0
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 75.91,
+          "tn_carr": 75.91
         },
         {
           "nome": "ICOOLTRAN (SC)",
@@ -376,10 +376,10 @@
           "nome": "GWM LOGISTICA INTEGRADA LTDA",
           "cnpj": "34462809000408",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 76.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 76.74,
+          "tn_carr": 38.74
         }
       ]
     },
@@ -388,28 +388,28 @@
       "cliente": "BRASKEM",
       "produto": "TÉRMICO",
       "prog": 4,
-      "carr": 0,
-      "falta": 4,
+      "carr": 2,
+      "falta": 2,
       "tn_prev": 146.8,
-      "tn_carr": 0.0,
+      "tn_carr": 94.94,
       "transportadoras": [
         {
           "nome": "FRATELLI (SC)",
           "cnpj": "10989401000170",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
+          "carr": 1,
+          "falta": 1,
           "tn_prev": 94.0,
-          "tn_carr": 0.0
+          "tn_carr": 47.22
         },
         {
           "nome": "CANEVER (SC)",
           "cnpj": "42029409000180",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
+          "carr": 1,
+          "falta": 1,
           "tn_prev": 52.8,
-          "tn_carr": 0.0
+          "tn_carr": 47.72
         }
       ]
     },
@@ -523,19 +523,19 @@
       "cliente": "DESCARGA MINÉRIO",
       "produto": "Trindade",
       "prog": 1,
-      "carr": 0,
-      "falta": 1,
-      "tn_prev": 35.94,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 35.84,
+      "tn_carr": 35.84,
       "transportadoras": [
         {
           "nome": "EMPREENDIMENTOS RODEIRO S/A",
           "cnpj": "26178616000140",
           "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 35.94,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 35.84,
+          "tn_carr": 35.84
         }
       ]
     }
