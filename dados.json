@@ -1,12 +1,12 @@
 {
   "data_relatorio": "30/12/2026",
-  "gerado_em": "2026-12-30T07:00:19",
-  "atualizado_em": "2026-12-30T10:05:30",
+  "gerado_em": "2026-12-30T08:00:13",
+  "atualizado_em": "2026-12-30T11:05:50",
   "totais": {
-    "prog": 49,
+    "prog": 50,
     "carr": 1,
-    "falta": 48,
-    "tn_prev": 1941.56,
+    "falta": 49,
+    "tn_prev": 1977.56,
     "tn_carr": 32.56
   },
   "por_cliente": [
@@ -97,15 +97,23 @@
       "falta": 1,
       "tn_prev": 37.0,
       "tn_carr": 0.0
+    },
+    {
+      "cliente": "SUPREMO POMERODE",
+      "prog": 1,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 36.0,
+      "tn_carr": 0.0
     }
   ],
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 39,
+      "prog": 40,
       "carr": 1,
-      "falta": 38,
-      "tn_prev": 1524.56,
+      "falta": 39,
+      "tn_prev": 1560.56,
       "tn_carr": 32.56
     },
     {
@@ -497,6 +505,27 @@
           "carr": 0,
           "falta": 1,
           "tn_prev": 37.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
+      "lote": "SUPREMO POMERODE - COQUE VERDE -MV CONCARAN- PILHA 24",
+      "cliente": "SUPREMO POMERODE",
+      "produto": "COQUE",
+      "prog": 1,
+      "carr": 0,
+      "falta": 1,
+      "tn_prev": 36.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "ICOOLTRAN (SC)",
+          "cnpj": "23839841000192",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 36.0,
           "tn_carr": 0.0
         }
       ]
