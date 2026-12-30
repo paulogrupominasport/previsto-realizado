@@ -1,21 +1,21 @@
 {
   "data_relatorio": "30/12/2026",
-  "gerado_em": "2026-12-30T19:00:23",
-  "atualizado_em": "2026-12-30T22:05:28",
+  "gerado_em": "2026-12-30T19:53:23",
+  "atualizado_em": "2026-12-30T22:55:25",
   "totais": {
-    "prog": 83,
+    "prog": 85,
     "carr": 62,
-    "falta": 21,
-    "tn_prev": 3357.88,
+    "falta": 23,
+    "tn_prev": 3443.88,
     "tn_carr": 2477.65
   },
   "por_cliente": [
     {
       "cliente": "CSN (BARROSO)",
-      "prog": 17,
+      "prog": 18,
       "carr": 12,
-      "falta": 5,
-      "tn_prev": 637.34,
+      "falta": 6,
+      "tn_prev": 673.34,
       "tn_carr": 450.34
     },
     {
@@ -28,10 +28,10 @@
     },
     {
       "cliente": "CSN (ARCOS)",
-      "prog": 11,
+      "prog": 12,
       "carr": 10,
-      "falta": 1,
-      "tn_prev": 464.75,
+      "falta": 2,
+      "tn_prev": 514.75,
       "tn_carr": 427.75
     },
     {
@@ -134,10 +134,10 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 64,
+      "prog": 66,
       "carr": 44,
-      "falta": 20,
-      "tn_prev": 2563.46,
+      "falta": 22,
+      "tn_prev": 2649.46,
       "tn_carr": 1720.46
     },
     {
@@ -194,10 +194,10 @@
       "lote": "CSN (BARROSO) - COQUE VERDE - EXP DIRETA MADISON",
       "cliente": "CSN (BARROSO)",
       "produto": "COQUE",
-      "prog": 17,
+      "prog": 18,
       "carr": 12,
-      "falta": 5,
-      "tn_prev": 637.34,
+      "falta": 6,
+      "tn_prev": 673.34,
       "tn_carr": 450.34,
       "transportadoras": [
         {
@@ -221,10 +221,10 @@
         {
           "nome": "D GRANEL (RJ)",
           "cnpj": "22447684000883",
-          "prog": 5,
+          "prog": 6,
           "carr": 4,
-          "falta": 1,
-          "tn_prev": 180.28,
+          "falta": 2,
+          "tn_prev": 216.28,
           "tn_carr": 143.28
         }
       ]
@@ -272,10 +272,10 @@
       "lote": "CSN (ARCOS) - COQUE VERDE - EXP DIRETA MADISON",
       "cliente": "CSN (ARCOS)",
       "produto": "COQUE",
-      "prog": 11,
+      "prog": 12,
       "carr": 10,
-      "falta": 1,
-      "tn_prev": 464.75,
+      "falta": 2,
+      "tn_prev": 514.75,
       "tn_carr": 427.75,
       "transportadoras": [
         {
@@ -322,6 +322,15 @@
           "falta": 0,
           "tn_prev": 84.55,
           "tn_carr": 84.55
+        },
+        {
+          "nome": "EXP. ROTA LIVRE (RJ)",
+          "cnpj": "26240904000269",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 50.0,
+          "tn_carr": 0.0
         },
         {
           "nome": "D GRANEL (RJ)",
