@@ -1,12 +1,12 @@
 {
   "data_relatorio": "30/12/2026",
-  "gerado_em": "2026-12-30T13:00:20",
-  "atualizado_em": "2026-12-30T16:05:32",
+  "gerado_em": "2026-12-30T14:00:16",
+  "atualizado_em": "2026-12-30T17:05:34",
   "totais": {
-    "prog": 78,
+    "prog": 80,
     "carr": 18,
-    "falta": 60,
-    "tn_prev": 3183.3,
+    "falta": 62,
+    "tn_prev": 3266.3,
     "tn_carr": 688.07
   },
   "por_cliente": [
@@ -20,10 +20,10 @@
     },
     {
       "cliente": "CSN (MONTES CLAROS)",
-      "prog": 11,
+      "prog": 12,
       "carr": 0,
-      "falta": 11,
-      "tn_prev": 497.0,
+      "falta": 12,
+      "tn_prev": 545.0,
       "tn_carr": 0.0
     },
     {
@@ -59,19 +59,19 @@
       "tn_carr": 0.0
     },
     {
+      "cliente": "CSN (VOLTA REDONDA)",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 155.0,
+      "tn_carr": 0.0
+    },
+    {
       "cliente": "BELOCAL MTZ",
       "prog": 3,
       "carr": 0,
       "falta": 3,
       "tn_prev": 141.0,
-      "tn_carr": 0.0
-    },
-    {
-      "cliente": "CSN (VOLTA REDONDA)",
-      "prog": 3,
-      "carr": 0,
-      "falta": 3,
-      "tn_prev": 120.0,
       "tn_carr": 0.0
     },
     {
@@ -134,10 +134,10 @@
   "por_produto": [
     {
       "produto": "COQUE",
-      "prog": 60,
+      "prog": 62,
       "carr": 14,
-      "falta": 46,
-      "tn_prev": 2425.18,
+      "falta": 48,
+      "tn_prev": 2508.18,
       "tn_carr": 527.18
     },
     {
@@ -233,19 +233,19 @@
       "lote": "CSN (MONTES CLAROS) - COQUE VERDE - EXP DIRETA MADISON",
       "cliente": "CSN (MONTES CLAROS)",
       "produto": "COQUE",
-      "prog": 11,
+      "prog": 12,
       "carr": 0,
-      "falta": 11,
-      "tn_prev": 497.0,
+      "falta": 12,
+      "tn_prev": 545.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
           "nome": "RODOSAFRA (RJ)",
           "cnpj": "26549889000669",
-          "prog": 1,
+          "prog": 2,
           "carr": 0,
-          "falta": 1,
-          "tn_prev": 35.0,
+          "falta": 2,
+          "tn_prev": 83.0,
           "tn_carr": 0.0
         },
         {
@@ -443,6 +443,27 @@
       ]
     },
     {
+      "lote": "CSN (VOLTA REDONDA) - COQUE VERDE - EXP DIRETA MADISON",
+      "cliente": "CSN (VOLTA REDONDA)",
+      "produto": "COQUE",
+      "prog": 4,
+      "carr": 0,
+      "falta": 4,
+      "tn_prev": 155.0,
+      "tn_carr": 0.0,
+      "transportadoras": [
+        {
+          "nome": "EXP. ROTA LIVRE (RJ)",
+          "cnpj": "26240904000269",
+          "prog": 4,
+          "carr": 0,
+          "falta": 4,
+          "tn_prev": 155.0,
+          "tn_carr": 0.0
+        }
+      ]
+    },
+    {
       "lote": "BELOCAL MTZ - PETCOKE - OLGA - PILHA 61",
       "cliente": "BELOCAL MTZ",
       "produto": "PETCOKE",
@@ -459,27 +480,6 @@
           "carr": 0,
           "falta": 3,
           "tn_prev": 141.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
-      "lote": "CSN (VOLTA REDONDA) - COQUE VERDE - EXP DIRETA MADISON",
-      "cliente": "CSN (VOLTA REDONDA)",
-      "produto": "COQUE",
-      "prog": 3,
-      "carr": 0,
-      "falta": 3,
-      "tn_prev": 120.0,
-      "tn_carr": 0.0,
-      "transportadoras": [
-        {
-          "nome": "EXP. ROTA LIVRE (RJ)",
-          "cnpj": "26240904000269",
-          "prog": 3,
-          "carr": 0,
-          "falta": 3,
-          "tn_prev": 120.0,
           "tn_carr": 0.0
         }
       ]
