@@ -1,22 +1,22 @@
 {
   "data_relatorio": "01/01/2027",
-  "gerado_em": "2027-01-01T14:00:05",
-  "atualizado_em": "2027-01-01T17:05:22",
+  "gerado_em": "2027-01-01T15:00:12",
+  "atualizado_em": "2027-01-01T18:05:22",
   "totais": {
-    "prog": 19,
-    "carr": 14,
-    "falta": 5,
-    "tn_prev": 717.26,
-    "tn_carr": 552.92
+    "prog": 18,
+    "carr": 17,
+    "falta": 1,
+    "tn_prev": 677.18,
+    "tn_carr": 676.84
   },
   "por_cliente": [
     {
       "cliente": "CSN (ARCOS)",
-      "prog": 10,
-      "carr": 7,
-      "falta": 3,
-      "tn_prev": 382.83,
-      "tn_carr": 266.83
+      "prog": 9,
+      "carr": 9,
+      "falta": 0,
+      "tn_prev": 343.59,
+      "tn_carr": 343.59
     },
     {
       "cliente": "CSN (PEDRO LEOPOLDO)",
@@ -29,10 +29,10 @@
     {
       "cliente": "PETRORECONCAVO",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 96.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 95.16,
+      "tn_carr": 47.16
     },
     {
       "cliente": "CSN (MONTES CLAROS)",
@@ -54,19 +54,19 @@
   "por_produto": [
     {
       "produto": "PETCOKE",
-      "prog": 17,
-      "carr": 14,
-      "falta": 3,
-      "tn_prev": 621.26,
-      "tn_carr": 552.92
+      "prog": 16,
+      "carr": 16,
+      "falta": 0,
+      "tn_prev": 582.02,
+      "tn_carr": 629.68
     },
     {
       "produto": "PETRÓLEO",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 96.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 95.16,
+      "tn_carr": 47.16
     }
   ],
   "lotes": [
@@ -74,20 +74,20 @@
       "lote": "CSN (ARCOS) - PETCOKE ATE - MADISON - PILHA 63",
       "cliente": "CSN (ARCOS)",
       "produto": "PETCOKE",
-      "prog": 10,
-      "carr": 7,
-      "falta": 3,
-      "tn_prev": 382.83,
-      "tn_carr": 266.83,
+      "prog": 9,
+      "carr": 9,
+      "falta": 0,
+      "tn_prev": 343.59,
+      "tn_carr": 343.59,
       "transportadoras": [
         {
           "nome": "VICTRANS (RJ)",
           "cnpj": "02830994000441",
-          "prog": 4,
-          "carr": 2,
-          "falta": 2,
-          "tn_prev": 151.23,
-          "tn_carr": 73.23
+          "prog": 3,
+          "carr": 3,
+          "falta": 0,
+          "tn_prev": 112.06,
+          "tn_carr": 112.06
         },
         {
           "nome": "IRAVANTE (RJ)",
@@ -102,10 +102,10 @@
           "nome": "G7 LOG (RJ)",
           "cnpj": "14170909001336",
           "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 38.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 37.93,
+          "tn_carr": 37.93
         },
         {
           "nome": "D GRANEL (RJ)",
@@ -162,19 +162,19 @@
       "cliente": "PETRORECONCAVO",
       "produto": "PETRÓLEO",
       "prog": 2,
-      "carr": 0,
-      "falta": 2,
-      "tn_prev": 96.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 1,
+      "tn_prev": 95.158,
+      "tn_carr": 47.158,
       "transportadoras": [
         {
           "nome": "MINAS TRADING (RN)",
           "cnpj": "05456420001091",
           "prog": 2,
-          "carr": 0,
-          "falta": 2,
-          "tn_prev": 96.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 1,
+          "tn_prev": 95.158,
+          "tn_carr": 47.158
         }
       ]
     },
