@@ -1,21 +1,21 @@
 {
   "data_relatorio": "01/01/2027",
-  "gerado_em": "2027-01-01T12:00:05",
-  "atualizado_em": "2027-01-01T15:05:23",
+  "gerado_em": "2027-01-01T13:00:12",
+  "atualizado_em": "2027-01-01T16:05:42",
   "totais": {
     "prog": 19,
-    "carr": 13,
-    "falta": 6,
-    "tn_prev": 764.26,
-    "tn_carr": 505.26
+    "carr": 14,
+    "falta": 5,
+    "tn_prev": 717.26,
+    "tn_carr": 552.92
   },
   "por_cliente": [
     {
       "cliente": "CSN (ARCOS)",
-      "prog": 9,
+      "prog": 10,
       "carr": 7,
-      "falta": 2,
-      "tn_prev": 344.83,
+      "falta": 3,
+      "tn_prev": 382.83,
       "tn_carr": 266.83
     },
     {
@@ -27,14 +27,6 @@
       "tn_carr": 124.64
     },
     {
-      "cliente": "CSN (MONTES CLAROS)",
-      "prog": 3,
-      "carr": 2,
-      "falta": 1,
-      "tn_prev": 123.87,
-      "tn_carr": 75.87
-    },
-    {
       "cliente": "PETRORECONCAVO",
       "prog": 2,
       "carr": 0,
@@ -43,11 +35,19 @@
       "tn_carr": 0.0
     },
     {
+      "cliente": "CSN (MONTES CLAROS)",
+      "prog": 3,
+      "carr": 3,
+      "falta": 0,
+      "tn_prev": 75.87,
+      "tn_carr": 123.53
+    },
+    {
       "cliente": "CSN (BARROSO)",
-      "prog": 2,
+      "prog": 1,
       "carr": 1,
-      "falta": 1,
-      "tn_prev": 74.92,
+      "falta": 0,
+      "tn_prev": 37.92,
       "tn_carr": 37.92
     }
   ],
@@ -55,10 +55,10 @@
     {
       "produto": "PETCOKE",
       "prog": 17,
-      "carr": 13,
-      "falta": 4,
-      "tn_prev": 668.26,
-      "tn_carr": 505.26
+      "carr": 14,
+      "falta": 3,
+      "tn_prev": 621.26,
+      "tn_carr": 552.92
     },
     {
       "produto": "PETRÓLEO",
@@ -74,10 +74,10 @@
       "lote": "CSN (ARCOS) - PETCOKE ATE - MADISON - PILHA 63",
       "cliente": "CSN (ARCOS)",
       "produto": "PETCOKE",
-      "prog": 9,
+      "prog": 10,
       "carr": 7,
-      "falta": 2,
-      "tn_prev": 344.83,
+      "falta": 3,
+      "tn_prev": 382.83,
       "tn_carr": 266.83,
       "transportadoras": [
         {
@@ -97,6 +97,15 @@
           "falta": 0,
           "tn_prev": 47.8,
           "tn_carr": 47.8
+        },
+        {
+          "nome": "G7 LOG (RJ)",
+          "cnpj": "14170909001336",
+          "prog": 1,
+          "carr": 0,
+          "falta": 1,
+          "tn_prev": 38.0,
+          "tn_carr": 0.0
         },
         {
           "nome": "D GRANEL (RJ)",
@@ -149,36 +158,6 @@
       ]
     },
     {
-      "lote": "CSN (MONTES CLAROS) - PETCOKE ATE - MADISON - PILHA 63",
-      "cliente": "CSN (MONTES CLAROS)",
-      "produto": "PETCOKE",
-      "prog": 3,
-      "carr": 2,
-      "falta": 1,
-      "tn_prev": 123.87,
-      "tn_carr": 75.87,
-      "transportadoras": [
-        {
-          "nome": "D GRANEL (RJ)",
-          "cnpj": "22447684000883",
-          "prog": 2,
-          "carr": 2,
-          "falta": 0,
-          "tn_prev": 75.87,
-          "tn_carr": 75.87
-        },
-        {
-          "nome": "COOPROVES (RJ)",
-          "cnpj": "09568680000542",
-          "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 48.0,
-          "tn_carr": 0.0
-        }
-      ]
-    },
-    {
       "lote": "PETRORECONCAVO - PETROLEO - GUAMARE",
       "cliente": "PETRORECONCAVO",
       "produto": "PETRÓLEO",
@@ -200,22 +179,52 @@
       ]
     },
     {
-      "lote": "CSN (BARROSO) - PETCOKE ATE - MADISON - PILHA 63",
-      "cliente": "CSN (BARROSO)",
+      "lote": "CSN (MONTES CLAROS) - PETCOKE ATE - MADISON - PILHA 63",
+      "cliente": "CSN (MONTES CLAROS)",
       "produto": "PETCOKE",
-      "prog": 2,
-      "carr": 1,
-      "falta": 1,
-      "tn_prev": 74.92,
-      "tn_carr": 37.92,
+      "prog": 3,
+      "carr": 3,
+      "falta": 0,
+      "tn_prev": 75.87,
+      "tn_carr": 123.53,
       "transportadoras": [
         {
           "nome": "D GRANEL (RJ)",
           "cnpj": "22447684000883",
           "prog": 2,
+          "carr": 2,
+          "falta": 0,
+          "tn_prev": 75.87,
+          "tn_carr": 75.87
+        },
+        {
+          "nome": "COOPROVES (RJ)",
+          "cnpj": "09568680000542",
+          "prog": 1,
           "carr": 1,
-          "falta": 1,
-          "tn_prev": 74.92,
+          "falta": 0,
+          "tn_prev": 0.0,
+          "tn_carr": 47.66
+        }
+      ]
+    },
+    {
+      "lote": "CSN (BARROSO) - PETCOKE ATE - MADISON - PILHA 63",
+      "cliente": "CSN (BARROSO)",
+      "produto": "PETCOKE",
+      "prog": 1,
+      "carr": 1,
+      "falta": 0,
+      "tn_prev": 37.92,
+      "tn_carr": 37.92,
+      "transportadoras": [
+        {
+          "nome": "D GRANEL (RJ)",
+          "cnpj": "22447684000883",
+          "prog": 1,
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 37.92,
           "tn_carr": 37.92
         }
       ]
