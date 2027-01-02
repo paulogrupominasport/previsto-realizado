@@ -1,22 +1,22 @@
 {
   "data_relatorio": "02/01/2027",
-  "gerado_em": "2027-01-02T08:00:05",
-  "atualizado_em": "2027-01-02T11:05:22",
+  "gerado_em": "2027-01-02T09:00:10",
+  "atualizado_em": "2027-01-02T12:05:23",
   "totais": {
-    "prog": 20,
-    "carr": 0,
+    "prog": 21,
+    "carr": 1,
     "falta": 20,
-    "tn_prev": 806.0,
-    "tn_carr": 0.0
+    "tn_prev": 853.0,
+    "tn_carr": 38.0
   },
   "por_cliente": [
     {
       "cliente": "CSN (ARCOS)",
       "prog": 6,
-      "carr": 0,
-      "falta": 6,
-      "tn_prev": 243.0,
-      "tn_carr": 0.0
+      "carr": 1,
+      "falta": 5,
+      "tn_prev": 242.0,
+      "tn_carr": 38.0
     },
     {
       "cliente": "CSN (BARROSO)",
@@ -28,10 +28,10 @@
     },
     {
       "cliente": "CSN (MONTES CLAROS)",
-      "prog": 2,
+      "prog": 3,
       "carr": 0,
-      "falta": 2,
-      "tn_prev": 96.0,
+      "falta": 3,
+      "tn_prev": 144.0,
       "tn_carr": 0.0
     },
     {
@@ -62,11 +62,11 @@
   "por_produto": [
     {
       "produto": "PETCOKE",
-      "prog": 18,
-      "carr": 0,
+      "prog": 19,
+      "carr": 1,
       "falta": 18,
-      "tn_prev": 710.0,
-      "tn_carr": 0.0
+      "tn_prev": 757.0,
+      "tn_carr": 38.0
     },
     {
       "produto": "PETRÓLEO",
@@ -83,19 +83,19 @@
       "cliente": "CSN (ARCOS)",
       "produto": "PETCOKE",
       "prog": 6,
-      "carr": 0,
-      "falta": 6,
-      "tn_prev": 243.0,
-      "tn_carr": 0.0,
+      "carr": 1,
+      "falta": 5,
+      "tn_prev": 242.0,
+      "tn_carr": 38.0,
       "transportadoras": [
         {
           "nome": "VICTRANS (RJ)",
           "cnpj": "02830994000441",
           "prog": 1,
-          "carr": 0,
-          "falta": 1,
-          "tn_prev": 39.0,
-          "tn_carr": 0.0
+          "carr": 1,
+          "falta": 0,
+          "tn_prev": 38.0,
+          "tn_carr": 38.0
         },
         {
           "nome": "G7 LOG (RJ)",
@@ -169,19 +169,19 @@
       "lote": "CSN (MONTES CLAROS) - PETCOKE ATE - MADISON - PILHA 63",
       "cliente": "CSN (MONTES CLAROS)",
       "produto": "PETCOKE",
-      "prog": 2,
+      "prog": 3,
       "carr": 0,
-      "falta": 2,
-      "tn_prev": 96.0,
+      "falta": 3,
+      "tn_prev": 144.0,
       "tn_carr": 0.0,
       "transportadoras": [
         {
           "nome": "COOPROVES (RJ)",
           "cnpj": "09568680000542",
-          "prog": 2,
+          "prog": 3,
           "carr": 0,
-          "falta": 2,
-          "tn_prev": 96.0,
+          "falta": 3,
+          "tn_prev": 144.0,
           "tn_carr": 0.0
         }
       ]
